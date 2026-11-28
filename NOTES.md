@@ -114,3 +114,15 @@ Skipped (already filled): 8:30 PM Mon-Thu, 11:30 AM Mon-Fri. Sat/Sun 11:30 empty
 - Sat 5 Dec: Warning Signs "Khaansi-zukaam 5 sign" (WHO pneumonia), 4 slides, Dt. Priyanka – uuid 2017783064723606498 (id 445366994). Topic 23 skipped: repeat of 27 Nov "sardi-garam".
 - Sun 6 Dec: Ek Papa Ki Diary (topic 24), 4 slides, Prerna tip, UNICEF – uuid -4838185150413912163 (id 445367015)
 Collabs: nutrieezen, dt.priyanka_sharma, nishaa.das2026 (Vijaylaxmi not confirmed by email). Flagged: Vinay emailed "Approved" on Task 16 (30 Nov-3 Dec drafts) but they are still drafts; not flipped from email.
+
+## Bharat AI – week of 30-Nov-2026 (built Sat 28-Nov-2026 ~22:00 IST, scheduled run) – blogId 8084230, 19:00 IST, IG + FB, all DRAFTS (not approved yet)
+Reels pinned to commit ed6d68f6e98dacb400c789df16792383e265a6c5. No Vinay replies on "Bharat AI Weekly Plan" threads (2 threads, 1 message each).
+- Mon 30-Nov: reel ba-009-meeting-ka-time-maango (appointment request message) – uuid 4968407064780688076 (post id 445591298)
+- Tue 01-Dec: carousel "5 prompts naye mahine ki planning" (Canva DAHcOCQaFHg, 7 slides: target split, call priority, visit plan, old customer, month review) – uuid -8002086926397583534 (post id 445591386)
+- Wed 02-Dec: reel ba-010-whatsapp-status-7-din – uuid 7525444213311226100 (post id 445591316)
+- Thu 03-Dec: reel ba-011-camera-se-translate (Google Translate app > Camera; steps confirmed on support.google.com/translate/answer/6142483; page lists no languages, so no Hindi claim) – uuid -337628910101902522 (post id 445591344)
+- Fri 04-Dec: carousel "Paperwork: AI se pehle vs AI ke baad" (Canva DAHcONv9voU, 6 slides: daily report, meeting notes, quotation message) – uuid -4027845005806252830 (post id 445591413)
+- Sat 05-Dec: reel ba-012-feature-ko-fayda-banao (features to benefits) – uuid 8110212943827519822 (post id 445591364)
+Notes: carousels = copy-design of last week's cinematic designs (element ids are identical in the copies). Canva generate-image hit "quota_cooldown" after about 3 images per burst;
+only 6 new images were made (Tue slides 1-3, Fri slides 1-3). Tue slides 4-7 and Fri slides 4-6 reuse last week's pictures. Start image jobs 2-3 at a time and do text edits while waiting.
+Used-topic list for ba so far: mehenga hai, WhatsApp offer, Lens card copy, call prep 5 sawal, pehla message, IG caption, Gboard voice typing, pitch practice, meeting time, WhatsApp Status ideas, Translate camera, feature to benefit.
