@@ -1,0 +1,33 @@
+{
+  "slug": "ba-011-camera-se-translate",
+  "n": 11,
+  "brand": "ba",
+  "lang": "hi",
+  "theme": "grid",
+  "chords": 2,
+  "speed": 1.12,
+  "hook": {
+    "text": "English brochure *samajh nahi aaya?* *Camera* se translate karo.",
+    "vo": "इंग्लिश ब्रोशर समझ नहीं आया? कैमरा से ट्रांसलेट करो।"
+  },
+  "mistake": {
+    "text": "Brochure ka *ek ek shabd* type karke matlab dhoondhna.",
+    "vo": "ब्रोशर का एक एक शब्द टाइप करके मतलब ढूँढना। इसमें बहुत समय जाता है।"
+  },
+  "fix": {
+    "label": "YEH KARO",
+    "text": "*Google Translate* app kholo. Bhasha chuno. *Camera* dabao. Text pe *point* karo.",
+    "vo": "गूगल ट्रांसलेट ऐप खोलो। भाषा चुनो। कैमरा दबाओ। और टेक्स्ट पे पॉइंट करो।"
+  },
+  "why": {
+    "text": "Matlab *turant* dikhta hai. Zaroori baat *ek baar confirm* zaroor karo.",
+    "vo": "मतलब तुरंत दिखता है। पर ज़रूरी बात एक बार कन्फ़र्म ज़रूर करो।"
+  },
+  "cta": {
+    "share": "Us teammate ko bhejo jo product catalogue padhne se bachta hai.",
+    "keyword": "CAMERA",
+    "vo": "सेव करो, और उस टीममेट को भेजो जो प्रोडक्ट कैटलॉग पढ़ने से बचता है।"
+  },
+  "caption": "English brochure samajh nahi aaya? Camera se translate karo.\n\nTool in 30 sec: Android phone mein Google Translate app kholo, dono bhasha chuno, home screen pe Camera dabao aur phone ko text pe point karo. Translation screen par dikhta hai. Chhota, dhundhla ya stylish font ho to translation galat ho sakta hai, isliye rate, warranty jaisi zaroori baat ek baar confirm zaroor karo.\n\nSAVE karo agle naye catalogue ke liye.\nUs teammate ko bhejo jo product catalogue padhne se bachta hai.\n\nIs reel ki voice aur visuals AI se bane hain.\n\n#BharatAI #AITipsHindi #AIForBusiness #SalesTips #ChatGPTHindi",
+  "first_comment": "Aapko kaunsa product document samajhne mein sabse zyada time lagta hai?"
+}

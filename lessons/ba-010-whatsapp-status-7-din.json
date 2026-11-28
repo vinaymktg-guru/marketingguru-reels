@@ -1,0 +1,32 @@
+{
+  "slug": "ba-010-whatsapp-status-7-din",
+  "n": 10,
+  "brand": "ba",
+  "lang": "hi",
+  "theme": "bokeh",
+  "chords": 1,
+  "speed": 1.12,
+  "hook": {
+    "text": "WhatsApp Status pe *roz kya daalein?* AI se *7 din ka plan* lo.",
+    "vo": "व्हाट्सऐप स्टेटस पे रोज़ क्या डालें? ए आई से सात दिन का प्लान लो।"
+  },
+  "mistake": {
+    "text": "Roz wahi *\"Offer! Offer!\"* wala status daalna.",
+    "vo": "रोज़ वही ऑफ़र ऑफ़र वाला स्टेटस डालना। लोग देखना ही छोड़ देते हैं।"
+  },
+  "fix": {
+    "text": "\"Give *7 WhatsApp Status ideas* for my *[business].* One per day. Short lines.\"",
+    "vo": "अपने ए आई असिस्टेंट में लिखो: मेरे बिज़नेस के लिए सात व्हाट्सऐप स्टेटस आइडिया दो। रोज़ का एक। छोटी लाइनें।"
+  },
+  "why": {
+    "text": "Kabhi *tip,* kabhi *product,* kabhi *customer ka sawal.* Status *naya* lagega.",
+    "vo": "कभी टिप, कभी प्रोडक्ट, कभी कस्टमर का सवाल। स्टेटस हर दिन नया लगेगा।"
+  },
+  "cta": {
+    "share": "Us dukaandaar dost ko bhejo jo roz ek hi status daalta hai.",
+    "keyword": "STATUS",
+    "vo": "सेव करो, और उस दुकानदार दोस्त को भेजो जो रोज़ एक ही स्टेटस डालता है।"
+  },
+  "caption": "WhatsApp Status pe roz kya daalein? AI se 7 din ka plan lo.\n\nApne AI assistant mein yeh likho: \"Give 7 WhatsApp Status ideas for my [business]. One per day. Short lines.\" [business] ki jagah apna kaam likho, jaise kapdon ki dukaan ya insurance. Jo ideas apne customer ke kaam ke lagein wahi rakho, photo apni lagao.\n\nSAVE karo is hafte ke status ke liye.\nUs dukaandaar dost ko bhejo jo roz ek hi status daalta hai.\n\nIs reel ki voice aur visuals AI se bane hain.\n\n#BharatAI #AITipsHindi #AIForBusiness #ChatGPTHindi #SalesTips",
+  "first_comment": "Aapke WhatsApp Status pe sabse zyada reply kis tarah ki post pe aata hai?"
+}

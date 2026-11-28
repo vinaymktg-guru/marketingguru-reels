@@ -1,0 +1,32 @@
+{
+  "slug": "ba-012-feature-ko-fayda-banao",
+  "n": 12,
+  "brand": "ba",
+  "lang": "hi",
+  "theme": "streaks",
+  "chords": 3,
+  "speed": 1.12,
+  "hook": {
+    "text": "Customer *feature* nahi, *fayda* khareedta hai. AI se badalwao.",
+    "vo": "कस्टमर फ़ीचर नहीं, फ़ायदा ख़रीदता है। ए आई से बदलवाओ।"
+  },
+  "mistake": {
+    "text": "Customer ke saamne *brochure ke features* padh dena.",
+    "vo": "कस्टमर के सामने ब्रोशर के फ़ीचर पढ़ देना। उसे समझ नहीं आता, इसमें मेरा क्या फ़ायदा।"
+  },
+  "fix": {
+    "text": "\"Turn these *3 features* into *benefits* for a *[customer].* Simple Hinglish.\"",
+    "vo": "अपने ए आई असिस्टेंट में लिखो: इन तीन फ़ीचर को कस्टमर के फ़ायदे में बदलो। आसान हिंग्लिश में। और नीचे अपने फ़ीचर लिख दो।"
+  },
+  "why": {
+    "text": "Feature *yaad nahi* rehta. *Apna fayda* customer ko *yaad* rehta hai.",
+    "vo": "फ़ीचर याद नहीं रहता। अपना फ़ायदा कस्टमर को याद रहता है।"
+  },
+  "cta": {
+    "share": "Us teammate ko bhejo jo demo mein sirf features ginata hai.",
+    "keyword": "FAYDA",
+    "vo": "सेव करो, और उस टीममेट को भेजो जो डेमो में सिर्फ़ फ़ीचर गिनाता है।"
+  },
+  "caption": "Customer feature nahi, fayda khareedta hai. AI se badalwao.\n\nApne AI assistant mein yeh likho: \"Turn these 3 features into benefits for a [customer]. Simple Hinglish.\" Neeche apne product ke 3 features likho aur [customer] ki jagah batao kise bechna hai, jaise kirana dukaandaar ya clinic. Jo fayda sach ho wahi bolo, AI ka likha badha chadha kar mat bolo.\n\nSAVE karo agle demo se pehle ke liye.\nUs teammate ko bhejo jo demo mein sirf features ginata hai.\n\nIs reel ki voice aur visuals AI se bane hain.\n\n#BharatAI #AITipsHindi #SalesTips #AIForBusiness #ChatGPTHindi",
+  "first_comment": "Aapke product ka woh ek fayda kaunsa hai jo customer ko sabse zyada pasand aata hai?"
+}

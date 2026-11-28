@@ -1,0 +1,32 @@
+{
+  "slug": "ba-009-meeting-ka-time-maango",
+  "n": 9,
+  "brand": "ba",
+  "lang": "hi",
+  "theme": "streaks",
+  "chords": 0,
+  "speed": 1.12,
+  "hook": {
+    "text": "Customer se *meeting ka time* maangna hai? *AI se likhwao.*",
+    "vo": "कस्टमर से मीटिंग का टाइम माँगना है? ए आई से लिखवाओ।"
+  },
+  "mistake": {
+    "text": "\"Sir, *kab milein?* Jab aap free ho bata dena.\"",
+    "vo": "सर, कब मिलें? जब आप फ़्री हों, बता देना। ऐसे मैसेज का जवाब अक्सर आता ही नहीं।"
+  },
+  "fix": {
+    "text": "\"Write a *3-line WhatsApp message* asking for a *15-minute meeting.* Give one clear reason.\"",
+    "vo": "अपने ए आई असिस्टेंट में लिखो: तीन लाइन का व्हाट्सऐप मैसेज लिखो, पंद्रह मिनट की मीटिंग माँगने के लिए। एक साफ़ वजह दो।"
+  },
+  "why": {
+    "text": "*Chhota time, saaf wajah.* Customer ke liye *haan bolna aasaan.*",
+    "vo": "छोटा टाइम, और साफ़ वजह। कस्टमर के लिए हाँ बोलना आसान हो जाता है।"
+  },
+  "cta": {
+    "share": "Us teammate ko bhejo jise appointment nahi milta.",
+    "keyword": "MEETING",
+    "vo": "सेव करो, और उस टीममेट को भेजो जिसे अपॉइंटमेंट नहीं मिलता।"
+  },
+  "caption": "Customer se meeting ka time maangna hai? AI se likhwao.\n\nApne AI assistant mein yeh likho: \"Write a 3-line WhatsApp message asking for a 15-minute meeting. Give one clear reason.\" Saath mein customer ka kaam aur apna product bata do. Jo draft aaye use apne shabdon mein theek karo, din aur time ke 2 option jodo, phir bhejo.\n\nSAVE karo agle appointment ke liye.\nUs teammate ko bhejo jise appointment nahi milta.\n\nIs reel ki voice aur visuals AI se bane hain.\n\n#BharatAI #AITipsHindi #SalesTips #AIForBusiness #ChatGPTHindi",
+  "first_comment": "Aap customer se meeting ka time kaise maangte ho, call pe ya message pe?"
+}
