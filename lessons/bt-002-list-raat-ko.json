@@ -1,0 +1,37 @@
+{
+  "slug": "bt-002-list-raat-ko",
+  "n": 4,
+  "lang": "hi",
+  "voice": "hm_omega",
+  "theme": "bokeh",
+  "chords": 0,
+  "hook": {
+    "label": "BRIAN TRACY KA MANTRA",
+    "text": "Kal ka din *aaj raat* jeeto.",
+    "vo": "कल का दिन आज रात जीतो।"
+  },
+  "mistake": {
+    "label": "AKSAR HUM",
+    "text": "Subah uthke sochna: *\"Aaj kahan jaaun?\"*",
+    "vo": "सुबह उठके सोचना, आज कहाँ जाऊँ?"
+  },
+  "fix": {
+    "label": "KAL YEH KARO",
+    "text": "*\"Make your list the night before.\"* Raat 5 minute: *kal ke calls aur har call ka goal.*",
+    "vo": "ब्रायन ट्रेसी कहते हैं, लिस्ट रात को ही बना लो। रात पाँच मिनट, कल के कॉल्स, और हर कॉल का गोल।"
+  },
+  "why": {
+    "label": "KYUN KAAM KARTA HAI",
+    "text": "Subah dimaag sochta nahi, *seedha kaam* shuru hota hai.",
+    "vo": "सुबह दिमाग़ सोचता नहीं, सीधा काम शुरू होता है।"
+  },
+  "cta": {
+    "share": "Us teammate ko bhejo jo subah plan banata hai.",
+    "keyword": "LIST",
+    "ask": "agar aaj raat list banaoge",
+    "vo": "सेव करो, और उस टीममेट को भेजो जो सुबह प्लान बनाता है। और याद रखो..."
+  },
+  "caption": "Kal ka din aaj raat jeeto. Brian Tracy ka mantra, sales tips in Hindi, daily planning.\n\nEat That Frog! mein Brian Tracy kehte hain: \"Make your list the night before for the workday ahead.\" Raat ko sirf 5 minute: kal kin customers ko call ya visit karna hai, aur har call ka ek goal. Subah sochne mein waqt nahi jaata, seedha kaam shuru.\n\nSAVE karo aaj raat ke liye.\nUs teammate ko bhejo jo subah plan banata hai.\n\nComment LIST agar aaj raat list banaoge.\n\n#TheMarketingGuru #SalesTipsHindi #HindiMotivation #SalesTraining #FieldSales",
+  "first_comment": "Aap apna kal ka plan kab banate ho, raat ko ya subah? Comment mein batao.",
+  "speed": 1.12
+}

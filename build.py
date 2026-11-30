@@ -184,8 +184,10 @@ def scene_fns(spec):
     m = layout(spec['mistake']['text'], 'bebas', 130, maxlines=4)
     def mistake(lay, u, d):
         top = 920 - m['h'] // 2
-        pill(lay, top - 100, spec['mistake'].get('label', U['mistake']), RED, filled=True, a=ease(u / 0.3))
-        end = draw_kinetic(lay, m, top, u, 0.15, base=(225, 225, 225), accent=RED)
+        story = spec['mistake'].get('story', False)  # story reels: narrative beat, no red strike-through
+        pill(lay, top - 100, spec['mistake'].get('label', U['mistake']), GOLD if story else RED, filled=not story, a=ease(u / 0.3))
+        end = draw_kinetic(lay, m, top, u, 0.15, base=WHITE if story else (225, 225, 225), accent=GOLD if story else RED)
+        if story: return
         s = ease((u - end - 0.25) / 0.45); dr = ImageDraw.Draw(lay)
         for li, line in enumerate(m['lines']):
             lw = sum(x[2] for x in line) + m['sp'] * (len(line) - 1); x0 = (W - lw) // 2

@@ -1,0 +1,38 @@
+{
+  "slug": "sr-002-nirma-customer-ki-jeb",
+  "n": 3,
+  "lang": "hi",
+  "voice": "hm_omega",
+  "theme": "streaks",
+  "chords": 3,
+  "hook": {
+    "label": "SACHCHI KAHANI",
+    "text": "Ek lab technician *cycle pe detergent* bechta tha.",
+    "vo": "एक लैब टेक्नीशियन साइकिल पे डिटर्जेंट बेचता था।"
+  },
+  "mistake": {
+    "label": "KYA HUA",
+    "text": "1969, Karsanbhai Patel: *Rs 3 kilo,* jab bada brand *lagbhag Rs 13* tha.",
+    "vo": "उन्नीस सौ उनहत्तर, करसनभाई पटेल। तीन रुपये किलो, जब बड़ा ब्रांड लगभग तेरह रुपये था।",
+    "story": true
+  },
+  "fix": {
+    "label": "KAL YEH KARO",
+    "text": "Customer ki *jeb samjho.* Poocho: *\"Aapka budget kya hai?\"*",
+    "vo": "कस्टमर की जेब समझो। पूछो, आपका बजट क्या है?"
+  },
+  "why": {
+    "label": "SABAK",
+    "text": "Sahi daam pe sahi product, to *customer khud wapas aata hai.*",
+    "vo": "सही दाम पे सही प्रोडक्ट, तो कस्टमर खुद वापस आता है।"
+  },
+  "cta": {
+    "share": "Us teammate ko bhejo jo budget pooche bina pitch karta hai.",
+    "keyword": "BUDGET",
+    "ask": "agar kal budget poochoge",
+    "vo": "सेव करो, और उस टीममेट को भेजो जो बजट पूछे बिना पिच करता है। याद रखो, एक लैब टेक्नीशियन..."
+  },
+  "caption": "Ek lab technician cycle pe detergent bechta tha. Aise bana Nirma. Business story in Hindi, sales tips, marketing tips.\n\n1969 mein Karsanbhai Patel ne ghar ke peeche detergent banaya aur cycle pe ghar ghar becha: Rs 3 kilo, jab bada brand lagbhag Rs 13 ka tha. Naam rakha beti Nirupama ke naam pe. Sabak: customer ki jeb samjho, phir product dikhao.\n\nSAVE karo agli pitch se pehle.\nUs teammate ko bhejo jo budget pooche bina pitch karta hai.\n\nComment BUDGET agar kal budget poochoge.\n\n#TheMarketingGuru #BusinessStoryHindi #MarketingTipsHindi #SalesTipsHindi #IndianEntrepreneur",
+  "first_comment": "Aap customer se budget kaise poochte ho, kaunsi line bolte ho? Comment mein batao.",
+  "speed": 1.12
+}

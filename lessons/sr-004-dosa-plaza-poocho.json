@@ -1,0 +1,38 @@
+{
+  "slug": "sr-004-dosa-plaza-poocho",
+  "n": 7,
+  "lang": "hi",
+  "voice": "hm_omega",
+  "theme": "bokeh",
+  "chords": 3,
+  "hook": {
+    "label": "SACHCHI KAHANI",
+    "text": "17 saal, Mumbai, aur *jeb khaali.*",
+    "vo": "सत्रह साल, मुंबई, और जेब ख़ाली।"
+  },
+  "mistake": {
+    "label": "KYA HUA",
+    "text": "Prem Ganapathy ke Rs 200 kho gaye. Bakery mein bartan dhoye, *Rs 150 mahina.*",
+    "vo": "प्रेम गणपति के दो सौ रुपये खो गए। बेकरी में बर्तन धोए, डेढ़ सौ रुपये महीना।",
+    "story": true
+  },
+  "fix": {
+    "label": "PHIR KYA KIYA",
+    "text": "1992 mein Vashi station ke saamne *dosa cart.* Customers ki sunke bane *100 se zyada dosa.*",
+    "vo": "उन्नीस सौ बानवे में वाशी स्टेशन के सामने डोसा कार्ट। कस्टमर्स की सुनके बने सौ से ज़्यादा डोसे।"
+  },
+  "why": {
+    "label": "SABAK",
+    "text": "Customer idea deta hai, *agar aap poochte ho.* Kal 3 customers se poocho: *\"Aur kya chahiye?\"*",
+    "vo": "कस्टमर आइडिया देता है, अगर आप पूछते हो। कल तीन कस्टमर्स से पूछो, और क्या चाहिए?"
+  },
+  "cta": {
+    "share": "Us teammate ko bhejo jo customer se kabhi kuch nahi poochta.",
+    "keyword": "POOCHO",
+    "ask": "agar kal 3 se poochoge",
+    "vo": "सेव करो, और उस टीममेट को भेजो जो कस्टमर से कुछ नहीं पूछता। याद रखो, सत्रह साल..."
+  },
+  "caption": "17 saal, Mumbai, aur jeb khaali. Dosa Plaza ki kahani, business story in Hindi, sales tips, marketing tips.\n\n1990 mein Prem Ganapathy Mumbai aaye, unke Rs 200 kho gaye. Bakery mein Rs 150 mahine pe bartan dhoye. 1992 mein Vashi station ke saamne dosa cart lagaya, aur customers ki baat sunke 100 se zyada tarah ke dosa banaye. Customer idea deta hai, agar aap poochte ho.\n\nSAVE karo kal ki visit ke liye.\nUs teammate ko bhejo jo customer se kabhi kuch nahi poochta.\n\nComment POOCHO agar kal 3 customers se poochoge.\n\n#TheMarketingGuru #BusinessStoryHindi #SalesTipsHindi #MarketingTipsHindi #IndianEntrepreneur",
+  "first_comment": "Kisi customer ke idea se aapka business kabhi badla hai? Comment mein batao.",
+  "speed": 1.12
+}

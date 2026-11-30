@@ -1,0 +1,37 @@
+{
+  "slug": "bt-003-goal-kaagaz-pe",
+  "n": 6,
+  "lang": "hi",
+  "voice": "hm_omega",
+  "theme": "streaks",
+  "chords": 2,
+  "hook": {
+    "label": "BRIAN TRACY KA MANTRA",
+    "text": "Target dimaag mein hai? To *kho jaayega.*",
+    "vo": "टारगेट दिमाग़ में है? तो खो जाएगा।"
+  },
+  "mistake": {
+    "label": "AKSAR HUM",
+    "text": "Mahine ka target sirf *yaad rakhna,* kahin *likha nahi.*",
+    "vo": "महीने का टारगेट सिर्फ़ याद रखना, कहीं लिखा नहीं।"
+  },
+  "fix": {
+    "label": "KAL YEH KARO",
+    "text": "*Goal kaagaz pe likho,* present tense mein: *\"Main is mahine 50 order karta hoon.\"* Roz padho.",
+    "vo": "गोल काग़ज़ पे लिखो, प्रेज़ेंट टेंस में। मैं इस महीने पचास ऑर्डर करता हूँ। रोज़ पढ़ो।"
+  },
+  "why": {
+    "label": "KYUN KAAM KARTA HAI",
+    "text": "Brian Tracy kehte hain: *\"Think on paper.\"* Likha hua goal *roz yaad dilata hai.*",
+    "vo": "ब्रायन ट्रेसी कहते हैं, थिंक ऑन पेपर। लिखा हुआ गोल रोज़ याद दिलाता है।"
+  },
+  "cta": {
+    "share": "Us teammate ko bhejo jiska target sirf dimaag mein hai.",
+    "keyword": "LIKHA",
+    "ask": "agar aaj goal likhoge",
+    "vo": "सेव करो, और उस टीममेट को भेजो जिसका टारगेट सिर्फ़ दिमाग़ में है। क्योंकि याद रखो..."
+  },
+  "caption": "Target dimaag mein hai? To kho jaayega. Brian Tracy ka mantra, sales tips in Hindi, goal setting.\n\nBrian Tracy kehte hain: \"Think on paper.\" Apna goal kaagaz pe likho, present tense mein, jaise \"Main is mahine 50 order karta hoon\", aur roz subah padho. Likha hua goal roz yaad dilata hai ki aaj kya karna hai.\n\nSAVE karo mahine ki planning ke liye.\nUs teammate ko bhejo jiska target sirf dimaag mein hai.\n\nComment LIKHA agar aaj goal likhoge.\n\n#TheMarketingGuru #SalesTipsHindi #HindiMotivation #SalesMotivation #SalesTraining",
+  "first_comment": "Aapka is mahine ka goal kya hai, ek line mein? Comment mein likho.",
+  "speed": 1.12
+}
