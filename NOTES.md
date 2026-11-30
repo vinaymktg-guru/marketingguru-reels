@@ -126,3 +126,14 @@ Reels pinned to commit ed6d68f6e98dacb400c789df16792383e265a6c5. No Vinay replie
 Notes: carousels = copy-design of last week's cinematic designs (element ids are identical in the copies). Canva generate-image hit "quota_cooldown" after about 3 images per burst;
 only 6 new images were made (Tue slides 1-3, Fri slides 1-3). Tue slides 4-7 and Fri slides 4-6 reuse last week's pictures. Start image jobs 2-3 at a time and do text edits while waiting.
 Used-topic list for ba so far: mehenga hai, WhatsApp offer, Lens card copy, call prep 5 sawal, pehla message, IG caption, Gboard voice typing, pitch practice, meeting time, WhatsApp Status ideas, Translate camera, feature to benefit.
+
+## 6:30 PM Story & Brian Tracy – week of 30-Nov-2026 (rebuilt Mon 30-Nov-2026 ~08:20 IST after Vinay's "Approved" on thread 1a221f3407750bc2) – blogId 7623016, 18:30 IST, IG REEL + FB REEL, LIVE-scheduled
+Saturday's renders were lost (push was blocked); rebuilt from the approved scripts. Media pinned to commit 48337a84ff932aec04c66117a8a623c5f66b0528.
+build.py: new opt-in "mistake": {"story": true} = gold narrative beat without the red strike-through (used by sr-* reels).
+- Mon 30-Nov: sr-001-raj-shamani-demo – uuid 1792805463542614522 (post id 447108386)
+- Tue 01-Dec: bt-001-ugliest-frog-pehle – uuid 2519259868310028467 (post id 447108410)
+- Wed 02-Dec: sr-002-nirma-customer-ki-jeb – uuid 6974898349490258656 (post id 447108428)
+- Thu 03-Dec: bt-002-list-raat-ko – uuid -8528206394598472273 (post id 447108435)
+- Fri 04-Dec: sr-003-sudha-murty-postcard – uuid 5089841515151641523 (post id 447108451)
+- Sat 05-Dec: bt-003-goal-kaagaz-pe – uuid 8807688283978680013 (post id 447108463)
+- Sun 06-Dec: sr-004-dosa-plaza-poocho – uuid -2127201837135871804 (post id 447108478)
