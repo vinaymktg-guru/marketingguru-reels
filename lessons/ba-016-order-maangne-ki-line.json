@@ -1,0 +1,32 @@
+{
+  "slug": "ba-016-order-maangne-ki-line",
+  "n": 16,
+  "brand": "ba",
+  "lang": "hi",
+  "theme": "grid",
+  "chords": 3,
+  "speed": 1.12,
+  "hook": {
+    "text": "Demo achha gaya, par *order maangne mein jhijhak?* AI se *line* lo.",
+    "vo": "डेमो अच्छा गया, पर ऑर्डर माँगने में झिझक? ए आई से लाइन लो।"
+  },
+  "mistake": {
+    "text": "\"Theek hai sir, *soch ke bata dijiye.*\" Aur order *latak gaya.*",
+    "vo": "ठीक है सर, सोच के बता दीजिए। और ऑर्डर लटक गया।"
+  },
+  "fix": {
+    "text": "\"Give *3 polite lines* to ask for the order after a demo. *No pressure.* Hinglish.\"",
+    "vo": "ए आई में लिखो: डेमो के बाद ऑर्डर माँगने के लिए तीन विनम्र लाइनें दो। बिना दबाव के।"
+  },
+  "why": {
+    "text": "Line *taiyaar* ho to *jhijhak kam* hoti hai. *Maangoge* tabhi order milega.",
+    "vo": "लाइन तैयार हो तो झिझक कम होती है। माँगोगे, तभी ऑर्डर मिलेगा।"
+  },
+  "cta": {
+    "share": "Us teammate ko bhejo jo demo ke baad order maangna bhool jaata hai.",
+    "keyword": "ORDER",
+    "vo": "सेव करो, और उस टीममेट को भेजो जो डेमो के बाद ऑर्डर माँगना भूल जाता है।"
+  },
+  "caption": "Demo achha gaya, par order maangne mein jhijhak? AI se line lo.\n\nApne AI assistant mein yeh likho: \"Give 3 polite lines to ask for the order after a demo. No pressure. Hinglish.\" Saath mein batao kya bechte ho aur customer kaun hai. Teen mein se jo line aapki apni bhasha jaisi lage, wahi chuno aur ek baar bolkar practice karo.\n\nSAVE karo agle demo se pehle ke liye.\nUs teammate ko bhejo jo demo ke baad order maangna bhool jaata hai.\n\nIs reel ki voice aur visuals AI se bane hain.\n\n#BharatAI #AITipsHindi #SalesTips #AIForBusiness #ChatGPTHindi",
+  "first_comment": "Demo ke baad order maangne ke liye aap kaunsi line bolte ho?"
+}

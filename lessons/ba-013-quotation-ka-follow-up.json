@@ -1,0 +1,32 @@
+{
+  "slug": "ba-013-quotation-ka-follow-up",
+  "n": 13,
+  "brand": "ba",
+  "lang": "hi",
+  "theme": "grid",
+  "chords": 0,
+  "speed": 1.12,
+  "hook": {
+    "text": "Quotation bheja, *jawab nahi aaya?* *AI se follow-up* likhwao.",
+    "vo": "कोटेशन भेजा, जवाब नहीं आया? ए आई से फ़ॉलो-अप लिखवाओ।"
+  },
+  "mistake": {
+    "text": "Roz wahi message: *\"Sir, quotation dekha kya?\"*",
+    "vo": "रोज़ वही मैसेज: सर, कोटेशन देखा क्या? जवाब फिर भी नहीं आता।"
+  },
+  "fix": {
+    "text": "\"No reply on my *quotation.* Write a *polite 2-line follow-up* with *one easy question.*\"",
+    "vo": "ए आई में लिखो: मेरे कोटेशन का जवाब नहीं आया। दो लाइन का विनम्र फ़ॉलो-अप लिखो, एक आसान सवाल के साथ।"
+  },
+  "why": {
+    "text": "*Aasaan sawal* ka jawab dena *aasaan* hota hai. Baat *phir shuru.*",
+    "vo": "आसान सवाल का जवाब देना आसान होता है। बात फिर शुरू।"
+  },
+  "cta": {
+    "share": "Us teammate ko bhejo jiska quotation jawab ke intezaar mein pada hai.",
+    "keyword": "FOLLOWUP",
+    "vo": "सेव करो, और उस टीममेट को भेजो जिसका कोटेशन जवाब के इंतज़ार में है।"
+  },
+  "caption": "Quotation bheja, jawab nahi aaya? AI se follow-up likhwao.\n\nApne AI assistant mein yeh likho: \"No reply on my quotation. Write a polite 2-line follow-up with one easy question.\" Saath mein batao kya becha aur quotation kab bheja. Aasaan sawal jaise \"Delivery is hafte chahiye ya agle?\" ka jawab dena customer ke liye aasaan hota hai. Bhejne se pehle naam aur detail khud check karo.\n\nSAVE karo agle quotation ke baad ke liye.\nUs teammate ko bhejo jiska quotation jawab ke intezaar mein pada hai.\n\nIs reel ki voice aur visuals AI se bane hain.\n\n#BharatAI #AITipsHindi #SalesTips #ChatGPTHindi #AIForBusiness",
+  "first_comment": "Quotation bhejne ke kitne din baad aap pehla follow-up karte ho?"
+}

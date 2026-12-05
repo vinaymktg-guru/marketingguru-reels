@@ -1,0 +1,32 @@
+{
+  "slug": "ba-014-reel-script-ai-se",
+  "n": 14,
+  "brand": "ba",
+  "lang": "hi",
+  "theme": "bokeh",
+  "chords": 2,
+  "speed": 1.12,
+  "hook": {
+    "text": "Reel banani hai par *kya bolein?* *Script AI se* likhwao.",
+    "vo": "रील बनानी है, पर क्या बोलें? स्क्रिप्ट ए आई से लिखवाओ।"
+  },
+  "mistake": {
+    "text": "Camera on karke *sochte rehna.* Das take, phir bhi *post nahi.*",
+    "vo": "कैमरा ऑन करके सोचते रहना। दस टेक, फिर भी पोस्ट नहीं।"
+  },
+  "fix": {
+    "text": "\"Write a *20-second reel script* for my *[business].* Hook, 3 points, *call to action.*\"",
+    "vo": "अपने ए आई असिस्टेंट में लिखो: मेरे बिज़नेस के लिए बीस सेकंड की रील स्क्रिप्ट लिखो। एक हुक, तीन पॉइंट, और एक कॉल टू एक्शन।"
+  },
+  "why": {
+    "text": "Script *haath mein* ho to *bolna aasaan,* reel *jaldi taiyaar.*",
+    "vo": "स्क्रिप्ट हाथ में हो तो बोलना आसान, और रील जल्दी तैयार।"
+  },
+  "cta": {
+    "share": "Us dost ko bhejo jo reel banana kal pe taalta hai.",
+    "keyword": "SCRIPT",
+    "vo": "सेव करो, और उस दोस्त को भेजो जो रील बनाना कल पे टालता है।"
+  },
+  "caption": "Reel banani hai par kya bolein? Script AI se likhwao.\n\nApne AI assistant mein yeh likho: \"Write a 20-second reel script for my [business]. Hook, 3 points, call to action.\" [business] ki jagah apna kaam likho, jaise mobile repair shop ya tiffin service, aur bolo \"simple Hinglish mein\". Script ko apne shabdon mein bolo aur wahi baat rakho jo aapke kaam ke baare mein sach hai.\n\nSAVE karo agli reel se pehle ke liye.\nUs dost ko bhejo jo reel banana kal pe taalta hai.\n\nIs reel ki voice aur visuals AI se bane hain.\n\n#BharatAI #AITipsHindi #AIForBusiness #ChatGPTHindi #SalesTips",
+  "first_comment": "Aapki agli reel kis topic par hogi?"
+}

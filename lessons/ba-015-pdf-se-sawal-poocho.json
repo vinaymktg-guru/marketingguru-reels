@@ -1,0 +1,33 @@
+{
+  "slug": "ba-015-pdf-se-sawal-poocho",
+  "n": 15,
+  "brand": "ba",
+  "lang": "hi",
+  "theme": "streaks",
+  "chords": 1,
+  "speed": 1.12,
+  "hook": {
+    "text": "Lamba *product PDF* padhne ka time nahi? *Usi se sawal* poocho.",
+    "vo": "लंबा प्रोडक्ट पी डी एफ़ पढ़ने का टाइम नहीं? उसी से सवाल पूछो।"
+  },
+  "mistake": {
+    "text": "Customer ke saamne *40 page ka brochure* palatte rehna.",
+    "vo": "कस्टमर के सामने चालीस पेज का ब्रोशर पलटते रहना।"
+  },
+  "fix": {
+    "label": "YEH KARO",
+    "text": "*Gemini Notebook* kholo. *Create New* dabao. *PDF* jodo. *Chat* mein sawal poocho.",
+    "vo": "जेमिनाई नोटबुक ऐप खोलो। क्रिएट न्यू दबाओ। अपना पी डी एफ़ जोड़ो। और चैट में सवाल पूछो।"
+  },
+  "why": {
+    "text": "Jawab *aapke PDF se* aata hai, *source ke saath.* Phir bhi *check* karo.",
+    "vo": "जवाब आपके पी डी एफ़ से आता है, सोर्स के साथ। फिर भी चेक ज़रूर करो।"
+  },
+  "cta": {
+    "share": "Us teammate ko bhejo jo brochure mein jawab dhoondhta rehta hai.",
+    "keyword": "PDF",
+    "vo": "सेव करो, और उस टीममेट को भेजो जो ब्रोशर में जवाब ढूँढता रहता है।"
+  },
+  "caption": "Lamba product PDF padhne ka time nahi? Usi se sawal poocho.\n\nTool in 30 sec: Google ka Gemini Notebook app kholo (Google Account se sign in), Create New dabao, source mein PDF chuno aur apna brochure ya catalogue jodo. Phir Chat mein seedha poocho, jaise \"Is model ki warranty kya hai?\" Jawab aapke PDF ke aadhar par aata hai aur saath mein source ka hawala hota hai. Yeh tool galti kar sakta hai, isliye rate aur warranty jaisi baat customer ko batane se pehle PDF mein khud dekh lo. Company ki gopniya file bina ijazat upload mat karo.\n\nSAVE karo agle naye product ke liye.\nUs teammate ko bhejo jo brochure mein jawab dhoondhta rehta hai.\n\nIs reel ki voice aur visuals AI se bane hain.\n\n#BharatAI #AITipsHindi #AIForBusiness #SalesTips #ChatGPTHindi",
+  "first_comment": "Aapke product ka sabse lamba document kaunsa hai: brochure, catalogue ya price list?"
+}
