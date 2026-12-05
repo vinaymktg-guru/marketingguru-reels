@@ -148,3 +148,15 @@ Reels pinned to commit 3f909add239baa08c8ebb2df844c15210b16fefd. Approval email 
 - Fri 11-Dec-2026: 028-sasta-nahi-value – uuid 2765311492627646841 (post id 455244725)
 - Sat 12-Dec-2026: 029-meeting-ke-baad-3-baatein – uuid 5466669816324507545 (post id 455244740)
 Note: add_repo tool was not available; the repo was already cloned in the session and push worked.
+
+## Bharat AI – week of 07-Dec-2026 (built Sat 05-Dec-2026 ~22:00 IST, scheduled run) – blogId 8084230, 19:00 IST, IG + FB, all DRAFTS (not approved yet)
+Reels pinned to commit cc508e2a11e695408b7583580f6367c9d9335dd3. Vinay replied "Approved" (28 Nov) on the 30-Nov thread: that was for that week only; no other replies.
+- Mon 07-Dec: reel ba-013-quotation-ka-follow-up – uuid 7105657188699425308 (post id 455564108)
+- Tue 08-Dec: carousel "5 prompts customer ke 5 objections" (Canva DAHc4M-RJCk, 7 slides: sochke batata hoon, budget nahi, purana supplier, boss se poochunga, baad mein call) – uuid -7804049221044518226 (post id 455564154)
+- Wed 09-Dec: reel ba-014-reel-script-ai-se – uuid -7349922240263731452 (post id 455564167)
+- Thu 10-Dec: reel ba-015-pdf-se-sawal-poocho (Gemini Notebook app: Create New > PDF > Chat; confirmed on support.google.com/gemininotebook/answer/16296687 and /answer/16215270; Google's help pages now call the product "Gemini Notebook", India and Hindi are listed) – uuid -463447170565455386 (post id 455564187)
+- Fri 11-Dec: carousel "Naye lead: AI se pehle vs AI ke baad" (Canva DAHc4AS8LJg, 6 slides: ideal customer types, first-call opening, referral message) – uuid 690689217131004153 (post id 455564206)
+- Sat 12-Dec: reel ba-016-order-maangne-ki-line (closing lines after demo) – uuid -7710482826589813349 (post id 455564229)
+Notes: Canva generate-image "quota_cooldown" again: only about 1 image per 5 minutes went through. Only the two covers are new pictures (MAHc4IVbLWk, MAHc4GZ4sBk); every other slide reuses earlier pictures with new text.
+First full builds ran 31-36 s; trimmed the vo lines to land at 28-31 s. Keep vo short (fix scene is the long one).
+Used-topic list for ba so far: mehenga hai, WhatsApp offer, Lens card copy, call prep 5 sawal, pehla message, IG caption, Gboard voice typing, pitch practice, meeting time, WhatsApp Status ideas, Translate camera, feature to benefit, quotation follow-up, reel script, Gemini Notebook PDF Q&A, order closing lines; carousels: 5 objections, new leads before/after.
