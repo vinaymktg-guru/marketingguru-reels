@@ -137,3 +137,14 @@ build.py: new opt-in "mistake": {"story": true} = gold narrative beat without th
 - Fri 04-Dec: sr-003-sudha-murty-postcard – uuid 5089841515151641523 (post id 447108451)
 - Sat 05-Dec: bt-003-goal-kaagaz-pe – uuid 8807688283978680013 (post id 447108463)
 - Sun 06-Dec: sr-004-dosa-plaza-poocho – uuid -2127201837135871804 (post id 447108478)
+
+## Daily Reels – week of 06-Dec-2026 (built Sat 05-Dec-2026 ~15:45 IST, scheduled run) – blogId 7623016, 13:00 IST, IG + FB + YouTube Shorts, all DRAFTS
+Reels pinned to commit 3f909add239baa08c8ebb2df844c15210b16fefd. Approval email thread 1a245b686401d232. No 13:00 or 20:00 posts existed for 6-12 Dec; only the 18:30 sr-004 Dosa Plaza on Sun (untouched). No Vinay replies with new rules on "Marketing Guru Daily Reels" threads. NEXT_WEEK.md had no topics, so picked from TOPICS.md (14, 36, 38, 39, M4, M5, X7).
+- Sun 06-Dec-2026: 023-kal-ke-aap-se-compare – uuid -882356453483000511 (post id 455244264)
+- Mon 07-Dec-2026: 024-mehenga-hai-kisse-compare – uuid 4913828371945967120 (post id 455244664)
+- Tue 08-Dec-2026: 025-brand-ek-line-hai – uuid -164148526362836524 (post id 455244680)
+- Wed 09-Dec-2026: 026-trust-me-nahi-proof – uuid 9133936472294641398 (post id 455244700)
+- Thu 10-Dec-2026: 027-ek-option-recommend-karo – uuid 8194396299961846225 (post id 455244713)
+- Fri 11-Dec-2026: 028-sasta-nahi-value – uuid 2765311492627646841 (post id 455244725)
+- Sat 12-Dec-2026: 029-meeting-ke-baad-3-baatein – uuid 5466669816324507545 (post id 455244740)
+Note: add_repo tool was not available; the repo was already cloned in the session and push worked.
