@@ -14,7 +14,7 @@ Common, universal sales lessons (B2B, field sales, retail, pharma, FMCG). One pe
 11. Blaming the territory -> grow one new account a week
 12. Selling to the wrong person -> find who really decides (USED 018)
 13. No preparation before a call -> 2-minute pre-call check (last visit note) (USED 017)
-14. Saying "trust me" -> show proof (a case, a number the customer knows)
+14. Saying "trust me" -> show proof (a case, a number the customer knows) (USED 026)
 15. Over-promising delivery -> under-promise, over-deliver
 16. Fear of rejection -> each "no" is data, ask what would change it
 17. Asking "Did you like it?" -> ask "What would stop you from starting?"
@@ -36,18 +36,18 @@ Common, universal sales lessons (B2B, field sales, retail, pharma, FMCG). One pe
 33. "Our product is the best" -> "Here's what changed for clients like you"
 34. Ending the day without a plan -> tomorrow's call list tonight
 35. Treating the review meeting as a report -> come with one problem and one plan
-36. Overloading the customer with options -> recommend one, explain why
+36. Overloading the customer with options -> recommend one, explain why (USED 027)
 37. Not knowing the customer's goal this month -> ask it every visit
-38. Reacting to "too expensive" with defence -> ask "compared to what?"
-39. Relying on memory -> note 3 facts after every meeting
+38. Reacting to "too expensive" with defence -> ask "compared to what?" (USED 024)
+39. Relying on memory -> note 3 facts after every meeting (USED 029)
 40. Waiting for motivation -> start the first call before 10 AM
 
 ## MARKETING (Hinglish)
 M1. Product nahi, problem becho -> customer ka dard pehle (USED 005)
 M2. Sabko bechne ki koshish -> ek clear customer chuno (USED 019)
 M3. Price kam karna hi strategy nahi -> value dikhao
-M4. Brand = jo customer aapke baare mein bolta hai jab aap room mein nahi ho
-M5. "Sasta" vs "value for money" -> positioning ka farak
+M4. Brand = jo customer aapke baare mein bolta hai jab aap room mein nahi ho (USED 025)
+M5. "Sasta" vs "value for money" -> positioning ka farak (USED 028)
 M6. Word of mouth -> khush customer se referral maangna (USED 021)
 M7. Ek line mein batao aap kya karte ho (elevator pitch) (USED 007)
 M8. Features list vs ek strong benefit
@@ -63,7 +63,7 @@ X3. Motivation ka intezaar mat karo, pehla call 10 baje se pehle (USED 016)
 X4. Target se darr nahi, plan se dosti
 X5. Aaj ka chhota kaam = kal ka bada result (1% roz)
 X6. Bura din, bura mahina nahi hota jab tak aap ruko nahi
-X7. Comparison team se nahi, kal ke aap se
+X7. Comparison team se nahi, kal ke aap se (USED 023)
 X8. Discipline > mood
 X9. Har rejection ke baad agla darwaza
 X10. Field mein izzat kamai jaati hai, maangi nahi jaati

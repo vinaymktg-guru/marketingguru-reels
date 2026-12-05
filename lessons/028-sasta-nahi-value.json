@@ -1,0 +1,42 @@
+{
+  "slug": "028-sasta-nahi-value",
+  "n": 28,
+  "lang": "hi",
+  "voice": "hm_omega",
+  "theme": "bokeh",
+  "chords": 0,
+  "hook": {
+    "text": "*\"Sabse sasta\"* banna *strategy nahi.*",
+    "vo": "सबसे सस्ता बनना स्ट्रैटेजी नहीं।"
+  },
+  "mistake": {
+    "text": "Har pitch mein: *\"Sir, market mein sabse sasta hai.\"*",
+    "vo": "हर पिच में, सर, मार्केट में सबसे सस्ता है।"
+  },
+  "fix": {
+    "text": "Bolo: *\"Sir, is daam mein aapko yeh 2 fayde milte hain.\"*",
+    "vo": "बोलो, सर, इस दाम में आपको ये दो फ़ायदे मिलते हैं।"
+  },
+  "why": {
+    "text": "Sasta *koi bhi* ban sakta hai. *Value for money* yaad rehta hai.",
+    "vo": "सस्ता कोई भी बन सकता है। वैल्यू फ़ॉर मनी याद रहता है।"
+  },
+  "cta": {
+    "share": "Us teammate ko bhejo jo har pitch \"sasta hai\" se shuru karta hai.",
+    "keyword": "FAYDA",
+    "ask": "agar agli pitch mein fayde bataoge",
+    "vo": "सेव करो, और उस टीममेट को भेजो जो हर पिच सस्ता है से शुरू करता है। और याद रखो..."
+  },
+  "caption": "\"Sabse sasta\" banna strategy nahi. Marketing tips in Hindi: positioning, sasta vs value for money.\n\nKal koi aur aapse sasta aa jayega, phir aapke paas bolne ko kya bachega? Daam ke saath fayde jodo: \"Sir, is daam mein aapko yeh 2 fayde milte hain.\" Value yaad rehti hai, sasta bhool jaate hain.\n\nSAVE karo apni agli pitch ke liye.\nUs teammate ko bhejo jo har pitch \"sasta hai\" se shuru karta hai.\n\nComment FAYDA agar agli pitch mein fayde bataoge.\n\n#TheMarketingGuru #MarketingTipsHindi #SalesTipsHindi #IndianEntrepreneur #SalesTraining",
+  "first_comment": "Aapke product ke 2 sabse bade fayde kya hain? Comment mein batao.",
+  "yt_title": "Sabse Sasta Banna Strategy Nahi | Marketing Tips in Hindi",
+  "yt_tags": [
+    "marketing tips in hindi",
+    "pricing strategy hindi",
+    "value for money",
+    "sales tips in hindi",
+    "marketing guru"
+  ],
+  "yt_description": "Marketing tips in Hindi: sabse sasta banne ki jagah value for money positioning, daam ke saath 2 fayde batao. Daily sales lessons from 25 years in field sales by Vinay Pandey, The Marketing Guru.\n\n#Positioning #MarketingTips #SalesLessonDaily #Shorts",
+  "speed": 1.12
+}

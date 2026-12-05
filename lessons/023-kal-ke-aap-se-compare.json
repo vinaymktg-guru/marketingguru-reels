@@ -1,0 +1,42 @@
+{
+  "slug": "023-kal-ke-aap-se-compare",
+  "n": 23,
+  "lang": "hi",
+  "voice": "hm_omega",
+  "theme": "grid",
+  "chords": 3,
+  "hook": {
+    "text": "Team se *compare* karna band karo.",
+    "vo": "टीम से कम्पेयर करना बंद करो।"
+  },
+  "mistake": {
+    "text": "\"Uska target poora, mera kyun nahi?\" Roz *doosron ki report.*",
+    "vo": "उसका टारगेट पूरा, मेरा क्यों नहीं? रोज़ दूसरों की रिपोर्ट देखना।"
+  },
+  "fix": {
+    "text": "Roz sirf ek sawaal: *\"Kal se ek call zyada kiya?\"*",
+    "vo": "रोज़ बस एक सवाल। कल से एक कॉल ज़्यादा किया?"
+  },
+  "why": {
+    "text": "Doosre ki race *aapke haath mein nahi.* Apni race *roz jeet sakte ho.*",
+    "vo": "दूसरे की रेस आपके हाथ में नहीं। अपनी रेस रोज़ जीत सकते हो।"
+  },
+  "cta": {
+    "share": "Us teammate ko bhejo jo roz doosron se compare karta hai.",
+    "keyword": "KAL",
+    "ask": "agar kal se behtar banoge",
+    "vo": "सेव करो, और उस टीममेट को भेजो जो रोज़ कम्पेयर करता है। और याद रखो..."
+  },
+  "caption": "Team se compare karna band karo. Sales motivation in Hindi: field sales mein asli competition kal ke aap se hai.\n\n\"Uska target poora, mera kyun nahi?\" Yeh sochke din kharab mat karo. Roz raat ek sawaal poocho: \"Kal se ek call zyada kiya?\" Chhota sa jeet, roz.\n\nSAVE karo apne mushkil din ke liye.\nUs teammate ko bhejo jo roz doosron se compare karta hai.\n\nComment KAL agar kal se behtar banoge.\n\n#TheMarketingGuru #HindiMotivation #SalesMotivation #FieldSales #SalesTipsHindi",
+  "first_comment": "Aaj aapne kal se ek cheez kya behtar ki? Comment mein batao.",
+  "yt_title": "Team Se Compare Karna Band Karo | Motivation in Hindi",
+  "yt_tags": [
+    "sales motivation hindi",
+    "motivation in hindi",
+    "field sales",
+    "sales training hindi",
+    "marketing guru"
+  ],
+  "yt_description": "Sales motivation in Hindi: team se compare karne ki jagah kal ke apne aap se compare karo, roz ek call zyada. Daily sales lessons from 25 years in field sales by Vinay Pandey, The Marketing Guru.\n\n#SalesMotivation #HindiMotivation #SalesLessonDaily #Shorts",
+  "speed": 1.12
+}
