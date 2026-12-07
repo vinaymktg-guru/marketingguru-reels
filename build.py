@@ -149,6 +149,30 @@ def make_bg(theme, seed):
             img.alpha_composite(sc); return img
     return bg
 
+def make_photo_bg(spec, fallback):
+    """Optional picture behind each scene. Lesson JSON: "images": {"hook": "assets/bg/x.jpg", "mistake": ..., ...}
+    or a scene-level "img". Missing scenes fall back to the animated theme. Slow zoom + navy scrim keep text readable."""
+    imgs = {s: spec.get('images', {}).get(s) or spec.get(s, {}).get('img') for s in ORDER}
+    if not any(imgs.values()): return None
+    cache = {}
+    def load(p):
+        if p not in cache:
+            im = Image.open(os.path.join(ROOT, p)).convert('RGB'); sc = max(W * 1.12 / im.width, H * 1.12 / im.height)
+            im = im.resize((int(im.width * sc), int(im.height * sc)), Image.LANCZOS)
+            yy = np.linspace(0, 1, H)[:, None]   # darker in the text band (middle) and bottom, picture shows at top
+            a = np.clip(0.42 + 0.33 * np.exp(-((yy - 0.5) / 0.22) ** 2) + 0.25 * np.clip((yy - 0.75) / 0.25, 0, 1), 0, 0.9)
+            ov = np.zeros((H, W, 4), np.uint8); ov[..., :3] = B['deep']; ov[..., 3] = (np.repeat(a, W, 1) * 255).astype(np.uint8)
+            cache[p] = (im, Image.fromarray(ov, 'RGBA'))
+        return cache[p]
+    def bg(t, s, u, d):
+        p = imgs.get(s)
+        if not p: return fallback(t)
+        im, ov = load(p); z = 1 + 0.08 * clamp(u / max(d, 0.1))   # Ken Burns push-in over the scene
+        cw, ch = int(W * 1.12 / z), int(H * 1.12 / z); x0 = (im.width - cw) // 2; y0 = (im.height - ch) // 2
+        fr = im.crop((x0, y0, x0 + cw, y0 + ch)).resize((W, H), Image.BILINEAR).convert('RGBA')
+        fr.alpha_composite(ov); return fr
+    return bg
+
 def logo():
     L = Image.new('RGBA', (W, 260), (0, 0, 0, 0)); d = ImageDraw.Draw(L); x, y = 70, 110
     if B.get('lockup'):   # full brand lockup file (mark + wordmark), drawn as is
@@ -286,8 +310,16 @@ def main():
     for s in ORDER: starts[s] = acc; acc += durs[s]
     total = round(acc, 2)
 
+    PB = make_photo_bg(spec, bg)
     def frame(t):
-        img = bg(t); lay = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+        if PB:   # current scene's picture; cross-fade into the next scene's picture over 0.35 s
+            cur = max((s for s in ORDER if starts[s] <= t), key=lambda s: starts[s], default=ORDER[0])
+            img = PB(t, cur, t - starts[cur], durs[cur]); i = ORDER.index(cur)
+            if i + 1 < len(ORDER):
+                nx = ORDER[i + 1]; f = smooth((t - (starts[nx] - 0.35)) / 0.35)
+                if f > 0: img = Image.blend(img, PB(t, nx, 0.0, durs[nx]), f)
+        else: img = bg(t)
+        lay = Image.new('RGBA', (W, H), (0, 0, 0, 0))
         for s in ORDER:
             u = t - starts[s]; d = durs[s]
             if -0.01 <= u <= d:
