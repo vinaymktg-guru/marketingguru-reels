@@ -30,8 +30,8 @@ BRANDS = {
                     ask='agar aaj se try karenge', tag='Har bachcha sabse achha deserve karta hai.')),
  'ba': dict(navy=(9, 24, 48), accent=(255, 138, 31), warm=(10, 46, 34), deep=(4, 10, 24), initials='B', arrow=True, lockup='ba_header_transparent.png',
             name='BHARAT AI', sub='@bharat_ai3110  ·  Sales, Marketing aur AI tips', handle='@bharat_ai3110', voice='hm_omega',
-            ui=dict(lesson='AI TIP #{n}', mistake='PURANA TAREEKA', fix='YEH PROMPT LIKHO', why='FAYDA',
-                    ask='agar aaj try karoge', tag='AI se kaam 10x fast. Roz ek tip.')),
+            ui=dict(lesson='AI TIP #{n}', mistake='पुराना तरीका', fix='ये Prompt लिखो', why='फ़ायदा', save='SAVE *करो।*', comment='Comment करो',
+                    ask='अगर आज try करोगे', tag='AI से काम 10x fast. रोज़ एक tip.')),
 }
 def _brand():
     try: return BRANDS[json.load(open(sys.argv[1])).get('brand', 'mg')]
@@ -48,6 +48,11 @@ def ease(x): x = clamp(x); return 1 - (1 - x) ** 3
 def smooth(x): x = clamp(x); return x * x * (3 - 2 * x)
 _D = ImageDraw.Draw(Image.new('RGB', (1, 1)))
 def tw(t, f): b = _D.textbbox((0, 0), t, font=f); return b[2] - b[0]
+def deva(t): return any('\u0900' <= c <= '\u097f' for c in t)
+def dfont(name, size, text):
+    """Font for one string: Hindi (Devanagari) text falls back to Poppins Bold, which has the script; Bebas/Cinzel do not."""
+    if not deva(text): return font(name, size)
+    return font('popb', int(size * (0.66 if name == 'bebas' else 0.9 if name == 'cinzel' else 1)))
 
 # ------------------------------------------------------------------ kinetic text
 def parse(text):
@@ -66,9 +71,9 @@ def layout(text, fname, size, maxw=900, maxlines=4, minsize=60):
     while True:
         f = font(fname, size); sp = tw(' ', f) + 4; lines = [[]]; cur = 0
         for w, g in words:
-            ww = tw(w, f)
+            wf = dfont(fname, size, w); ww = tw(w, wf)
             if lines[-1] and cur + sp + ww > maxw: lines.append([]); cur = 0
-            lines[-1].append((w, g, ww)); cur += (sp if cur else 0) + ww
+            lines[-1].append((w, g, ww, wf)); cur += (sp if cur else 0) + ww
         if (len(lines) <= maxlines and max(sum(x[2] for x in l) + sp * (len(l) - 1) for l in lines) <= maxw) or size <= minsize:
             asc, desc = f.getmetrics(); lh = int((asc + desc) * (0.92 if fname == 'bebas' else 1.15))
             return dict(lines=lines, f=f, sp=sp, lh=lh, h=lh * len(lines), n=len(words))
@@ -79,17 +84,19 @@ def draw_kinetic(layer, L, top, u, t0=0.0, stagger=0.09, base=WHITE, accent=GOLD
     d = ImageDraw.Draw(layer); k = 0
     for li, line in enumerate(L['lines']):
         lw = sum(x[2] for x in line) + L['sp'] * (len(line) - 1); x = (W - lw) // 2; y = top + li * L['lh']
-        for w, g, ww in line:
+        for w, g, ww, wf in line:
             a = ease((u - t0 - k * stagger) / 0.28)
             if a > 0.01:
                 dy = int(28 * (1 - a)); col = (accent if g else base) + (int(255 * a),)
-                if shadow: d.text((x + 3, y + dy + 5), w, font=L['f'], fill=(0, 0, 0, int(150 * a)))
-                d.text((x, y + dy), w, font=L['f'], fill=col)
+                if wf is L['f']: yy, anc = y + dy, 'la'
+                else: yy, anc = y + dy + L['f'].getmetrics()[0], 'ls'   # Hindi word: sit on the same baseline
+                if shadow: d.text((x + 3, yy + 5), w, font=wf, fill=(0, 0, 0, int(150 * a)), anchor=anc)
+                d.text((x, yy), w, font=wf, fill=col, anchor=anc)
             x += ww + L['sp']; k += 1
     return t0 + k * stagger + 0.28
 
 def pill(layer, cy, label, col, filled=False, a=1.0):
-    d = ImageDraw.Draw(layer); f = font('cinzel', 34); w = tw(label, f) + 70; x = (W - w) // 2
+    d = ImageDraw.Draw(layer); f = dfont('cinzel', 34, label); w = tw(label, f) + 70; x = (W - w) // 2
     if filled: d.rounded_rectangle((x, cy - 32, x + w, cy + 32), radius=32, fill=col + (int(255 * a),))
     else: d.rounded_rectangle((x, cy - 32, x + w, cy + 32), radius=32, outline=col + (int(255 * a),), width=4)
     d.text((W // 2, cy + 2), label, font=f, fill=(NAVY if filled else col) + (int(255 * a),), anchor='mm')
@@ -239,10 +246,10 @@ def scene_fns(spec):
         sv = layout(U['save'], 'bebas', 190)
         draw_kinetic(lay, sv, 470, u, 0.0, stagger=0.15)
         draw_kinetic(lay, sh, 720, u, 0.5, stagger=0.04, shadow=False)
-        b = ease((u - 1.0) / 0.4); kw = spec['cta']['keyword']; f = font('bebas', 110); pw = tw(kw, f) + 120
+        b = ease((u - 1.0) / 0.4); kw = spec['cta']['keyword']; f = dfont('bebas', 110, kw); pw = tw(kw, f) + 120
         top = 960 + int(40 * (1 - b))
         dr.rounded_rectangle((90, top - 30, W - 90, top + 300), radius=40, fill=NAVY + (int(215 * b),), outline=GOLD + (int(130 * b),), width=3)
-        dr.text((W // 2, top + 20), U['comment'], font=font('cinzel', 34), fill=GOLD + (int(255 * b),), anchor='mm')
+        dr.text((W // 2, top + 20), U['comment'], font=dfont('cinzel', 34, U['comment']), fill=GOLD + (int(255 * b),), anchor='mm')
         dr.rounded_rectangle(((W - pw) // 2, top + 55, (W + pw) // 2, top + 195), radius=70, fill=GOLD + (int(255 * b),))
         dr.text((W // 2, top + 128), kw, font=f, fill=NAVY + (int(255 * b),), anchor='mm')
         dr.text((W // 2, top + 245), spec['cta'].get('ask', U['ask']), font=font('pop', 30), fill=(255, 255, 255, int(220 * b)), anchor='mm')

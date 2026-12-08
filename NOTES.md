@@ -163,3 +163,4 @@ Used-topic list for ba so far: mehenga hai, WhatsApp offer, Lens card copy, call
 8 Dec 2026 ~06:45 IST: Vinay said "Approved" in chat. The two ba carousels are LIVE-scheduled (draft false, 19:00 IST): Tue 08-Dec post id 458687385 (uuid -7804049221044518226, cinematic + TIP badge, Devanagari),
 Fri 11-Dec post id 458687397 (uuid 690689217131004153, new style, Canva DAHdGKeS0Cc). Captions/first comments now Devanagari + English.
 The three reels (Wed ba-014, Thu ba-015, Sat ba-016) are STILL DRAFTS: on-screen text is Roman Hinglish and Vinay has not said whether to convert or post as is. Mon 07-Dec reel ba-013 was never approved and did not post.
+8 Dec 2026: Vinay chose to convert the three remaining ba reels to Devanagari + English on screen. ba-014/015/016 re-rendered (same vo), captions converted, and set LIVE (see commit for pinned URLs).

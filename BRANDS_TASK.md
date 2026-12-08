@@ -71,3 +71,5 @@ Replaces the navy chat-box look for ba carousels. Full-bleed cinematic AI pictur
 - 8 Dec 2026: Vinay chose the "New Style" for the Fri 11-Dec post: cinematic cover + numbered inner slides with the picture dimmed behind the text on every slide + cinematic last slide.
   Design DAHdGKeS0Cc (renamed "BA 11-Dec-2026 – Carousel – Naye lead ... (new style)") is now the posted version and the template to copy for this style; old DAHc4AS8LJg is unused.
   Metricool draft uuid 690689217131004153 carries it (still a draft).
+- Reels too (Vinay chose this on 8 Dec 2026): ba on-screen text = Hindi in Devanagari + English words in English, same as carousels; captions and first comments too.
+  build.py now draws any Devanagari word in Poppins Bold (dfont) and the ba labels are Devanagari. Write lesson "text" fields that way from now on; "vo" stays Devanagari.

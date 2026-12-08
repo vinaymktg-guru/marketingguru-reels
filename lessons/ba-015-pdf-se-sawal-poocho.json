@@ -7,27 +7,27 @@
   "chords": 1,
   "speed": 1.12,
   "hook": {
-    "text": "Lamba *product PDF* padhne ka time nahi? *Usi se sawal* poocho.",
+    "text": "लंबा *Product PDF* पढ़ने का time नहीं? *उसी से सवाल* पूछो।",
     "vo": "लंबा प्रोडक्ट पी डी एफ़ पढ़ने का टाइम नहीं? उसी से सवाल पूछो।"
   },
   "mistake": {
-    "text": "Customer ke saamne *40 page ka brochure* palatte rehna.",
+    "text": "Customer के सामने *40 page का brochure* पलटते रहना।",
     "vo": "कस्टमर के सामने चालीस पेज का ब्रोशर पलटते रहना।"
   },
   "fix": {
-    "label": "YEH KARO",
-    "text": "*Gemini Notebook* kholo. *Create New* dabao. *PDF* jodo. *Chat* mein sawal poocho.",
+    "label": "ये करो",
+    "text": "*Gemini Notebook* खोलो। *Create New* दबाओ। *PDF* जोड़ो। *Chat* में सवाल पूछो।",
     "vo": "जेमिनाई नोटबुक ऐप खोलो। क्रिएट न्यू दबाओ। अपना पी डी एफ़ जोड़ो। और चैट में सवाल पूछो।"
   },
   "why": {
-    "text": "Jawab *aapke PDF se* aata hai, *source ke saath.* Phir bhi *check* karo.",
+    "text": "जवाब *आपके PDF से* आता है, *source के साथ।* फिर भी *check* करो।",
     "vo": "जवाब आपके पी डी एफ़ से आता है, सोर्स के साथ। फिर भी चेक ज़रूर करो।"
   },
   "cta": {
-    "share": "Us teammate ko bhejo jo brochure mein jawab dhoondhta rehta hai.",
+    "share": "उस teammate को भेजो जो brochure में जवाब ढूँढता रहता है।",
     "keyword": "PDF",
     "vo": "सेव करो, और उस टीममेट को भेजो जो ब्रोशर में जवाब ढूँढता रहता है।"
   },
-  "caption": "Lamba product PDF padhne ka time nahi? Usi se sawal poocho.\n\nTool in 30 sec: Google ka Gemini Notebook app kholo (Google Account se sign in), Create New dabao, source mein PDF chuno aur apna brochure ya catalogue jodo. Phir Chat mein seedha poocho, jaise \"Is model ki warranty kya hai?\" Jawab aapke PDF ke aadhar par aata hai aur saath mein source ka hawala hota hai. Yeh tool galti kar sakta hai, isliye rate aur warranty jaisi baat customer ko batane se pehle PDF mein khud dekh lo. Company ki gopniya file bina ijazat upload mat karo.\n\nSAVE karo agle naye product ke liye.\nUs teammate ko bhejo jo brochure mein jawab dhoondhta rehta hai.\n\nIs reel ki voice aur visuals AI se bane hain.\n\n#BharatAI #AITipsHindi #AIForBusiness #SalesTips #ChatGPTHindi",
-  "first_comment": "Aapke product ka sabse lamba document kaunsa hai: brochure, catalogue ya price list?"
+  "caption": "लंबा product PDF पढ़ने का time नहीं? उसी से सवाल पूछो।\n\nTool in 30 sec: Google का Gemini Notebook app खोलो (Google Account से sign in), Create New दबाओ, source में PDF चुनो और अपना brochure या catalogue जोड़ो। फिर Chat में सीधा पूछो, जैसे \"इस model की warranty क्या है?\" जवाब आपके PDF के आधार पर आता है और साथ में source का हवाला होता है। ये tool गलती कर सकता है, इसलिए rate और warranty जैसी बात customer को बताने से पहले PDF में खुद देख लो। Company की गोपनीय file बिना इजाज़त upload मत करो।\n\nSAVE करो अगले नए product के लिए।\nउस teammate को भेजो जो brochure में जवाब ढूँढता रहता है।\n\nइस reel की voice और visuals AI से बने हैं।\n\n#BharatAI #AITipsHindi #AIForBusiness #SalesTips #ChatGPTHindi",
+  "first_comment": "आपके product का सबसे लंबा document कौन सा है: brochure, catalogue या price list?"
 }

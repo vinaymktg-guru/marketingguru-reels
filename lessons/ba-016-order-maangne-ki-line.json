@@ -7,11 +7,11 @@
   "chords": 3,
   "speed": 1.12,
   "hook": {
-    "text": "Demo achha gaya, par *order maangne mein jhijhak?* AI se *line* lo.",
+    "text": "Demo अच्छा गया, पर *Order माँगने में झिझक?* AI से *line* लो।",
     "vo": "डेमो अच्छा गया, पर ऑर्डर माँगने में झिझक? ए आई से लाइन लो।"
   },
   "mistake": {
-    "text": "\"Theek hai sir, *soch ke bata dijiye.*\" Aur order *latak gaya.*",
+    "text": "\"ठीक है sir, *सोच के बता दीजिए।*\" और order *लटक गया।*",
     "vo": "ठीक है सर, सोच के बता दीजिए। और ऑर्डर लटक गया।"
   },
   "fix": {
@@ -19,14 +19,14 @@
     "vo": "ए आई में लिखो: डेमो के बाद ऑर्डर माँगने के लिए तीन विनम्र लाइनें दो। बिना दबाव के।"
   },
   "why": {
-    "text": "Line *taiyaar* ho to *jhijhak kam* hoti hai. *Maangoge* tabhi order milega.",
+    "text": "Line *तैयार* हो तो *झिझक कम* होती है। *माँगोगे* तभी order मिलेगा।",
     "vo": "लाइन तैयार हो तो झिझक कम होती है। माँगोगे, तभी ऑर्डर मिलेगा।"
   },
   "cta": {
-    "share": "Us teammate ko bhejo jo demo ke baad order maangna bhool jaata hai.",
+    "share": "उस teammate को भेजो जो demo के बाद order माँगना भूल जाता है।",
     "keyword": "ORDER",
     "vo": "सेव करो, और उस टीममेट को भेजो जो डेमो के बाद ऑर्डर माँगना भूल जाता है।"
   },
-  "caption": "Demo achha gaya, par order maangne mein jhijhak? AI se line lo.\n\nApne AI assistant mein yeh likho: \"Give 3 polite lines to ask for the order after a demo. No pressure. Hinglish.\" Saath mein batao kya bechte ho aur customer kaun hai. Teen mein se jo line aapki apni bhasha jaisi lage, wahi chuno aur ek baar bolkar practice karo.\n\nSAVE karo agle demo se pehle ke liye.\nUs teammate ko bhejo jo demo ke baad order maangna bhool jaata hai.\n\nIs reel ki voice aur visuals AI se bane hain.\n\n#BharatAI #AITipsHindi #SalesTips #AIForBusiness #ChatGPTHindi",
-  "first_comment": "Demo ke baad order maangne ke liye aap kaunsi line bolte ho?"
+  "caption": "Demo अच्छा गया, पर order माँगने में झिझक? AI से line लो।\n\nअपने AI assistant में ये लिखो: \"Give 3 polite lines to ask for the order after a demo. No pressure. Hinglish.\" साथ में बताओ क्या बेचते हो और customer कौन है। तीन में से जो line आपकी अपनी भाषा जैसी लगे, वही चुनो और एक बार बोलकर practice करो।\n\nSAVE करो अगले demo से पहले के लिए।\nउस teammate को भेजो जो demo के बाद order माँगना भूल जाता है।\n\nइस reel की voice और visuals AI से बने हैं।\n\n#BharatAI #AITipsHindi #SalesTips #AIForBusiness #ChatGPTHindi",
+  "first_comment": "Demo के बाद order माँगने के लिए आप कौन सी line बोलते हो?"
 }
