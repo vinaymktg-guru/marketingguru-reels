@@ -54,3 +54,14 @@ Replaces the navy chat-box look for ba carousels. Full-bleed cinematic AI pictur
 - Slide plan: cover, one idea per slide (white = label or "Pehle: ...", saffron = the prompt to copy), last slide "Follow @bharat_ai3110".
   Tue = 5 prompts (7 slides), Fri = before vs after AI (6 slides). Caption line: "Is post ke visuals AI se bane hain."
 - Check every thumbnail for religious buildings/symbols in the background and regenerate if any (the first hilltop image MAHblNayL1I has a spire: do not use).
+
+## Bharat AI carousels: Vinay's feedback of 8 Dec 2026 (chat)
+- Script: Hindi words in Devanagari, English words in English ("रोज़ एक AI टिप", "अभी Budget नहीं"). Prompts to copy stay in English. He said this "will connect better".
+  Applied to the 8-Dec and 11-Dec carousels and their captions. Devanagari lines need font_weight bold (the condensed font has no Hindi glyphs, Canva falls back).
+- Tip number must stand apart from the heading: not "1. heading". Use a saffron pill "TIP 1 / 5" above the heading (cinematic slides) or a big saffron numeral (minimal slides).
+- Patterns may be mixed ("you can do like this also + mix of all pattern"). He shared reference carousels: dark text-only slides with a big accent numeral, bold left-aligned heading,
+  small footer (name left, page count "2/6" right); picture cover with a big title; cover with the number in the accent colour and a highlight pill on the key phrase.
+  Use these as LAYOUT ideas only, in Bharat AI colours, logo and hero: never copy another creator's name, photo, wording or branding.
+  Sample: Canva DAHdGKeS0Cc "BA SAMPLE – Minimal numbered carousel" = cinematic cover + navy #091830 text slides (numeral 200 px saffron at top 440, heading 80 px at 690,
+  prompt 64 px saffron at 815, footer 30 px #9AA7BD at 1320, all left 90, width 900) + cinematic last slide. Text slides need no AI picture, so they avoid the Canva image cooldown.
+  Not yet confirmed by Vinay as approved for posting; ask in the weekly email which pattern he prefers.
