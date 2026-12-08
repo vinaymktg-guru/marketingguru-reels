@@ -68,3 +68,6 @@ Replaces the navy chat-box look for ba carousels. Full-bleed cinematic AI pictur
 - Pictures (Vinay, 8 Dec 2026): "Pic are necessary many times. First page is mandatory." The COVER always carries a picture. Inner slides: sometimes text-only,
   sometimes the picture on every slide as a dimmed/blurred background. Canva edit tools cannot blur, so dim it: full-page image at the back + full-page navy #091830
   rectangle at opacity 0.8 above it, then the text (sample DAHdGKeS0Cc slide 3). Any slide with a picture keeps the small "Visual AI से बना है" label.
+- 8 Dec 2026: Vinay chose the "New Style" for the Fri 11-Dec post: cinematic cover + numbered inner slides with the picture dimmed behind the text on every slide + cinematic last slide.
+  Design DAHdGKeS0Cc (renamed "BA 11-Dec-2026 – Carousel – Naye lead ... (new style)") is now the posted version and the template to copy for this style; old DAHc4AS8LJg is unused.
+  Metricool draft uuid 690689217131004153 carries it (still a draft).
