@@ -65,3 +65,6 @@ Replaces the navy chat-box look for ba carousels. Full-bleed cinematic AI pictur
   Sample: Canva DAHdGKeS0Cc "BA SAMPLE – Minimal numbered carousel" = cinematic cover + navy #091830 text slides (numeral 200 px saffron at top 440, heading 80 px at 690,
   prompt 64 px saffron at 815, footer 30 px #9AA7BD at 1320, all left 90, width 900) + cinematic last slide. Text slides need no AI picture, so they avoid the Canva image cooldown.
   Not yet confirmed by Vinay as approved for posting; ask in the weekly email which pattern he prefers.
+- Pictures (Vinay, 8 Dec 2026): "Pic are necessary many times. First page is mandatory." The COVER always carries a picture. Inner slides: sometimes text-only,
+  sometimes the picture on every slide as a dimmed/blurred background. Canva edit tools cannot blur, so dim it: full-page image at the back + full-page navy #091830
+  rectangle at opacity 0.8 above it, then the text (sample DAHdGKeS0Cc slide 3). Any slide with a picture keeps the small "Visual AI से बना है" label.
