@@ -2,6 +2,7 @@ import os, sys, asyncio
 os.chdir('/home/claude/mbc')
 exec(open('/home/claude/mbc/helpers.py').read())
 OUT="/home/claude/mbc/wk14/out"; os.makedirs(OUT,exist_ok=True)
+EXP["vijaylaxmi"]=("vijaylaxmi.jpg","Dt. Vijaylaxmi","MSc Food &amp; Nutrition","@dt.vijaylaxmi","center 20%")
 
 ICONS["glass"]=f'<svg width="240" height="240" viewBox="0 0 200 200"><circle cx="100" cy="100" r="96" fill="{CREAM}"></circle><path d="M66 50 H134 L124 156 H76 Z" fill="#FFFFFF" stroke="{PLUM}" stroke-width="7" stroke-linejoin="round"></path><path d="M70 84 H130 L123 152 H77 Z" fill="{PLUM}"></path><circle cx="150" cy="60" r="8" fill="{GOLD}"></circle></svg>'
 ICONS["flame"]=f'<svg width="240" height="240" viewBox="0 0 200 200"><circle cx="100" cy="100" r="96" fill="{CREAM}"></circle><path d="M100 40 C128 74 142 96 136 124 A36 36 0 0 1 64 124 C60 104 72 92 82 80 C84 96 92 102 98 104 C94 82 96 62 100 40 Z" fill="{PLUM}"></path><path d="M100 98 C112 112 116 124 110 136 A12 12 0 0 1 90 136 C86 124 92 112 100 98 Z" fill="{GOLD}"></path></svg>'
@@ -126,7 +127,7 @@ S[k+"-3"]=wrap(f'''{header(True,counter="3/4")}
         checkrow("Baith ke khaaiye","Baby ko sula ke, khade khade nahi. 10 minute sirf aapke.",True,CHECK)],52,60)}
 <div style="margin-top:40px;font-size:30px;color:#F3DCE7;line-height:1.4">Doodh pilane wali maa ko roz thoda extra khana aur bharpoor paani chahiye.</div>
 {footer(True,right="Source: ICMR-NIN (2024)")}''',PLUM)
-S[k+"-4"]=share_slide("4/4","Us maa ko bhejiye jo sabki thaali sajati hai, apni nahi.","Aaj uski thaali bhi bhari ho.","Comment kijiye: aaj aapki thaali mein <b style='color:#6D1B4F'>kitne rang</b> the?","priyanka","Source: ICMR-NIN (2024)",False,"heart","m4")
+S[k+"-4"]=share_slide("4/4","Us maa ko bhejiye jo sabki thaali sajati hai, apni nahi.","Aaj uski thaali bhi bhari ho.","Comment kijiye: aaj aapki thaali mein <b style='color:#6D1B4F'>kitne rang</b> the?","vijaylaxmi","Source: ICMR-NIN (2024)",False,"heart","m4")
 
 # ================= FRI 18 Dec: Ek Maa Ki Diary – woh meri nakal karta hai (Prerna tip) =================
 k="2026-12-18_2030_diary-meri-nakal"
