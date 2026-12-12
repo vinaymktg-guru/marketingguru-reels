@@ -210,7 +210,7 @@ def scene_fns(spec):
     def hook(lay, u, d):
         top = 900 - h['h'] // 2
         pill(lay, top - 90, spec['hook'].get('label', U['lesson'].format(n=spec['n'])), GOLD, a=ease(u / 0.3))
-        draw_kinetic(lay, h, top, u, 0.1, stagger=0.11)
+        draw_kinetic(lay, h, top, u, spec['hook'].get('t0', 0.1), stagger=spec['hook'].get('stagger', 0.11))
     S['hook'] = hook
     m = layout(spec['mistake']['text'], 'bebas', 130, maxlines=4)
     def mistake(lay, u, d):
@@ -307,6 +307,10 @@ def music(dur, ci, bpm=88):
 def main():
     path = sys.argv[1]; preview = '--preview' in sys.argv
     spec = json.load(open(path)); slug = spec['slug']; outdir = os.path.join(ROOT, 'reels'); os.makedirs(outdir, exist_ok=True)
+    # opt-in short reels: "scenes": ["hook", "fix", "cta"] plays only those scenes (default = all five)
+    if spec.get('scenes'):
+        ORDER[:] = [x for x in ['hook', 'mistake', 'fix', 'why', 'cta'] if x in spec['scenes']]
+    for x in ('mistake', 'why'): spec.setdefault(x, {'text': '.', 'vo': ''})
     S = scene_fns(spec); bg = make_bg(spec.get('theme', 'bokeh'), spec['n']); LOGO = logo()
     if preview:
         durs = {s: MIN[s] + 0.6 for s in ORDER}; clips = None
@@ -338,9 +342,9 @@ def main():
 
     if preview:
         pts = [starts[s] + durs[s] * 0.8 for s in ORDER]
-        sheet = Image.new('RGB', (5 * 300 + 40, 534), (0, 0, 0))
+        sheet = Image.new('RGB', (len(pts) * 310 - 10, 534), (0, 0, 0))
         for i, tt in enumerate(pts): sheet.paste(frame(tt).resize((300, 534)), (i * 310, 0))
-        sheet.save(os.path.join(outdir, slug + '_preview.png')); frame(pts[2]).save(os.path.join(outdir, slug + '_fix.jpg'), quality=85)
+        sheet.save(os.path.join(outdir, slug + '_preview.png')); frame(pts[ORDER.index('fix') if 'fix' in ORDER else 0]).save(os.path.join(outdir, slug + '_fix.jpg'), quality=85)
         print('preview', total); return
 
     import soundfile as sf
