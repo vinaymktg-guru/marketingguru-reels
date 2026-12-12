@@ -1,0 +1,42 @@
+{
+  "slug": "036-sirf-dost-customer-mat-milo",
+  "n": 36,
+  "lang": "hi",
+  "voice": "hm_omega",
+  "theme": "streaks",
+  "chords": 0,
+  "hook": {
+    "text": "Sirf *dost customers* se mat milo.",
+    "vo": "सिर्फ़ दोस्त कस्टमर्स से मत मिलो।"
+  },
+  "mistake": {
+    "text": "Chai wale customer ke paas *roz ek ghanta.* Naya customer *chhoot gaya.*",
+    "vo": "चाय वाले कस्टमर के पास रोज़ एक घंटा। नया कस्टमर छूट गया।"
+  },
+  "fix": {
+    "text": "Har din *ek ghanta* us customer ko do *jahan growth hai.*",
+    "vo": "हर दिन एक घंटा उस कस्टमर को दो जहाँ ग्रोथ है।"
+  },
+  "why": {
+    "text": "Dost customer *aaj ka order* deta hai. Naya customer *kal ka target.*",
+    "vo": "दोस्त कस्टमर आज का ऑर्डर देता है। नया कस्टमर कल का टारगेट।"
+  },
+  "cta": {
+    "share": "Us teammate ko bhejo jo roz wahi 5 dukaan jaata hai.",
+    "keyword": "GROWTH",
+    "ask": "agar kal ek naya customer miloge",
+    "vo": "सेव करो, और उस टीममेट को भेजो जो रोज़ वही पाँच दुकान जाता है। और याद रखो..."
+  },
+  "caption": "Sirf dost customers se mat milo. Sales tips in Hindi: field sales mein time sahi jagah lagao.\n\nJahan chai milti hai, wahan roz ek ghanta nikal jaata hai, aur naya customer chhoot jaata hai. Har din ek ghanta us customer ko do jahan growth hai. Dost customer aaj ka order deta hai, naya customer kal ka target poora karta hai.\n\nSAVE karo apne kal ke plan ke liye.\nUs teammate ko bhejo jo roz wahi 5 dukaan jaata hai.\n\nComment GROWTH agar kal ek naya customer miloge.\n\n#TheMarketingGuru #SalesTipsHindi #FieldSales #SalesTraining #SalesMotivation",
+  "first_comment": "Aapke area mein kaunsa customer hai jahan abhi tak time nahi diya? Comment mein batao.",
+  "yt_title": "Sirf Dost Customers Se Mat Milo | Sales Tips in Hindi",
+  "yt_tags": [
+    "sales tips in hindi",
+    "field sales tips",
+    "new customer kaise banaye",
+    "sales training hindi",
+    "marketing guru"
+  ],
+  "yt_description": "Sales tips in Hindi: sirf friendly customers ke paas time mat bitao, roz ek ghanta growth wale naye customer ko do. Field sales territory planning. Daily sales lessons from 25 years in field sales by Vinay Pandey, The Marketing Guru.\n\n#FieldSales #SalesTips #SalesLessonDaily #Shorts",
+  "speed": 1.12
+}

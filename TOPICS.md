@@ -9,7 +9,7 @@ Common, universal sales lessons (B2B, field sales, retail, pharma, FMCG). One pe
 6. Ending a call without a next step -> always book the next date (USED 006)
 7. Opening with "Any requirement, sir?" -> open with their problem (USED 004)
 8. Arguing with an objection -> agree, then ask one more question (USED 020)
-9. Visiting only friendly customers -> spend time where the growth is
+9. Visiting only friendly customers -> spend time where the growth is (USED 036)
 10. Writing reports at month-end -> plan the first week
 11. Blaming the territory -> grow one new account a week
 12. Selling to the wrong person -> find who really decides (USED 018)
@@ -17,14 +17,14 @@ Common, universal sales lessons (B2B, field sales, retail, pharma, FMCG). One pe
 14. Saying "trust me" -> show proof (a case, a number the customer knows) (USED 026)
 15. Over-promising delivery -> under-promise, over-deliver
 16. Fear of rejection -> each "no" is data, ask what would change it
-17. Asking "Did you like it?" -> ask "What would stop you from starting?"
+17. Asking "Did you like it?" -> ask "What would stop you from starting?" (USED 031)
 18. Long WhatsApp messages -> 2 lines + 1 question (USED 022)
 19. Ignoring small customers -> small accounts become big ones
 20. Not using the customer's name -> remember names and details
 21. Closing too late -> ask for the order when buying signals show (USED 013)
 22. Complaining about competition -> know your 3 differences by heart
 23. Missing the gatekeeper -> respect and remember the receptionist/assistant (USED 011)
-24. Generic thank-you -> specific follow-up within 24 hours
+24. Generic thank-you -> specific follow-up within 24 hours (USED 034)
 25. Selling price instead of value -> show cost of not buying
 26. One-way presentations -> ask a question every 60 seconds
 27. Promising to "send details" -> send them the same day (USED 015)
@@ -37,7 +37,7 @@ Common, universal sales lessons (B2B, field sales, retail, pharma, FMCG). One pe
 34. Ending the day without a plan -> tomorrow's call list tonight
 35. Treating the review meeting as a report -> come with one problem and one plan
 36. Overloading the customer with options -> recommend one, explain why (USED 027)
-37. Not knowing the customer's goal this month -> ask it every visit
+37. Not knowing the customer's goal this month -> ask it every visit (USED 032)
 38. Reacting to "too expensive" with defence -> ask "compared to what?" (USED 024)
 39. Relying on memory -> note 3 facts after every meeting (USED 029)
 40. Waiting for motivation -> start the first call before 10 AM
@@ -50,9 +50,9 @@ M4. Brand = jo customer aapke baare mein bolta hai jab aap room mein nahi ho (US
 M5. "Sasta" vs "value for money" -> positioning ka farak (USED 028)
 M6. Word of mouth -> khush customer se referral maangna (USED 021)
 M7. Ek line mein batao aap kya karte ho (elevator pitch) (USED 007)
-M8. Features list vs ek strong benefit
+M8. Features list vs ek strong benefit (USED 035)
 M9. Customer ki bhasha mein bolo, company ki nahi (USED 012)
-M10. Consistency branding hai: roz dikho
+M10. Consistency branding hai: roz dikho (USED 030)
 M11. Competition ki burai mat karo, apna farak batao (USED 014)
 M12. Social proof: "aap jaise customers ne..." (only real examples)
 
@@ -64,6 +64,6 @@ X4. Target se darr nahi, plan se dosti
 X5. Aaj ka chhota kaam = kal ka bada result (1% roz)
 X6. Bura din, bura mahina nahi hota jab tak aap ruko nahi
 X7. Comparison team se nahi, kal ke aap se (USED 023)
-X8. Discipline > mood
+X8. Discipline > mood (USED 033)
 X9. Har rejection ke baad agla darwaza
 X10. Field mein izzat kamai jaati hai, maangi nahi jaati

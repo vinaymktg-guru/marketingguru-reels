@@ -1,0 +1,42 @@
+{
+  "slug": "032-is-mahine-ka-goal-pucho",
+  "n": 32,
+  "lang": "hi",
+  "voice": "hm_omega",
+  "theme": "grid",
+  "chords": 0,
+  "hook": {
+    "text": "Har visit pe *ek sawaal* zaroor pucho.",
+    "vo": "हर विज़िट पे एक सवाल ज़रूर पूछो।"
+  },
+  "mistake": {
+    "text": "Seedha product list kholi: *\"Sir, yeh naya aaya hai.\"*",
+    "vo": "सीधा प्रोडक्ट लिस्ट खोली। सर, ये नया आया है।"
+  },
+  "fix": {
+    "text": "Pehle pucho: *\"Sir, is mahine aapka sabse bada goal kya hai?\"*",
+    "vo": "पहले पूछो। सर, इस महीने आपका सबसे बड़ा गोल क्या है?"
+  },
+  "why": {
+    "text": "Unka goal pata ho, to *pitch apne aap* sahi banti hai.",
+    "vo": "उनका गोल पता हो, तो पिच अपने आप सही बनती है।"
+  },
+  "cta": {
+    "share": "Us teammate ko bhejo jo seedha product list kholta hai.",
+    "keyword": "GOAL",
+    "ask": "agar kal ke visit pe poochoge",
+    "vo": "सेव करो, और उस टीममेट को भेजो जो सीधा प्रोडक्ट लिस्ट खोलता है। और याद रखो..."
+  },
+  "caption": "Har visit pe ek sawaal zaroor pucho. Sales tips in Hindi: retailer aur distributor visit ka sahi opening.\n\nSeedha product list kholne se pehle pucho: \"Sir, is mahine aapka sabse bada goal kya hai?\" Unka goal pata ho, to aap wahi baat karoge jo unke kaam ki hai, aur pitch apne aap sahi banegi.\n\nSAVE karo apne agle visit ke liye.\nUs teammate ko bhejo jo seedha product list kholta hai.\n\nComment GOAL agar kal ke visit pe poochoge.\n\n#TheMarketingGuru #SalesTipsHindi #FieldSales #SalesTraining #SalesMotivation",
+  "first_comment": "Aapke customer ka is mahine ka goal kya hai, aapko pata hai? Comment mein batao.",
+  "yt_title": "Har Visit Pe Yeh Sawaal Pucho | Sales Tips in Hindi",
+  "yt_tags": [
+    "sales tips in hindi",
+    "customer visit tips",
+    "field sales tips",
+    "sales training hindi",
+    "marketing guru"
+  ],
+  "yt_description": "Sales tips in Hindi: har customer visit pe pehle unka is mahine ka goal pucho, phir pitch karo. Field sales opening ka simple tareeka. Daily sales lessons from 25 years in field sales by Vinay Pandey, The Marketing Guru.\n\n#FieldSales #SalesTips #SalesLessonDaily #Shorts",
+  "speed": 1.12
+}
