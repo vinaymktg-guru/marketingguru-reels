@@ -1,0 +1,32 @@
+{
+  "slug": "ba-020-review-maangne-ka-message",
+  "n": 20,
+  "brand": "ba",
+  "lang": "hi",
+  "theme": "bokeh",
+  "chords": 3,
+  "speed": 1.12,
+  "hook": {
+    "text": "Customer *खुश* है, पर *Review* माँगने में झिझक? AI से *message* लो।",
+    "vo": "कस्टमर खुश है, पर रिव्यू माँगने में झिझक? ए आई से मैसेज लो।"
+  },
+  "mistake": {
+    "text": "\"Sir, *review दे देना please.*\" और customer *भूल गया।*",
+    "vo": "सर, रिव्यू दे देना प्लीज़। और कस्टमर भूल गया।"
+  },
+  "fix": {
+    "text": "\"Write a *2-line message* asking a happy customer for a *review*. *Polite. Hinglish.*\"",
+    "vo": "ए आई में लिखो: खुश कस्टमर से रिव्यू माँगने के लिए दो लाइन का विनम्र मैसेज लिखो।"
+  },
+  "why": {
+    "text": "*सही समय* पर, *साफ़ शब्दों* में माँगो। साथ में *link* भेजो।",
+    "vo": "सही समय पर, साफ़ शब्दों में माँगो। साथ में लिंक भेजो, तो कस्टमर का काम आसान।"
+  },
+  "cta": {
+    "share": "उस दोस्त को भेजो जिसके customer खुश हैं पर review कम हैं।",
+    "keyword": "REVIEW",
+    "vo": "सेव करो, और उस दोस्त को भेजो जिसके कस्टमर खुश हैं, पर रिव्यू कम हैं।"
+  },
+  "caption": "Customer खुश है, पर review माँगने में झिझक? AI से message लो।\n\nअपने AI assistant में ये लिखो: \"Write a 2-line message asking a happy customer for a review. Polite. Hinglish.\" साथ में बताओ क्या बेचा और customer को क्या अच्छा लगा। Message के साथ review का link भेजो ताकि customer को ढूँढना न पड़े। Review सिर्फ़ असली customer से माँगो, खुद कभी मत लिखो।\n\nSAVE करो अगली delivery के बाद के लिए।\nउस दोस्त को भेजो जिसके customer खुश हैं पर review कम हैं।\n\nइस reel की voice और visuals AI से बने हैं।\n\n#BharatAI #AITipsHindi #SalesTips #AIForBusiness #ChatGPTHindi",
+  "first_comment": "आप customer से review कब माँगते हो: delivery के दिन या कुछ दिन बाद?"
+}

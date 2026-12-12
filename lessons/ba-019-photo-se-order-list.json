@@ -1,0 +1,33 @@
+{
+  "slug": "ba-019-photo-se-order-list",
+  "n": 19,
+  "brand": "ba",
+  "lang": "hi",
+  "theme": "grid",
+  "chords": 1,
+  "speed": 1.12,
+  "hook": {
+    "text": "हाथ से लिखी *Order List* दोबारा type करते हो? *Photo* से करवाओ।",
+    "vo": "हाथ से लिखी ऑर्डर लिस्ट दोबारा टाइप करते हो? फ़ोटो से करवाओ।"
+  },
+  "mistake": {
+    "text": "Diary देख-देखकर *एक-एक item* phone में type करना।",
+    "vo": "डायरी देख-देखकर एक-एक आइटम फ़ोन में टाइप करना।"
+  },
+  "fix": {
+    "label": "ये करो",
+    "text": "*Gemini* app में *Add files* दबाओ। *Camera* से photo लो। लिखो: *\"Type this list as a table.\"*",
+    "vo": "जेमिनाई ऐप खोलो। ऐड फ़ाइल्स दबाओ। कैमरा से फ़ोटो लो। और लिखो: इस लिस्ट को टेबल में टाइप करो।"
+  },
+  "why": {
+    "text": "Typing का *time बचता* है। पर *मात्रा और rate* एक बार *खुद मिलाओ।*",
+    "vo": "टाइपिंग का टाइम बचता है। पर मात्रा और रेट एक बार ख़ुद ज़रूर मिलाओ।"
+  },
+  "cta": {
+    "share": "उस teammate को भेजो जो रोज़ order list type करता है।",
+    "keyword": "LIST",
+    "vo": "सेव करो, और उस टीममेट को भेजो जो रोज़ ऑर्डर लिस्ट टाइप करता है।"
+  },
+  "caption": "हाथ से लिखी order list दोबारा type करते हो? Photo से करवाओ।\n\nTool in 30 sec: Google का Gemini app खोलो (Google Account से sign in), नीचे text box में लिखो \"Type this list as a table.\", फिर Add files दबाओ, Camera चुनकर diary के पन्ने की photo लो (या Photos से पुरानी photo चुनो) और Submit करो। List typed table बनकर आती है, जिसे copy करके आगे भेज सकते हो। हाथ की लिखावट पढ़ने में tool गलती कर सकता है, इसलिए मात्रा और rate diary से एक बार खुद मिलाओ। Customer की निजी जानकारी वाली photo बिना इजाज़त upload मत करो।\n\nSAVE करो अगले order के लिए।\nउस teammate को भेजो जो रोज़ order list type करता है।\n\nइस reel की voice और visuals AI से बने हैं।\n\n#BharatAI #AITipsHindi #AIForBusiness #SalesTips #ChatGPTHindi",
+  "first_comment": "आप order कहाँ लिखते हो: diary, WhatsApp या सीधे phone में?"
+}

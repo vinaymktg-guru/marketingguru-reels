@@ -1,0 +1,32 @@
+{
+  "slug": "ba-017-30-second-pitch",
+  "n": 17,
+  "brand": "ba",
+  "lang": "hi",
+  "theme": "bokeh",
+  "chords": 0,
+  "speed": 1.12,
+  "hook": {
+    "text": "*30 second* में Pitch देनी है? AI से *तैयार* करवाओ।",
+    "vo": "तीस सेकंड में पिच देनी है? ए आई से तैयार करवाओ।"
+  },
+  "mistake": {
+    "text": "Customer के सामने *5 मिनट* घुमा-फिराकर बोलना। *बात खो गई।*",
+    "vo": "कस्टमर के सामने पाँच मिनट घुमा-फिराकर बोलना। और असली बात खो गई।"
+  },
+  "fix": {
+    "text": "\"Write a *30-second pitch* for [product]. *Problem, benefit, one question.* Hinglish.\"",
+    "vo": "ए आई में लिखो: मेरे प्रोडक्ट के लिए तीस सेकंड की पिच लिखो। समस्या, फ़ायदा, और एक सवाल।"
+  },
+  "why": {
+    "text": "*छोटी* Pitch *याद* रहती है। आख़िर का *सवाल* बातचीत *शुरू* करता है।",
+    "vo": "छोटी पिच याद रहती है। और आख़िर का सवाल बातचीत शुरू करता है।"
+  },
+  "cta": {
+    "share": "उस teammate को भेजो जिसकी pitch लंबी हो जाती है।",
+    "keyword": "PITCH",
+    "vo": "सेव करो, और उस टीममेट को भेजो जिसकी पिच लंबी हो जाती है।"
+  },
+  "caption": "30 second में pitch देनी है? AI से तैयार करवाओ।\n\nअपने AI assistant में ये लिखो: \"Write a 30-second pitch for [product]. Problem, benefit, one question. Hinglish.\" [product] की जगह अपना product लिखो और बताओ customer कौन है। Pitch में वही बात रखो जो आपके product के बारे में सच है, और उसे दो-तीन बार बोलकर अपने शब्दों में ढालो।\n\nSAVE करो अगली meeting से पहले के लिए।\nउस teammate को भेजो जिसकी pitch लंबी हो जाती है।\n\nइस reel की voice और visuals AI से बने हैं।\n\n#BharatAI #AITipsHindi #SalesTips #ChatGPTHindi #AIForBusiness",
+  "first_comment": "आपकी pitch अभी कितने second की है?"
+}
