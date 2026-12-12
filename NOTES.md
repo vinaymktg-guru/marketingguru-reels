@@ -164,3 +164,15 @@ Used-topic list for ba so far: mehenga hai, WhatsApp offer, Lens card copy, call
 Fri 11-Dec post id 458687397 (uuid 690689217131004153, new style, Canva DAHdGKeS0Cc). Captions/first comments now Devanagari + English.
 The three reels (Wed ba-014, Thu ba-015, Sat ba-016) are STILL DRAFTS: on-screen text is Roman Hinglish and Vinay has not said whether to convert or post as is. Mon 07-Dec reel ba-013 was never approved and did not post.
 8 Dec 2026: Vinay chose to convert the three remaining ba reels to Devanagari + English on screen. ba-014/015/016 re-rendered (same vo), captions converted, and set LIVE (see commit for pinned URLs).
+
+## Daily Reels – week of 13-Dec-2026 (built Sat 12-Dec-2026 ~15:40 IST, scheduled run) – blogId 7623016, 13:00 IST, IG + FB + YouTube Shorts, all DRAFTS
+Reels pinned to commit b3576e5be9cd5c30c61330e8bc6075e0b9dbe29a. Approval email thread 1a269c23f7f41e25. No 13:00 or 20:00 posts existed for 13-19 Dec; existing posts left alone (Sun 08:30 carousel + 18:30 Falguni Nayar reel; 11:00 carousels Mon soldier, Tue month restart, Fri manager vs leader). No Vinay replies with new rules on "Marketing Guru Daily Reels" threads. NEXT_WEEK.md had no topics, so picked from TOPICS.md (9, 17, 24, 37, M8, M10, X8).
+Picture Library Drive folder (1d-BTfxQpY6OFg3EYo44dpALKXCSNQV_V) is EMPTY, so no "images" in these lessons (animated themes only); said so in the email.
+- Sun 13-Dec-2026: 030-roz-dikho-brand-banta-hai – uuid -2390139108826200404 (post id 465031256)
+- Mon 14-Dec-2026: 031-pasand-aaya-mat-pucho – uuid 1508719816606043319 (post id 465031619)
+- Tue 15-Dec-2026: 032-is-mahine-ka-goal-pucho – uuid -7800546427281324939 (post id 465031630)
+- Wed 16-Dec-2026: 033-mood-nahi-discipline – uuid 4699232366311460598 (post id 465031645)
+- Thu 17-Dec-2026: 034-thank-you-mein-ek-baat – uuid 2316051223876616395 (post id 465031654)
+- Fri 18-Dec-2026: 035-10-feature-nahi-1-fayda – uuid 3263740479562467513 (post id 465031670)
+- Sat 19-Dec-2026: 036-sirf-dost-customer-mat-milo – uuid -4935623020596869674 (post id 465031679)
+Note: add_repo tool was not available; the repo was already cloned in the session and push worked.
