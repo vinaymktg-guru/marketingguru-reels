@@ -176,3 +176,16 @@ Picture Library Drive folder (1d-BTfxQpY6OFg3EYo44dpALKXCSNQV_V) is EMPTY, so no
 - Fri 18-Dec-2026: 035-10-feature-nahi-1-fayda – uuid 3263740479562467513 (post id 465031670)
 - Sat 19-Dec-2026: 036-sirf-dost-customer-mat-milo – uuid -4935623020596869674 (post id 465031679)
 Note: add_repo tool was not available; the repo was already cloned in the session and push worked.
+
+## Bharat AI – week of 14-Dec-2026 (built Sat 12-Dec-2026 ~22:00 IST, scheduled run) – blogId 8084230, 19:00 IST, IG + FB, all DRAFTS (not approved yet)
+Reels pinned to commit 9e0b30d40a80e5efcec5bf180084f1a6e151d440. No new Vinay replies on "Bharat AI Weekly Plan" threads (07-Dec thread has 1 message; the 28 Nov "Approved" was for the 30-Nov week).
+- Mon 14-Dec: reel ba-017-30-second-pitch – uuid -3684247597042480141 (post id 465352312)
+- Tue 15-Dec: carousel "5 prompts har freelancer ke liye" (Canva DAHdiIrMwx4, 7 slides, cinematic + TIP badge: proposal, rate, profile line, free extra work, late delivery) – uuid 5736745993428617943 (post id 465351498)
+- Wed 16-Dec: reel ba-018-instagram-bio-ai-se – uuid -7010812792477431157 (post id 465352338)
+- Thu 17-Dec: reel ba-019-photo-se-order-list (Gemini app: Add files > Camera/Photos > Submit; sign-in needed; confirmed on support.google.com/gemini/answer/14903178; no price or "free" claim) – uuid 1130160974450936819 (post id 465352365)
+- Fri 18-Dec: carousel "Naya product seekhna: AI se pehle vs AI ke baad" (Canva DAHdiFbtNvM, 6 slides, new style: 5-point explain, 10 customer questions, comparison table) – uuid -7801786438621707682 (post id 465351526)
+- Sat 19-Dec: reel ba-020-review-maangne-ka-message – uuid -2970592491043270747 (post id 465352385)
+Notes: Canva generate-image worked without cooldown for 2 images (covers MAHdiIcyuE4 freelancer desk, MAHdiEm05b4 warehouse product box); inner slides reuse earlier pictures.
+Mon 07-Dec reel ba-013 (quotation follow-up) is still an unposted draft dated in the past (uuid 7105657188699425308); flagged in the email.
+Used-topic list for ba so far: mehenga hai, WhatsApp offer, Lens card copy, call prep 5 sawal, pehla message, IG caption, Gboard voice typing, pitch practice, meeting time, WhatsApp Status ideas, Translate camera, feature to benefit, quotation follow-up, reel script, Gemini Notebook PDF Q&A, order closing lines, 30-second pitch, Instagram bio, Gemini photo to typed list, review request; carousels: salesperson, dukaandaar, month planning, 5 objections, freelancer; before/after: general, marketing, paperwork, new leads, learning a new product.
+add_repo tool was not available; the repo was already cloned in the session and push worked.
