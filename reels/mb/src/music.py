@@ -1,5 +1,5 @@
 import numpy as np, soundfile as sf
-SR=44100; DUR=57.5; BPM=92; beat=60/BPM; bar=4*beat
+SR=44100; DUR=60.6; BPM=92; beat=60/BPM; bar=4*beat
 N=int(SR*DUR); L=np.zeros(N); R=np.zeros(N)
 rng=np.random.default_rng(7)
 def note(f): return 440*2**((f-69)/12)
