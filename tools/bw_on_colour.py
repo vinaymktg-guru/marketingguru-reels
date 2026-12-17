@@ -1,4 +1,4 @@
-"""Person in B&W, background in vivid colour, sharpened.
+"""Person in B&W, background in natural photo colour, sharpened.
 Usage: python3 bw_on_colour.py <post_dir> x0 y0 width   (crop in photo pixels, 4:5)"""
 import sys, os, numpy as np
 from PIL import Image, ImageFilter, ImageEnhance, ImageOps
@@ -17,9 +17,7 @@ else:
     soft=np.array(m)/255.
 sharp=im.filter(ImageFilter.UnsharpMask(radius=2.2,percent=140,threshold=2))
 g=ImageEnhance.Contrast(ImageOps.grayscale(sharp)).enhance(1.3).convert('RGB')
-col=ImageEnhance.Color(sharp).enhance(1.7)
-col=ImageEnhance.Contrast(col).enhance(1.12)
-col=ImageEnhance.Brightness(col).enhance(1.06)
+col=sharp  # natural photo colour (Vinay, 18 Dec): no saturation boost
 o=Image.fromarray((np.array(g)*soft[...,None]+np.array(col)*(1-soft[...,None])).astype('uint8'))
 h=int(w*1.25)
 o=o.crop((x0,y0,x0+w,y0+h)).resize((1080,1350),Image.LANCZOS).filter(ImageFilter.UnsharpMask(radius=1.2,percent=80,threshold=1))
