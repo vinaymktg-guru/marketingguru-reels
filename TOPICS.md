@@ -26,13 +26,13 @@ Common, universal sales lessons (B2B, field sales, retail, pharma, FMCG). One pe
 23. Missing the gatekeeper -> respect and remember the receptionist/assistant (USED 011)
 24. Generic thank-you -> specific follow-up within 24 hours (USED 034)
 25. Selling price instead of value -> show cost of not buying
-26. One-way presentations -> ask a question every 60 seconds
+26. One-way presentations -> ask a question every 60 seconds (USED 043)
 27. Promising to "send details" -> send them the same day (USED 015)
 28. Giving up after 2 follow-ups -> persistent, useful follow-up
-29. Talking about yourself in the opening -> first 10 seconds about them
-30. Not asking for referrals -> ask happy customers who else needs this
+29. Talking about yourself in the opening -> first 10 seconds about them (USED 037)
+30. Not asking for referrals -> ask happy customers who else needs this (USED 038)
 31. Chasing every lead -> qualify fast: need, budget, timing, decision-maker
-32. Hiding bad news -> tell the customer first, with a fix
+32. Hiding bad news -> tell the customer first, with a fix (USED 040)
 33. "Our product is the best" -> "Here's what changed for clients like you"
 34. Ending the day without a plan -> tomorrow's call list tonight
 35. Treating the review meeting as a report -> come with one problem and one plan
@@ -54,7 +54,9 @@ M8. Features list vs ek strong benefit (USED 035)
 M9. Customer ki bhasha mein bolo, company ki nahi (USED 012)
 M10. Consistency branding hai: roz dikho (USED 030)
 M11. Competition ki burai mat karo, apna farak batao (USED 014)
-M12. Social proof: "aap jaise customers ne..." (only real examples)
+M12. Social proof: "aap jaise customers ne..." (only real examples) (USED 039)
+
+M13. Sabke liye product = kisi ke liye nahi -> saaf bolo kiske liye hai (USED 042)
 
 ## MOTIVATION (field-sales mindset, Hinglish)
 X1. "Na" ek data hai, faisla nahi (USED 009)
@@ -62,7 +64,7 @@ X2. Mahina 1 tareekh ko shuru hota hai, 20 ko nahi (USED 002)
 X3. Motivation ka intezaar mat karo, pehla call 10 baje se pehle (USED 016)
 X4. Target se darr nahi, plan se dosti
 X5. Aaj ka chhota kaam = kal ka bada result (1% roz)
-X6. Bura din, bura mahina nahi hota jab tak aap ruko nahi
+X6. Bura din, bura mahina nahi hota jab tak aap ruko nahi (USED 041)
 X7. Comparison team se nahi, kal ke aap se (USED 023)
 X8. Discipline > mood (USED 033)
 X9. Har rejection ke baad agla darwaza

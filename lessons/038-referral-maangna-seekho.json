@@ -1,0 +1,42 @@
+{
+  "slug": "038-referral-maangna-seekho",
+  "n": 38,
+  "lang": "hi",
+  "voice": "hm_omega",
+  "theme": "grid",
+  "chords": 2,
+  "hook": {
+    "text": "Khush customer se *ek sawaal* zaroor pucho.",
+    "vo": "खुश कस्टमर से एक सवाल ज़रूर पूछो।"
+  },
+  "mistake": {
+    "text": "Customer khush hai. Aap *\"thank you\"* bolkar *nikal gaye.*",
+    "vo": "कस्टमर खुश है। आप थैंक यू बोलकर निकल गए।"
+  },
+  "fix": {
+    "text": "\"Sir, aapke jaise *aur kaun* hai jise isse fayda hoga?\"",
+    "vo": "सर, आपके जैसे और कौन है जिसे इससे फ़ायदा होगा?"
+  },
+  "why": {
+    "text": "Khush customer ka *ek naam,* *dus cold call* se behtar hai.",
+    "vo": "खुश कस्टमर का एक नाम, दस कोल्ड कॉल से बेहतर है।"
+  },
+  "cta": {
+    "share": "Us teammate ko bhejo jo kabhi referral nahi maangta.",
+    "keyword": "NAAM",
+    "ask": "agar aaj ek referral maangoge",
+    "vo": "सेव करो, और उस टीममेट को भेजो जो कभी रेफ़रल नहीं माँगता। और अगली बार..."
+  },
+  "caption": "Khush customer se ek sawaal zaroor pucho. Sales tips in Hindi: referral kaise maange.\n\nCustomer khush hai, order mil gaya, aur aap thank you bolkar nikal gaye. Wahi sabse sahi moment tha. Pucho: \"Sir, aapke jaise aur kaun hai jise isse fayda hoga?\" Khush customer ka ek naam, dus cold call se behtar hai.\n\nSAVE karo apni agli happy visit ke liye.\nUs teammate ko bhejo jo kabhi referral nahi maangta.\n\nComment NAAM agar aaj ek referral maangoge.\n\n#TheMarketingGuru #SalesTipsHindi #SalesTraining #FieldSales #IndianEntrepreneur",
+  "first_comment": "Aapka sabse accha customer aapko kisi referral se mila tha? Comment mein batao.",
+  "yt_title": "Khush Customer Se Yeh Sawaal Pucho | Sales Tips in Hindi",
+  "yt_tags": [
+    "sales tips in hindi",
+    "referral kaise mange",
+    "new customer kaise banaye",
+    "sales training hindi",
+    "marketing guru"
+  ],
+  "yt_description": "Sales tips in Hindi: khush customer se referral maangne ki ek simple line. Naye customer aur leads paane ka field sales tareeka. Daily sales lessons from 25 years in field sales by Vinay Pandey, The Marketing Guru.\n\n#Referral #SalesTips #SalesLessonDaily #Shorts",
+  "speed": 1.12
+}
