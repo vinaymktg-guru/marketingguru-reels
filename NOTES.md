@@ -205,3 +205,13 @@ Reels pinned to commit cc9e43c2350621f4c5f0381594f20cbc7f939efa. Approval email 
 - Fri 25-Dec-2026: 042-sabke-liye-kisi-ke-liye-nahi – uuid 3708823339087577123 (post id 475698825)
 - Sat 26-Dec-2026: 043-har-minute-ek-sawaal – uuid 438063761182444321 (post id 475698841)
 Note: add_repo tool was not available; the repo was already cloned in the session and push worked.
+
+## Bharat AI – week of 21-Dec-2026 (built Sat 19-Dec-2026 ~22:00 IST, scheduled run) – blogId 8084230, 19:00 IST, IG + FB, all DRAFTS (not approved yet)
+Reels pinned to commit 88c9545076e114760d3736e48ef7cd36ae6b6fe4. Short 3-scene format (16 to 18 s) per Vinay's 13 Dec choice. No Vinay replies on "Bharat AI Weekly Plan" threads (07-Dec and 14-Dec threads, 1 message each).
+- Mon 21-Dec: reel ba-021-saal-ke-ant-ka-thank-you – uuid 5210179295052318660 (post id 476042737)
+- Wed 23-Dec: reel ba-022-new-year-poster-headline – uuid 9176186184195328865 (post id 476042747)
+- Thu 24-Dec: reel ba-023-product-photo-background (Gemini app: upload photo, edit by prompt; sign-in and 18+ confirmed on support.google.com/gemini/answer/14286560; the page does not name "change background" as such; no price or "free" claim) – uuid -4991135915221103696 (post id 476042783)
+- Sat 26-Dec: reel ba-024-chup-customer-ko-wapas-bulao (win back a silent customer) – uuid -1989639686373096489 (post id 476042822)
+Tue 22-Dec and Fri 25-Dec carousels NOT built: Vinay said on 13 Dec carousels are held back for now. Said so in the email; build them if he asks.
+Used-topic list for ba so far: mehenga hai, WhatsApp offer, Lens card copy, call prep 5 sawal, pehla message, IG caption, Gboard voice typing, pitch practice, meeting time, WhatsApp Status ideas, Translate camera, feature to benefit, quotation follow-up, reel script, Gemini Notebook PDF Q&A, order closing lines, 30-second pitch, Instagram bio, Gemini photo to typed list, review request, year-end thank-you, New Year poster headlines, Gemini product photo background, win back silent customer; carousels: salesperson, dukaandaar, month planning, 5 objections, freelancer; before/after: general, marketing, paperwork, new leads, learning a new product.
+add_repo tool was not available; the repo was already cloned in the session and push worked.
