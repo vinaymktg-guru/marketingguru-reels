@@ -1,0 +1,31 @@
+{
+  "slug": "ba-022-new-year-poster-headline",
+  "n": 22,
+  "brand": "ba",
+  "lang": "hi",
+  "theme": "grid",
+  "chords": 1,
+  "speed": 1.12,
+  "hook": {
+    "text": "*New Year Sale* का poster? *Headline* AI से लो।",
+    "vo": "न्यू ईयर सेल का पोस्टर बनाना है? हेडलाइन ए आई से लो।",
+    "t0": 0.0,
+    "stagger": 0.04
+  },
+  "fix": {
+    "text": "\"Give *5 headlines* for my *New Year sale poster*. *Max 6 words each.* Hinglish.\"",
+    "vo": "ए आई में लिखो: मेरे न्यू ईयर सेल पोस्टर के लिए पाँच हेडलाइन दो। हर एक छह शब्द से छोटी।"
+  },
+  "cta": {
+    "share": "Offer और आख़िरी तारीख़ वही लिखो जो सच में दे रहे हो।",
+    "keyword": "POSTER",
+    "vo": "सेव करो। और ऑफ़र वही लिखना जो सच में दे रहे हो।"
+  },
+  "caption": "New Year sale का poster बनाना है? Headline AI से लो।\n\nअपने AI assistant में ये लिखो: \"Give 5 headlines for my New Year sale poster. Max 6 words each. Hinglish.\" साथ में बताओ क्या बेचते हो, offer क्या है और कब तक है। 5 में से जो सबसे साफ़ लगे वो चुनो: poster पर छोटी line ही पढ़ी जाती है। Offer और आख़िरी तारीख़ वही लिखो जो सच में दे रहे हो।\n\nSAVE करो अगले poster के लिए।\nउस दोस्त को भेजो जिसकी दुकान का poster हर बार एक जैसा होता है।\n\nइस reel की voice और visuals AI से बने हैं।\n\n#BharatAI #AITipsHindi #AIForBusiness #SalesTips #ChatGPTHindi",
+  "first_comment": "आपके पिछले poster की headline क्या थी?",
+  "scenes": [
+    "hook",
+    "fix",
+    "cta"
+  ]
+}
