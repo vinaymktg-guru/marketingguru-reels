@@ -194,3 +194,14 @@ since 23 Nov every reel got 0 to 21 views, carousels 0 to 5; average watch 2 to 
 ba-017 to ba-020 rebuilt as 3-scene reels (hook, prompt, save; 14 to 16 s), pinned to commit 990645c1b73933d22bce4991751a1a810816be28, swapped into the same Metricool drafts (uuids unchanged;
 new post ids Mon 465508669, Wed 465508688, Thu 465508718, Sat 465508731). STILL DRAFTS. Tue and Fri carousels left as drafts on hold: do not make them live unless Vinay asks for them.
 build.py: opt-in "scenes": ["hook","fix","cta"] and hook "t0"/"stagger" (text on screen from the first half second). He will promote via personal contacts and a Facebook boost himself.
+
+## Daily Reels – week of 20-Dec-2026 (built Sat 19-Dec-2026 ~15:50 IST, scheduled run) – blogId 7623016, 13:00 IST, IG + FB + YouTube Shorts, all DRAFTS
+Reels pinned to commit cc9e43c2350621f4c5f0381594f20cbc7f939efa. Approval email thread 1a28dd00fc3fa4f3. No IG/FB 13:00 posts existed for 20-26 Dec; Sun 20-Dec has a LinkedIn-only 13:00 post ("Stand tall"), flagged in the email. Other posts left alone (IG/FB: Sun 17:00 Stand tall, Tue 11:00 attitude, Fri 11:00 Christmas gifts; LinkedIn 09:30 daily). No Vinay replies with new rules on "Marketing Guru Daily Reels" threads. NEXT_WEEK.md had no topics, so picked from TOPICS.md (29, 30, M12, 32, X6, new M13, 26). Picture Library Drive folder still EMPTY: no "images", said so in the email.
+- Sun 20-Dec-2026: 037-pehle-10-second-unke – uuid -3349828055093262458 (post id 475698188)
+- Mon 21-Dec-2026: 038-referral-maangna-seekho – uuid -3122573202986086819 (post id 475698779)
+- Tue 22-Dec-2026: 039-aap-jaise-customers-ne – uuid -482946603157468687 (post id 475698791)
+- Wed 23-Dec-2026: 040-buri-khabar-pehle-aap – uuid -3234089368320914753 (post id 475698803)
+- Thu 24-Dec-2026: 041-bura-din-bura-mahina-nahi – uuid -7186833876195982185 (post id 475698815)
+- Fri 25-Dec-2026: 042-sabke-liye-kisi-ke-liye-nahi – uuid 3708823339087577123 (post id 475698825)
+- Sat 26-Dec-2026: 043-har-minute-ek-sawaal – uuid 438063761182444321 (post id 475698841)
+Note: add_repo tool was not available; the repo was already cloned in the session and push worked.
