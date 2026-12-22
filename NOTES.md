@@ -220,3 +220,11 @@ add_repo tool was not available; the repo was already cloned in the session and 
 - Wed 23-Dec 11:30 IST, IG REEL + FB REEL, LIVE (draft false), brand 8084158, uuid -7875632444357066408 (post id 480890072). Collabs: dt.vijaylaxmi, nutrieezen, dt.priyanka_sharma, nishaa.das2026.
 - Topic: doodh pilane wali maa kya khaye (her Snapchat video, 38s -> 35.3s jump-cut edit + 2.6s end card). Transcript via Speko STT. Build: posts/mb-reel-vijaylaxmi-2026-12/src (plan.py, overlays.py, render.py). Media pinned to commit 87b5dfe.
 - Complements Thu 24-Dec 8:30 PM "Maa ki Thaali part 3" carousel.
+
+## YouTube-only re-uploads (22-Dec-2026, Vinay asked in chat "Reupload youtube shorts")
+The 13:00 reels of 17, 18, 19, 22 Dec reached IG+FB but failed on YouTube (Video Uploads per day quota). Re-scheduled as YouTube-only posts, blogId 7623016, 17:30 IST, live, same video/thumbnail/title/tags/description:
+- Wed 23-Dec "Thank You Sir" Kaafi Nahi – uuid 3186095293093266284
+- Thu 24-Dec 10 Feature Nahi, 1 Fayda Batao – uuid 302679579181729127
+- Fri 25-Dec Sirf Dost Customers Se Mat Milo – uuid -3899348677402276831
+- Sat 26-Dec "Best" Nahi, "Aap Jaise" Bolo – uuid 2928438667481729277
+Not reposted (Vinay: no need): 14-Dec 11:00 Soldier carousel (IG+FB error 500).
