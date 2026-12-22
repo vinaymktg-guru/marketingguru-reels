@@ -215,3 +215,8 @@ Reels pinned to commit 88c9545076e114760d3736e48ef7cd36ae6b6fe4. Short 3-scene f
 Tue 22-Dec and Fri 25-Dec carousels NOT built: Vinay said on 13 Dec carousels are held back for now. Said so in the email; build them if he asks.
 Used-topic list for ba so far: mehenga hai, WhatsApp offer, Lens card copy, call prep 5 sawal, pehla message, IG caption, Gboard voice typing, pitch practice, meeting time, WhatsApp Status ideas, Translate camera, feature to benefit, quotation follow-up, reel script, Gemini Notebook PDF Q&A, order closing lines, 30-second pitch, Instagram bio, Gemini photo to typed list, review request, year-end thank-you, New Year poster headlines, Gemini product photo background, win back silent customer; carousels: salesperson, dukaandaar, month planning, 5 objections, freelancer; before/after: general, marketing, paperwork, new leads, learning a new product.
 add_repo tool was not available; the repo was already cloned in the session and push worked.
+
+## Mera Bachcha expert reel – Dt. Vijaylaxmi (built 22-Dec-2026 in chat on Vinay request "Make for Dt Vijaylaxmi... post on all channels")
+- Wed 23-Dec 11:30 IST, IG REEL + FB REEL, LIVE (draft false), brand 8084158, uuid -7875632444357066408 (post id 480890072). Collabs: dt.vijaylaxmi, nutrieezen, dt.priyanka_sharma, nishaa.das2026.
+- Topic: doodh pilane wali maa kya khaye (her Snapchat video, 38s -> 35.3s jump-cut edit + 2.6s end card). Transcript via Speko STT. Build: posts/mb-reel-vijaylaxmi-2026-12/src (plan.py, overlays.py, render.py). Media pinned to commit 87b5dfe.
+- Complements Thu 24-Dec 8:30 PM "Maa ki Thaali part 3" carousel.
