@@ -40,8 +40,8 @@ const rows = (k, d) => d[k].map((e, i) => `<div class="box"><div class="two2">${
 const P = {
   content() {
     const o = doc(), d = o.d, I = byId(o.ind);
-    return (leftover(o).length ? `<div class="note">Sample details are still here: ${leftover(o).join(', ')}. Type over them, or start with an empty page.<div class="row"><button class="b" data-a="clear">Start empty</button></div></div>` : '') +
-      sel('docs', 'CV', S.docs.map((x, i) => [i, x.title + (x.d.name ? ' – ' + x.d.name : '')]), S.cur) + `<div class="row"><button class="b" data-a="new">New</button><button class="b" data-a="dup">Duplicate</button>${S.docs.length > 1 ? '<button class="b" data-a="del">Delete</button>' : ''}</div>` +
+    return (o.spare ? `<div class="note"><b>Lines that did not fit a section</b><p>These are from your old CV and do not print. Copy what you need, then remove this box.</p>${f('spare', 'Other lines', o.spare, 4)}<div class="row"><button class="b" data-a="sp0">Remove this box</button></div></div>` : '') + (leftover(o).length ? `<div class="note">Sample details are still here: ${leftover(o).join(', ')}. Type over them, or start with an empty page.<div class="row"><button class="b" data-a="clear">Start empty</button></div></div>` : '') +
+      sel('docs', 'CV', S.docs.map((x, i) => [i, x.title + (x.d.name ? ' – ' + x.d.name : '')]), S.cur) + `<div class="row"><button class="b" data-a="new">New</button><button class="b" data-a="old">Upload old CV</button><button class="b" data-a="dup">Duplicate</button>${S.docs.length > 1 ? '<button class="b" data-a="del">Delete</button>' : ''}</div>` +
       `<h2>About you</h2>${f('d.name', 'Full name', d.name)}${f('d.role', 'Job title you want', d.role)}<div class="two2">${f('d.email', 'Email', d.email, 'email')}${f('d.phone', 'Phone', d.phone, 'tel')}${f('d.city', 'City, country', d.city)}${f('d.link', 'LinkedIn or website', d.link)}</div>${f('d.summary', 'Profile', d.summary, 4)}<p class="hint">Two or three lines: who you are, years of experience, your strongest result.</p>
       <h2>Experience</h2>${rows('exp', d)}<div class="row"><button class="b" data-a="add" data-k="exp">Add a job</button></div>
       <label>Line starters for ${esc(I.name)}</label><p class="hint">Tap to add to your latest job, then replace the numbers with your own true results.</p><div class="row">${I.points.map(p => `<button class="chip no" data-a="pt" data-v="${esc(blank(p))}">${esc(blank(p))}</button>`).join('')}</div>
@@ -155,7 +155,7 @@ $('#panel').addEventListener('input', e => {
   let t = o; path.slice(0, -1).forEach(k => t = t[k]); const was = lines(t[path.at(-1)]); t[path.at(-1)] = e.target.value;
   if (/pts$|ach$/.test(p)) { const now = lines(e.target.value), df = now.map((x, i) => i).filter(i => now[i] !== was[i]); if (now.length === was.length && df.length === 1) swap(o, was[df[0]], now[df[0]]); }
   if (path[0] === 'd' && o.sample) o.sample = false;
-  if (path[0] === 'd' && !leftover(o).length) $('#panel .note')?.remove();
+  if (path[0] === 'd' && !leftover(o).length) $('#panel [data-a=clear]')?.closest('.note').remove();
   if (p === 'jd') $('#jm').innerHTML = jmHtml(match(o));
   later();
 });
@@ -180,7 +180,8 @@ $('#panel').addEventListener('click', e => {
   if (a === 'skq') { const g = $('#dlg'); g.innerHTML = `<h2>Where did you use ${esc(v)}?</h2><p>One true example. If you have none, leave it out: a skill you cannot explain can hurt you in the interview.</p><label for="sw" style="display:block;margin:14px 0 6px;font-weight:600">My example</label><input id="sw" class="in" autocomplete="off"><div class="row"><button class="b go" id="dy">Add this skill</button><button class="b" id="dn">Leave it out</button></div>`; g.showModal(); $('#dn').onclick = () => g.close(); $('#dy').onclick = () => { const x = $('#sw').value.trim(); if (!x) return $('#sw').focus(); g.close(); snap(); d.skills = [d.skills.trim().replace(/,$/, ''), v].filter(Boolean).join(', '); note(o, 'Skill: ' + v).e = x; save(); panel(); draw(); toast(v + ' added, with your example saved for the interview'); }; return; }
   if (a === 'wipe') return ask('Delete everything on this device?', 'All CVs, notes and photos saved in this browser are removed. This cannot be undone. If you shared details with ResuMantra, write to vinaymktg@gmail.com to delete those too.', 'Delete everything', () => { localStorage.removeItem(KEY); ['visitors', 'cv-people'].forEach(k => localStorage.removeItem('rm-n-' + k)); localStorage.removeItem(SHARE_KEY); location.hash = ''; location.reload(); });
   if (a === 'del') return ask('Delete this CV?', 'This removes it from this browser. It cannot be undone.', 'Delete', () => { S.docs.splice(S.cur, 1); S.cur = 0; undo = []; save(); panel(); draw(); });
-  if (a === 'new' || a === 'dup') { const n = a === 'new' ? fresh(o.ind, o.region) : { ...structuredClone(o), id: 'r' + Date.now() }; n.title = 'CV ' + (S.docs.length + 1); S.docs.push(n); S.cur = S.docs.length - 1; undo = []; reset(); save(); panel(); return draw(); }
+  if (a === 'new') { field = o.ind; return startNew(); } if (a === 'old') return $('#cvf').click(); if (a === 'sp0') { snap(); o.spare = ''; save(); panel(); return draw(); }
+  if (a === 'dup') { const n = { ...structuredClone(o), id: 'r' + Date.now() }; n.title = 'CV ' + (S.docs.length + 1); S.docs.push(n); S.cur = S.docs.length - 1; undo = []; reset(); save(); panel(); return draw(); }
   if (a === 'stadd') { const x = $('#sline').value.trim().replace(/\s*\n\s*/g, ' '); if (!x) return toast('Answer the first question to make a line.'); }
   snap(); const at = $('.pan').scrollTop, wy = scrollY;
   if (a === 'stadd') {
@@ -263,6 +264,51 @@ async function out(kind, btn, sure) {
   try { const base = `${o.d.name || 'My'} ${o.letter ? 'cover letter' : REGIONS[o.region].word}`; const fn = `${base}.${kind === 'word' ? 'docx' : 'pdf'}`, file = await (kind === 'word' ? word(o) : pdf(o)); await give(fn, file); if (!o.letter) { if (shareNow) { const p = shareNow; shareNow = null; shareSend(p, fn, file); } tick('cv-people', true); tick(kind === 'word' ? 'cv-word' : 'cv-pdf'); } } catch (e) { if (e.script) ask('Use Word for this CV', esc(e.message) + ' Word supports Hindi and other languages.', 'Download Word', () => out('word', $('#dw'), true)); else { toast(e.message || 'Something went wrong. Please try again.'); console.error(e); } }
   btn.textContent = t; btn.disabled = false;
 }
+/* new CV in 4 steps */
+const EMPTY = () => ({ name: '', role: '', email: '', phone: '', city: '', link: '', summary: '', exp: [{ role: '', org: '', loc: '', from: '', to: '', pts: '' }], edu: [{ deg: '', org: '', from: '', to: '' }], skills: '', certs: '', langs: '', ach: '', dob: '', nat: '', visa: '', refs: '' });
+let preview = false;
+function addCv(d, ind, x = {}) { const o = doc(), n = { ...fresh(ind, o.region), sample: false, title: 'CV ' + (S.docs.length + 1), ...x, d }; if (o.sample && S.docs.length === 1) { n.title = 'My CV'; S.docs[0] = n; } else S.docs.push(n); S.cur = S.docs.length - 1; undo = []; reset(); }
+function wizard() {
+  const w = S.w ||= { s: 1, ind: field || doc().ind, fr: false, d: EMPTY() }, d = w.d, e = d.exp[0], u = d.edu[0], I = byId(w.ind), z = $('#wz');
+  const i = (p, l, v, x = '') => `<div><label for="w-${p.replace('.', '-')}">${l}</label><input class="in" id="w-${p.replace('.', '-')}" data-w="${p}" value="${esc(v)}" ${x}></div>`, t = (p, l, v, r, ph = '') => `<label for="w-${p.replace('.', '-')}">${l}</label><textarea class="in" id="w-${p.replace('.', '-')}" data-w="${p}" rows="${r}" placeholder="${esc(ph)}">${esc(v)}</textarea>`;
+  const step = [
+    () => `<h1>About you</h1>${i('d.name', 'Full name', d.name, 'autocomplete="name"')}<label for="w-ind">Your field</label><select class="in" id="w-ind">${INDUSTRIES.map(x => `<option value="${x.id}"${x.id === w.ind ? ' selected' : ''}>${esc(x.name)}</option>`).join('')}</select>${i('d.role', 'Job you want', d.role, `placeholder="${esc('Example: ' + I.role)}"`)}<div class="two2">${i('d.phone', 'Mobile', d.phone, 'type="tel" autocomplete="tel"')}${i('d.email', 'Email', d.email, 'type="email" autocomplete="email"')}</div>${i('d.city', 'City', d.city, 'autocomplete="address-level2"')}`,
+    () => w.fr ? `<h1>Projects and training</h1><p class="h">No job yet is fine. Internships, college projects and volunteer work count.</p>${t('d.ach', 'What have you done? One per line', d.ach, 5, 'Example: Prepared GST returns for 3 shops as a college project')}<button type="button" class="sk" id="w-fr">I have work experience</button>` : `<h1>Your latest job</h1><button type="button" class="sk" id="w-fr">I have no job experience yet</button>${i('e.role', 'Job title', e.role)}${i('e.org', 'Company', e.org, 'autocomplete="organization"')}<div class="two2">${i('e.from', 'Started', e.from, 'placeholder="Apr 2022"')}${i('e.to', 'Ended', e.to, 'placeholder="Blank = still there"')}</div>${t('e.pts', 'What did you do or improve? One per line', e.pts, 5, 'Example: ' + I.points[0])}<p class="h">Use your own true numbers. You can add more jobs later.</p>`,
+    () => `<h1>Your education</h1>${i('u.deg', 'Highest degree or class', u.deg, `placeholder="${esc('Example: ' + I.degree)}"`)}${i('u.org', 'College or school', u.org)}${i('u.to', 'Year completed', u.to, 'inputmode="numeric" placeholder="2024"')}<p class="h">You can add more later.</p>`,
+    () => { const has = commas(d.skills).map(x => x.toLowerCase()); return `<h1>Your skills</h1><p class="h">Tap only the skills you really have.</p><div class="row">${I.skills.map(x => { const y = has.includes(x.toLowerCase()); return `<button type="button" class="chip${y ? ' ok' : ''}" data-sk="${esc(x)}" aria-pressed="${y}">${esc(x)}</button>`; }).join('')}</div>${t('d.skills', 'Your skills, separated by commas', d.skills, 3)}${t('d.langs', 'Languages you speak, one per line', d.langs, 2)}`; }
+  ];
+  z.innerHTML = `<p class="st">Step ${w.s} of 4</p><div class="track"><i style="width:${w.s * 25}%"></i></div>${step[w.s - 1]()}<p class="er" id="w-e" role="alert"></p><div class="nx">${w.s > 1 ? '<button type="button" class="b" id="w-b">Back</button>' : ''}<button class="b go" type="submit">${w.s < 4 ? 'Next' : 'Show my CV'}</button></div>`;
+  const obj = { d, e, u }, go = n => { w.s = n; save(); wizard(); scrollTo(0, 0); $('#wz h1').tabIndex = -1; $('#wz h1').focus({ preventScroll: true }); };
+  z.oninput = ev => { const p = ev.target.dataset.w; if (!p) return; const [a, k] = p.split('.'); obj[a][k] = ev.target.value; save(); if (p === 'd.skills') { const h = commas(d.skills).map(x => x.toLowerCase()); z.querySelectorAll('[data-sk]').forEach(b => { const y = h.includes(b.dataset.sk.toLowerCase()); b.classList.toggle('ok', y); b.setAttribute('aria-pressed', y); }); } };
+  z.onchange = ev => { if (ev.target.id === 'w-ind') { w.ind = ev.target.value; save(); wizard(); $('#w-ind').focus(); } };
+  z.onclick = ev => { const b = ev.target.closest('button'); if (!b) return; if (b.id === 'w-b') go(w.s - 1); if (b.id === 'w-fr') { w.fr = !w.fr; go(2); } if (b.dataset.sk) { const L = commas(d.skills), n = L.findIndex(x => x.toLowerCase() === b.dataset.sk.toLowerCase()); n < 0 ? L.push(b.dataset.sk) : L.splice(n, 1); d.skills = $('#w-d-skills').value = L.join(', '); b.classList.toggle('ok', n < 0); b.setAttribute('aria-pressed', n < 0); save(); } };
+  z.onsubmit = ev => {
+    ev.preventDefault(); if (w.s === 1 && !d.name.trim()) { $('#w-e').textContent = 'Add your name to continue.'; return $('#w-d-name').focus(); }
+    if (w.s < 4) return go(w.s + 1);
+    if (w.fr) d.exp = EMPTY().exp; addCv(d, w.ind); delete S.w; save(); tab = 'content'; preview = true; location.hash = 'editor'; toast(innerWidth < 861 ? 'Your CV is ready. Tap Edit to change it, or Download.' : 'Your CV is ready. Edit it on the left, or download it.');
+  };
+}
+const startNew = () => { if (location.hash === '#start') wizard(); else location.hash = 'start'; };
+
+/* upload an old CV: read in this browser only */
+function readFail(m) {
+  const g = $('#dlg'); g.innerHTML = `<h2>We could not read this file</h2><p>${esc(m)}</p><div class="row"><button class="b go" id="rp">Paste the text</button><button class="b" id="rf">Choose another file</button><button class="b" id="rn">Close</button></div>`; if (!g.open) g.showModal();
+  $('#rp').onclick = pasteCv; $('#rf').onclick = () => { g.close(); $('#cvf').click(); }; $('#rn').onclick = () => g.close();
+}
+function pasteCv() {
+  const g = $('#dlg'); g.innerHTML = `<h2>Paste your CV text</h2><p>Open your CV, select all, copy, then paste it here.</p><textarea class="in" id="ptx" rows="9" aria-label="Your CV text" style="margin-top:14px"></textarea><div class="row"><button class="b go" id="pg">Read my CV</button><button class="b" id="pn">Cancel</button></div>`; if (!g.open) g.showModal(); $('#ptx').focus();
+  $('#pn').onclick = () => g.close(); $('#pg').onclick = () => { const v = $('#ptx').value; if (v.trim().length < 40) return $('#ptx').focus(); try { readOk(CVREAD.parse(CVREAD.fromText(v))); } catch (e) { console.error(e); readFail('This text could not be read. Make a new CV instead.'); } };
+}
+function readOk({ d, spare }) {
+  const g = $('#dlg'), n = (k, one, many) => k ? `${k} ${k === 1 ? one : many}` : '', L = [d.name && 'your name', (d.phone || d.email) && 'contact details', d.summary && 'profile', n(d.exp.length, 'job', 'jobs'), n(d.edu.length, 'education entry', 'education entries'), n(commas(d.skills).length, 'skill', 'skills')].filter(Boolean), miss = [!d.name && 'name', !d.phone && !d.email && 'phone or email', !d.exp.length && 'jobs', !d.edu.length && 'education', !d.skills && 'skills'].filter(Boolean), ind0 = CVREAD.field(d, INDUSTRIES);
+  g.innerHTML = `<h2>We read your old CV</h2><p><b>Found:</b> ${esc(L.join(', ') || 'only loose text')}.</p>${miss.length ? `<p style="margin-top:8px"><b>Not found:</b> ${esc(miss.join(', '))}. You can add ${miss.length > 1 ? 'these' : 'this'} next.</p>` : ''}<label for="rin" style="display:block;font-weight:600;margin:16px 0 6px">Your field</label><select id="rin" class="in">${ind0 ? '' : '<option value="">Choose your field</option>'}${INDUSTRIES.map(i => `<option value="${i.id}"${i.id === ind0 ? ' selected' : ''}>${esc(i.name)}</option>`).join('')}</select><p style="margin-top:14px">Please check every part. A reader can put a line in the wrong place.</p><div class="row"><button class="b go" id="ry">Open my new CV</button><button class="b" id="rx">Cancel</button></div>`; if (!g.open) g.showModal(); g.scrollTop = 0;
+  $('#rx').onclick = () => g.close(); $('#ry').onclick = () => { if (!$('#rin').value) return $('#rin').focus(); const E = EMPTY(); if (!d.exp.length) d.exp = E.exp; if (!d.edu.length) d.edu = E.edu; addCv(d, $('#rin').value, { spare }); save(); g.close(); tab = 'content'; if (location.hash === '#editor') route(); else location.hash = 'editor'; toast('Your old CV is in the new design. Check each part.'); };
+}
+$('#cvf').onchange = async e => {
+  const f = e.target.files[0]; e.target.value = ''; if (!f) return; const g = $('#dlg'); g.innerHTML = '<h2>Reading your CV…</h2><p>This takes a few seconds. The file stays on your device.</p>'; g.showModal();
+  try { const r = await CVREAD.file(f); if (g.open) readOk(r); } catch (x) { if (!x.message || !('code' in x)) console.error(x); if (g.open) readFail('code' in x || /reader could not load/.test(x.message) ? x.message : 'Something in this file could not be read. Paste the text instead.'); }
+};
+
 /* start */
 let field;
 function xray() {
@@ -271,16 +317,16 @@ function xray() {
   $('#xn').textContent = !L.length ? 'Waiting for your lines' : c.ok === L.length ? 'Every line has a fact. Good work.' : `${L.length - c.ok} of ${L.length} lines need work`;
 }
 function home() {
-  xray(); field ||= doc().ind; $('#xf').value = field; $('#cont').hidden = !S.docs.some(d => !d.sample); const I = byId(field), g = PROOF.guide(field), p = I.points[1];
+  xray(); field ||= doc().ind; $('#xf').value = field; $('#cont').hidden = !S.docs.some(d => !d.sample); $('#mk span').textContent = S.w ? `Continue from step ${S.w.s} of 4` : '4 short steps'; thumb($('#hth'), opts(doc(), { layout: 4, style: 0, accent: '', font: '', region: 'EU', showPhoto: false, d: sample(byId(field), 1), ind: byId(field) })); const I = byId(field), g = PROOF.guide(field), p = I.points[1];
   $('#fl').innerHTML = INDUSTRIES.map(i => `<button data-id="${i.id}" aria-pressed="${i.id === field}">${esc(i.name)}</button>`).join('');
   $('#fq').innerHTML = `<h3>${esc(I.name)}</h3><dl><dt>How big was it?</dt><dd>${esc(g.size)}</dd><dt>What changed?</dt><dd>${esc(g.change)}</dd><dt>Who could confirm it?</dt><dd>${esc(g.who)}</dd></dl><p class="ex"><mark>${esc(p)}</mark></p><p class="q">${esc(PROOF.ask(p)[0])}</p><button class="b go" id="fgo">Make my CV in this field</button>`;
-  $('#fgo').onclick = () => { const o = doc(); if (o.sample) { snap(); o.ind = field; o.accent = ''; o.d = sample(I); } else { S.docs.push({ ...fresh(field, o.region), title: 'CV ' + (S.docs.length + 1) }); S.cur = S.docs.length - 1; undo = []; } reset(); save(); tab = 'proof'; location.hash = 'editor'; };
+  $('#fgo').onclick = () => { if (S.w) S.w.ind = field; startNew(); };
 }
 function route() {
-  const v = ['templates', 'editor', 'feedback'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'home';
-  ['home', 'templates', 'editor', 'feedback'].forEach(x => $('#v-' + x).hidden = x !== v);
+  const v = ['start', 'templates', 'editor', 'feedback'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'home';
+  ['home', 'start', 'templates', 'editor', 'feedback'].forEach(x => $('#v-' + x).hidden = x !== v);
   $$('.nav a').forEach(a => { const on = a.getAttribute('href') === '#' + v; a.classList.toggle('on', on); on ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'); });
-  if (v === 'home') home(); if (v === 'templates') gallery(); if (v === 'editor') { mob(0); panel(); draw(); } if (v === 'feedback' && !$('#fbfr').src) $('#fbfr').src = 'https://form.jotform.com/263592430483056'; scrollTo(0, 0);
+  if (v === 'home') home(); if (v === 'start') wizard(); if (v === 'templates') gallery(); if (v === 'editor') { mob(preview ? 1 : 0); preview = false; panel(); draw(); } if (v === 'feedback' && !$('#fbfr').src) $('#fbfr').src = 'https://form.jotform.com/263592430483056'; scrollTo(0, 0);
 }
 const mob = n => { $('#v-editor').classList.toggle('show', !!n); $$('[data-m]').forEach(b => b.classList.toggle('on', +b.dataset.m === n)); };
 function boot(h) {
@@ -294,10 +340,11 @@ function boot(h) {
   $('#ind').onchange = e => { const o = doc(); o.ind = e.target.value; o.accent = ''; if (o.sample) o.d = sample(byId(o.ind)); save(); gallery(); };
   $('#region').onchange = e => { const o = doc(); o.region = e.target.value; o.showPhoto = !!o.photo && !!REGIONS[o.region].photo; save(); gallery(); };
   $('#xin').oninput = xray; $('#xf').innerHTML = $('#ind').innerHTML; $('#xf').onchange = e => { field = e.target.value; home(); };
-  $('#endgo').onclick = () => $('.fi').scrollIntoView();
+  $('#mk').onclick = startNew; $('#up').onclick = () => $('#cvf').click();
+  $('#endgo').onclick = startNew;
   $('#cont').onclick = () => { if (doc().sample) S.cur = S.docs.findIndex(d => !d.sample); save(); location.hash = 'editor'; };
   $('#fl').onclick = e => { const b = e.target.closest('[data-id]'); if (b) { field = b.dataset.id; home(); if (innerWidth < 760) $('#fq').scrollIntoView({ block: 'start' }); } };
-  $('#xgo').onclick = () => { const L = PROOF.split($('#xin').value); if (!L.length) return $('#xin').focus(); const o = doc(), n = fresh($('#xf').value, o.region); n.sample = false; n.title = 'CV ' + (S.docs.length + 1); n.d = { name: '', role: '', email: '', phone: '', city: '', link: '', summary: '', exp: [{ role: '', org: '', loc: '', from: '', to: '', pts: L.join('\n') }], edu: [{ deg: '', org: '', from: '', to: '' }], skills: '', certs: '', langs: '', ach: '', dob: '', nat: '', visa: '', refs: '' }; if (o.sample && S.docs.length === 1) S.docs[0] = n; else S.docs.push(n); S.cur = S.docs.length - 1; undo = []; reset(); save(); tab = 'proof'; location.hash = 'editor'; };
+  $('#xgo').onclick = () => { const L = PROOF.split($('#xin').value); if (!L.length) return $('#xin').focus(); const d = EMPTY(); d.exp[0].pts = L.join('\n'); addCv(d, $('#xf').value); save(); tab = 'proof'; location.hash = 'editor'; };
   $$('[data-f]').forEach(b => b.onclick = () => { filter = b.dataset.f; gallery(); });
   $$('[data-t]').forEach(b => b.onclick = () => { tab = b.dataset.t; panel(); draw(); $('.pan').scrollTop = 0; });
   $$('[data-m]').forEach(b => b.onclick = () => { mob(+b.dataset.m); draw(); scrollTo(0, 0); });
