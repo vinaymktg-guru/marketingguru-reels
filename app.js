@@ -227,7 +227,7 @@ function shareAsk(o, go) {
   d.innerHTML = `<form id="shf" novalidate><h2>Your CV is ready 🎉</h2><p>You can share your details with ResuMantra. This is your choice. The download is free either way.</p>
     <label for="sh-n">Name</label><input class="in" id="sh-n" autocomplete="name" maxlength="100" value="${esc(x.name || '')}">
     <label for="sh-c">Mobile or email</label><input class="in" id="sh-c" maxlength="100" value="${esc(x.phone || x.email || '')}">
-    <label for="sh-f">Field of work</label><input class="in" id="sh-f" maxlength="100" value="${esc(byId(ind).name || '')}">
+    <label for="sh-f">Field of work</label><input class="in" id="sh-f" maxlength="100" value="${esc(byId(doc().ind).name)}">
     <label class="ck"><input type="checkbox" id="sh-1"><span>ResuMantra may contact me about my CV and updates.</span></label>
     <label class="ck"><input type="checkbox" id="sh-2"><span>Share a copy of my CV with the ResuMantra team, to improve the software. It includes everything written in my CV.</span></label>
     <p class="er" id="sh-e" role="alert"></p>
