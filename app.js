@@ -178,7 +178,7 @@ $('#panel').addEventListener('click', e => {
   if (a === 'stfix') { fix = items(o)[i]; st = { a: '', b: '', c: '', e: o.proof?.[fix.line]?.e || '' }; panel(); $('.story').scrollIntoView({ block: 'center' }); return $('#st-a').focus({ preventScroll: true }); }
   if (a === 'ivs') return sheet(b);
   if (a === 'skq') { const g = $('#dlg'); g.innerHTML = `<h2>Where did you use ${esc(v)}?</h2><p>One true example. If you have none, leave it out: a skill you cannot explain can hurt you in the interview.</p><label for="sw" style="display:block;margin:14px 0 6px;font-weight:600">My example</label><input id="sw" class="in" autocomplete="off"><div class="row"><button class="b go" id="dy">Add this skill</button><button class="b" id="dn">Leave it out</button></div>`; g.showModal(); $('#dn').onclick = () => g.close(); $('#dy').onclick = () => { const x = $('#sw').value.trim(); if (!x) return $('#sw').focus(); g.close(); snap(); d.skills = [d.skills.trim().replace(/,$/, ''), v].filter(Boolean).join(', '); note(o, 'Skill: ' + v).e = x; save(); panel(); draw(); toast(v + ' added, with your example saved for the interview'); }; return; }
-  if (a === 'wipe') return ask('Delete everything on this device?', 'All CVs, notes and photos saved in this browser are removed. This cannot be undone.', 'Delete everything', () => { localStorage.removeItem(KEY); location.hash = ''; location.reload(); });
+  if (a === 'wipe') return ask('Delete everything on this device?', 'All CVs, notes and photos saved in this browser are removed. This cannot be undone.', 'Delete everything', () => { localStorage.removeItem(KEY); ['visitors', 'cv-people'].forEach(k => localStorage.removeItem('rm-n-' + k)); location.hash = ''; location.reload(); });
   if (a === 'del') return ask('Delete this CV?', 'This removes it from this browser. It cannot be undone.', 'Delete', () => { S.docs.splice(S.cur, 1); S.cur = 0; undo = []; save(); panel(); draw(); });
   if (a === 'new' || a === 'dup') { const n = a === 'new' ? fresh(o.ind, o.region) : { ...structuredClone(o), id: 'r' + Date.now() }; n.title = 'CV ' + (S.docs.length + 1); S.docs.push(n); S.cur = S.docs.length - 1; undo = []; reset(); save(); panel(); return draw(); }
   if (a === 'stadd') { const x = $('#sline').value.trim().replace(/\s*\n\s*/g, ' '); if (!x) return toast('Answer the first question to make a line.'); }
@@ -200,6 +200,9 @@ $('#panel').addEventListener('click', e => {
   (a === 'add' ? $(`#f-${k}-${d[k].length - 1}-${k === 'exp' ? 'role' : 'deg'}`) : [...$('#panel').querySelectorAll(`[data-a="${a}"]`)].find(x => x.dataset.i === b.dataset.i && x.dataset.v === b.dataset.v))?.focus({ preventScroll: a !== 'add' });
 });
 
+/* anonymous totals: sends only +1, never a name or CV detail */
+const tick = (k, once) => { try { if (/^(localhost|127\.)/.test(location.hostname) && !window.__countTest) return; if (once) { if (localStorage.getItem('rm-n-' + k)) return; localStorage.setItem('rm-n-' + k, 1); } fetch('https://abacus.jasoncameron.dev/hit/resumantra-trial-2026/' + k, { mode: 'cors', credentials: 'omit', referrerPolicy: 'no-referrer', keepalive: true }).catch(() => { }); } catch { } };
+
 /* saving files */
 async function give(name, blob) {
   name = name.replace(/[^\p{L}\p{N}. _-]/gu, '').trim();
@@ -219,7 +222,7 @@ async function out(kind, btn, sure) {
   if (!sure && !o.d.name.trim()) return go('Your name is missing', 'Add your name so employers know whose CV this is.', 'Add my name');
   if (!sure && bad.length) return go('Sample details are still in your CV', `These are not yours yet: ${bad.join(', ')}. Change or remove them first.`, 'Fix them');
   const t = btn.textContent; btn.textContent = 'Preparing…'; btn.disabled = true;
-  try { const base = `${o.d.name || 'My'} ${o.letter ? 'cover letter' : REGIONS[o.region].word}`; await give(`${base}.${kind === 'word' ? 'docx' : 'pdf'}`, await (kind === 'word' ? word(o) : pdf(o))); } catch (e) { if (e.script) ask('Use Word for this CV', esc(e.message) + ' Word supports Hindi and other languages.', 'Download Word', () => out('word', $('#dw'), true)); else { toast(e.message || 'Something went wrong. Please try again.'); console.error(e); } }
+  try { const base = `${o.d.name || 'My'} ${o.letter ? 'cover letter' : REGIONS[o.region].word}`; await give(`${base}.${kind === 'word' ? 'docx' : 'pdf'}`, await (kind === 'word' ? word(o) : pdf(o))); if (!o.letter) { tick('cv-people', true); tick(kind === 'word' ? 'cv-word' : 'cv-pdf'); } } catch (e) { if (e.script) ask('Use Word for this CV', esc(e.message) + ' Word supports Hindi and other languages.', 'Download Word', () => out('word', $('#dw'), true)); else { toast(e.message || 'Something went wrong. Please try again.'); console.error(e); } }
   btn.textContent = t; btn.disabled = false;
 }
 /* start */
@@ -264,7 +267,7 @@ function boot(h) {
   $('#dp').onclick = e => out('pdf', e.currentTarget); $('#dp2').onclick = e => out('pdf', e.currentTarget); $('#dw').onclick = e => out('word', e.currentTarget);
   addEventListener('hashchange', route); addEventListener('resize', () => { if (!$('#v-editor').hidden) later(); });
   addEventListener('claude:export', e => { if (!$('#v-templates').hidden) e.detail.setRows('#grid', order().map(([l, s]) => ({ Template: `${LAYOUTS[l].name} ${STYLES[s].name}`, Layout: LAYOUTS[l].cols === 1 ? 'Single column' : 'Two column', Plan: free(s) ? 'Free' : 'Pro' }))); });
-  route(); document.fonts.ready.then(() => { if (!$('#v-editor').hidden) draw(); });
+  tick('visitors', true); route(); document.fonts.ready.then(() => { if (!$('#v-editor').hidden) draw(); });
 }
 window.claude?.hot?.snapshot(() => ({ S, tab, st, x: $('#xin').value }));
 window.claude?.hot?.ready ? window.claude.hot.ready(boot) : boot(window.claude?.hot?.data);
