@@ -4,6 +4,20 @@ A separate series, started 26 Dec 2026, inspired by startup_aura / startupbydoc 
 a real founder photo on top, a bold headline in gold bands below, VP logo, handle.
 Our edge over those pages: every quote and number is traced to its original source.
 
+## Format (research 26 Dec 2026)
+4-slide carousel, 1080x1350: 1 cover (founder photo, category tag chip, gold-band headline, SOURCE CHECKED badge, "Swipe karo"),
+2 KAHANI (story with facts), 3 SALESMAN KE LIYE SABAK (our own lesson = original value, avoids the reposter penalty),
+4 gold CTA slide ("Ye post us dost ko bhejo jo ..." + comment question + source + Follow).
+Why: Metricool 2026 study (24M posts): carousels get 9x more saves than single images and are re-shown to non-swipers;
+posts with hashtags got 31% fewer views (so max 3 hashtags); 76% of carousel views come in days 1-3.
+Mosseri 2026: sends per reach is the strongest signal, originality is rewarded, reposts are swapped for originals.
+Each Saturday the build also checks 3-5 big pages in this niche (startup_aura, startupbydoc, businesstips.in,
+thebetterindia-style founder pages) and the week's trend articles, and adopts one fresh idea (hook style, tag, layout tweak)
+if it fits these rules. Record it in the plan doc.
+
+## Monthly photo batch
+Vinay sends 15-30 photos in ONE day each month (the monthly list arrives in the last Saturday email of the month).
+
 ## Weekly cycle (one email a week)
 - Vinay drops one licensed photo per founder into Drive folder
   "Founder Stories - Photos (MG 11 AM)" (id 1s4xa_cMRnyrZN-GY5aum5m2F3yPF8QlU),

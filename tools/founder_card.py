@@ -139,16 +139,137 @@ def build(spec):
         if spec.get("role"):
             d.text((W - 80 - d.textlength(spec["role"], font=rf), wy + 42), spec["role"], font=rf, fill=GOLD)
 
+    # category tag (top-right) and trust chip / swipe hint
+    if spec.get("tag"):
+        tf = font(BOLD, 26)
+        tw = d.textlength(spec["tag"], font=tf)
+        d.rounded_rectangle([W - 60 - tw - 36, 40, W - 60, 92], radius=26, fill=GOLD)
+        d.text((W - 60 - tw - 18, 49), spec["tag"], font=tf, fill=NAVY)
+    if spec.get("slides"):
+        sf = font(BOLD, 28)
+        cf2 = font(BOLD, 24)
+        cw = d.textlength("SOURCE CHECKED", font=cf2)
+        d.rounded_rectangle([70, H - 142, 70 + cw + 76, H - 96], radius=23, outline=GOLD, width=3)
+        d.line([(88, H - 120), (97, H - 110), (114, H - 131)], fill=GOLD, width=5)
+        d.text((126, H - 134), "SOURCE CHECKED", font=cf2, fill=GOLD)
+        d.text((80, H - 84), "Swipe karo  >>", font=sf, fill=WHITE)
+
     cf = font(MED, 20)
     credit = spec.get("credit", "")
     if credit:
         d.text(((W - d.textlength(credit, font=cf)) / 2, H - 36), credit, font=cf, fill=(170, 180, 200))
 
-    out = spec["out"]
-    os.makedirs(os.path.dirname(out) or ".", exist_ok=True)
-    canvas.save(out, "JPEG", quality=92)
-    print("wrote", out, "headline font", f.size)
+    return canvas, f.size
+
+
+def circle_photo(path, focus, size):
+    ph = Image.open(path).convert("RGB")
+    ph = cover_crop(ph, size, size, focus)
+    m = Image.new("L", (size, size), 0)
+    ImageDraw.Draw(m).ellipse([0, 0, size - 1, size - 1], fill=255)
+    return ph, m
+
+
+def inner_slide(spec, sl, n, total):
+    c = Image.new("RGB", (W, H), NAVY)
+    d = ImageDraw.Draw(c)
+    # thin gold frame line on top
+    d.rectangle([0, 0, W, 10], fill=GOLD)
+    ph, m = circle_photo(spec["photo"], spec.get("photo_focus", 0.3), 150)
+    d.ellipse([66, 76, 224, 234], fill=GOLD)
+    c.paste(ph, (70, 80), m)
+    d.text((250, 105), spec.get("who", "").rstrip(","), font=font(BOLD, 38), fill=WHITE)
+    d.text((250, 158), spec.get("role", ""), font=font(MED, 30), fill=GOLD)
+    y = 340
+    kf = font(BOLD, 34)
+    d.text((80, y), sl.get("kicker", "").upper(), font=kf, fill=GOLD)
+    y += 60
+    tf = font(BOLD, 76)
+    for line in rich_wrap(d, sl.get("title", ""), tf, W - 160):
+        x = 80
+        for w, g in line:
+            d.text((x, y), w, font=tf, fill=GOLD if g else WHITE)
+            x += d.textlength(w + " ", font=tf)
+        y += 94
+    y += 30
+    d.rectangle([80, y, 200, y + 6], fill=GOLD)
+    y += 50
+    bf = font(MED, 46)
+    for para in sl.get("body", "").split("\n"):
+        for line in rich_wrap(d, para, bf, W - 160):
+            x = 80
+            for w, g in line:
+                d.text((x, y), w, font=font(BOLD, 46) if g else bf, fill=GOLD if g else WHITE)
+                x += d.textlength(w + " ", font=font(BOLD, 46) if g else bf)
+            y += 66
+        y += 34
+    foot(c, d, n, total)
+    return c
+
+
+def cta_slide(spec, n, total):
+    c = Image.new("RGB", (W, H), GOLD)
+    d = ImageDraw.Draw(c)
+    # paper-plane (send) icon
+    cx, cy = W // 2, 300
+    d.polygon([(cx - 120, cy + 10), (cx + 130, cy - 90), (cx + 40, cy + 110), (cx + 5, cy + 40)], fill=NAVY)
+    d.polygon([(cx + 5, cy + 40), (cx + 130, cy - 90), (cx - 10, cy + 100)], fill=(30, 60, 100))
+    y = 500
+    tf = font(BOLD, 66)
+    for line in rich_wrap(d, spec.get("cta", "Ye post us dost ko bhejo jise aaj iski zaroorat hai."), tf, W - 160):
+        full = " ".join(w for w, _ in line)
+        d.text(((W - d.textlength(full, font=tf)) / 2, y), full, font=tf, fill=NAVY)
+        y += 84
+    y += 50
+    q = spec.get("question", "")
+    if q:
+        qf = font(MED, 40)
+        for line in rich_wrap(d, q, qf, W - 200):
+            full = " ".join(w for w, _ in line)
+            d.text(((W - d.textlength(full, font=qf)) / 2, y), full, font=qf, fill=NAVY)
+            y += 56
+    sf = font(MED, 26)
+    src = spec.get("source", "")
+    if src:
+        sl = rich_wrap(d, src, sf, W - 200)
+        sy = H - 220 - 36 * len(sl)
+        for line in sl:
+            full = " ".join(w for w, _ in line)
+            d.text(((W - d.textlength(full, font=sf)) / 2, sy), full, font=sf, fill=NAVY)
+            sy += 36
+    ff = font(BOLD, 40)
+    t = "Follow @marketingguru_vp"
+    d.rounded_rectangle([(W - d.textlength(t, font=ff)) / 2 - 40, H - 190, (W + d.textlength(t, font=ff)) / 2 + 40, H - 110], radius=40, fill=NAVY)
+    d.text(((W - d.textlength(t, font=ff)) / 2, H - 175), t, font=ff, fill=GOLD)
+    return c
+
+
+def foot(c, d, n, total):
+    logo = Image.open(LOGO).convert("RGBA")
+    lw = 110
+    logo = logo.resize((lw, round(logo.height * lw / logo.width)), Image.LANCZOS)
+    c.paste(logo, (W - lw - 60, H - logo.height - 50), logo)
+    d.text((80, H - 92), "@marketingguru_vp", font=font(MED, 28), fill=(190, 200, 215))
+    pg = f"{n}/{total}"
+    pf = font(BOLD, 28)
+    d.text(((W - d.textlength(pg, font=pf)) / 2, H - 92), pg, font=pf, fill=GOLD)
+
+
+def build_all(spec):
+    cover, fs = build(spec)
+    outs = []
+    base = spec["out"]
+    os.makedirs(os.path.dirname(base) or ".", exist_ok=True)
+    slides = spec.get("slides")
+    if not slides:
+        cover.save(base, "JPEG", quality=92); print("wrote", base, "headline font", fs); return
+    total = len(slides) + 2
+    pages = [cover] + [inner_slide(spec, sl, i + 2, total) for i, sl in enumerate(slides)] + [cta_slide(spec, total, total)]
+    stem = base[:-4] if base.endswith(".jpg") else base
+    for i, pg in enumerate(pages, 1):
+        o = f"{stem}_{i}.jpg"; pg.save(o, "JPEG", quality=92); outs.append(o)
+    print("wrote", *outs, "headline font", fs)
 
 
 if __name__ == "__main__":
-    build(json.load(open(sys.argv[1])))
+    build_all(json.load(open(sys.argv[1])))
