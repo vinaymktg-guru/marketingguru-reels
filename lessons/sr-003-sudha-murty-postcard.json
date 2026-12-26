@@ -1,0 +1,38 @@
+{
+  "slug": "sr-003-sudha-murty-postcard",
+  "n": 5,
+  "lang": "hi",
+  "voice": "hm_omega",
+  "theme": "grid",
+  "chords": 1,
+  "hook": {
+    "label": "SACHCHI KAHANI",
+    "text": "Ek postcard ne *naukri ka rule* badal diya.",
+    "vo": "एक पोस्टकार्ड ने नौकरी का रूल बदल दिया।"
+  },
+  "mistake": {
+    "label": "KYA HUA",
+    "text": "1974, Telco ka ad: *\"Lady candidates need not apply.\"* Sudha Murty ne *JRD Tata ko likha.*",
+    "vo": "उन्नीस सौ चौहत्तर, टेल्को का ऐड, लेडी कैंडिडेट्स अप्लाई न करें। सुधा मूर्ति ने जे आर डी टाटा को लिखा।",
+    "story": true
+  },
+  "fix": {
+    "label": "KAL YEH KARO",
+    "text": "*\"Na\"* ko final mat maano. *Ek polite message,* ek strong reason ke saath.",
+    "vo": "ना को फ़ाइनल मत मानो। एक पोलाइट मैसेज, एक स्ट्रॉन्ग रीज़न के साथ।"
+  },
+  "why": {
+    "label": "NATEEJA",
+    "text": "Interview mila, aur woh bani *Telco shop floor ki pehli woman engineer.*",
+    "vo": "इंटरव्यू मिला, और वो बनीं टेल्को शॉप फ़्लोर की पहली वुमन इंजीनियर।"
+  },
+  "cta": {
+    "share": "Us teammate ko bhejo jo pehli na pe ruk jaata hai.",
+    "keyword": "LIKHO",
+    "ask": "agar kal ek message bhejoge",
+    "vo": "सेव करो, और उस टीममेट को भेजो जो पहली ना पे रुक जाता है। याद रखो, एक पोस्टकार्ड..."
+  },
+  "caption": "Ek postcard ne naukri ka rule badal diya. Sudha Murty ki kahani, business story in Hindi, sales motivation.\n\n1974 mein Telco ke ad mein likha tha: \"Lady candidates need not apply.\" IISc ki student Sudha Murty ne JRD Tata ko postcard likha. Unhe interview ke liye bulaya gaya, aur woh Telco shop floor ki pehli woman engineer bani. Sabak: \"na\" ko final mat maano. Ek polite message, ek strong reason ke saath.\n\nSAVE karo agli \"na\" ke liye.\nUs teammate ko bhejo jo pehli na pe ruk jaata hai.\n\nComment LIKHO agar kal ek message bhejoge.\n\n#TheMarketingGuru #BusinessStoryHindi #HindiMotivation #SalesMotivation #SalesTipsHindi",
+  "first_comment": "Kabhi kisi \"na\" ko aapne \"haan\" mein badla hai? Kaise? Comment mein batao.",
+  "speed": 1.12
+}

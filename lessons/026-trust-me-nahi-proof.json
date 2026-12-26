@@ -1,0 +1,42 @@
+{
+  "slug": "026-trust-me-nahi-proof",
+  "n": 26,
+  "lang": "hi",
+  "voice": "hm_omega",
+  "theme": "grid",
+  "chords": 2,
+  "hook": {
+    "text": "*\"Trust me sir\"* bolna band karo.",
+    "vo": "ट्रस्ट मी सर... बोलना बंद करो।"
+  },
+  "mistake": {
+    "text": "\"Sir, trust me, *mera product best hai.*\"",
+    "vo": "सर, ट्रस्ट मी, मेरा प्रोडक्ट बेस्ट है।"
+  },
+  "fix": {
+    "text": "Saboot do: \"Sir, aapke area ki *ek dukaan* 3 mahine se *repeat order* de rahi hai.\"",
+    "vo": "सबूत दो। सर, आपके एरिया की एक दुकान तीन महीने से रिपीट ऑर्डर दे रही है।"
+  },
+  "why": {
+    "text": "Bharosa *maangne se nahi,* *saboot se* banta hai.",
+    "vo": "भरोसा माँगने से नहीं, सबूत से बनता है।"
+  },
+  "cta": {
+    "share": "Us teammate ko bhejo jo har line mein \"trust me\" bolta hai.",
+    "keyword": "PROOF",
+    "ask": "agar agli visit pe proof le jaoge",
+    "vo": "सेव करो, और उस टीममेट को भेजो जो हर बार ट्रस्ट मी बोलता है। और याद रखो..."
+  },
+  "caption": "\"Trust me sir\" bolna band karo. Sales tips in Hindi: customer ka bharosa jeetne ka tareeka, saboot.\n\n\"Mera product best hai\" har salesman bolta hai. Uski jagah ek asli example do jo customer jaanta ho: unke area ki dukaan ka repeat order, ya unka apna pichhla number. Sirf sach wala proof, kabhi banaya hua nahi.\n\nSAVE karo agli visit ke liye.\nUs teammate ko bhejo jo har line mein \"trust me\" bolta hai.\n\nComment PROOF agar agli visit pe proof le jaoge.\n\n#TheMarketingGuru #SalesTipsHindi #SalesTraining #FieldSales #SalesMotivation",
+  "first_comment": "Customer ko convince karne ke liye aapka sabse strong proof kya raha hai? Comment mein batao.",
+  "yt_title": "\"Trust Me Sir\" Bolna Band Karo | Sales Tips in Hindi",
+  "yt_tags": [
+    "sales tips in hindi",
+    "customer trust kaise jeete",
+    "sales training hindi",
+    "field sales",
+    "marketing guru"
+  ],
+  "yt_description": "Sales tips in Hindi: \"trust me\" bolne ki jagah customer ko asli proof dikhao, jaise unke area ka repeat order. Daily sales lessons from 25 years in field sales by Vinay Pandey, The Marketing Guru.\n\n#SalesTips #FieldSales #SalesLessonDaily #Shorts",
+  "speed": 1.12
+}

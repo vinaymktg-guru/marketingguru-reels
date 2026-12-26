@@ -1,0 +1,42 @@
+{
+  "slug": "040-buri-khabar-pehle-aap",
+  "n": 40,
+  "lang": "hi",
+  "voice": "hm_omega",
+  "theme": "bokeh",
+  "chords": 0,
+  "hook": {
+    "text": "Buri khabar *customer ko pehle* aap do.",
+    "vo": "बुरी ख़बर कस्टमर को पहले आप दो।"
+  },
+  "mistake": {
+    "text": "Supply late. Aap *chup rahe,* customer ko *kisi aur se* pata chala.",
+    "vo": "सप्लाई लेट। आप चुप रहे, कस्टमर को किसी और से पता चला।"
+  },
+  "fix": {
+    "text": "\"Sir, supply *2 din late* hai. Tab tak *yeh intezaam* kar diya hai.\"",
+    "vo": "सर, सप्लाई दो दिन लेट है। तब तक ये इंतज़ाम कर दिया है।"
+  },
+  "why": {
+    "text": "Problem se *bharosa nahi* tootta. *Chhupane se* tootta hai.",
+    "vo": "प्रॉब्लम से भरोसा नहीं टूटता। छुपाने से टूटता है।"
+  },
+  "cta": {
+    "share": "Us teammate ko bhejo jo buri khabar pe phone silent kar deta hai.",
+    "keyword": "BHAROSA",
+    "ask": "agar agli baar pehle call karoge",
+    "vo": "सेव करो, और उस टीममेट को भेजो जो बुरी ख़बर पे फ़ोन साइलेंट कर देता है। और अगली बार..."
+  },
+  "caption": "Buri khabar customer ko pehle aap do. Sales tips in Hindi: customer ka bharosa kaise bachaye.\n\nSupply late ho, rate badh jaaye, scheme band ho: customer ko kisi aur se pata chale, toh bharosa tootta hai. Khud pehle call karo, aur saath mein ek intezaam batao. Problem se bharosa nahi tootta, chhupane se tootta hai.\n\nSAVE karo agli mushkil call se pehle.\nUs teammate ko bhejo jo buri khabar pe phone silent kar deta hai.\n\nComment BHAROSA agar agli baar pehle call karoge.\n\n#TheMarketingGuru #SalesTipsHindi #SalesTraining #FieldSales #CustomerService",
+  "first_comment": "Kabhi buri khabar pehle dekar customer ka bharosa jeeta? Comment mein batao.",
+  "yt_title": "Buri Khabar Customer Ko Pehle Aap Do | Sales Tips in Hindi",
+  "yt_tags": [
+    "sales tips in hindi",
+    "customer handling hindi",
+    "customer trust kaise banaye",
+    "sales training hindi",
+    "marketing guru"
+  ],
+  "yt_description": "Sales tips in Hindi: supply late ho ya problem aaye, customer ko pehle khud batao aur solution saath do. Customer handling aur trust ka field sales rule. Daily sales lessons from 25 years in field sales by Vinay Pandey, The Marketing Guru.\n\n#CustomerHandling #SalesTips #SalesLessonDaily #Shorts",
+  "speed": 1.12
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "034-thank-you-mein-ek-baat",
+  "n": 34,
+  "lang": "hi",
+  "voice": "hm_omega",
+  "theme": "bokeh",
+  "chords": 2,
+  "hook": {
+    "text": "Aapka *\"Thank you sir\"* yaad nahi rehta.",
+    "vo": "आपका थैंक यू सर याद नहीं रहता।"
+  },
+  "mistake": {
+    "text": "Meeting ke baad sirf: *\"Thank you sir, time dene ke liye.\"*",
+    "vo": "मीटिंग के बाद सिर्फ़, थैंक यू सर, टाइम देने के लिए।"
+  },
+  "fix": {
+    "text": "24 ghante mein: *\"Sir, aapne stock ki baat kahi thi, yeh rahi details.\"*",
+    "vo": "चौबीस घंटे में भेजो। सर, आपने स्टॉक की बात कही थी, ये रही डिटेल्स।"
+  },
+  "why": {
+    "text": "Unki *kahi hui baat* yaad dilao. Customer ko lagega *aapne suna.*",
+    "vo": "उनकी कही हुई बात याद दिलाओ। कस्टमर को लगेगा आपने सुना।"
+  },
+  "cta": {
+    "share": "Us teammate ko bhejo jo sirf \"thank you sir\" bhejta hai.",
+    "keyword": "TURANT",
+    "ask": "agar aaj se yeh karoge",
+    "vo": "सेव करो, और उस टीममेट को भेजो जो सिर्फ़ थैंक यू भेजता है। और अगली बार..."
+  },
+  "caption": "Aapka \"Thank you sir\" yaad nahi rehta. Sales tips in Hindi: meeting ke baad follow-up ka sahi tareeka.\n\nSirf \"thank you sir\" har koi bhejta hai. 24 ghante ke andar unki kahi hui ek baat ke saath follow-up bhejo: \"Sir, aapne stock ki baat kahi thi, yeh rahi details.\" Customer ko lagega aapne sach mein suna.\n\nSAVE karo apni agli meeting ke liye.\nUs teammate ko bhejo jo sirf \"thank you sir\" bhejta hai.\n\nComment TURANT agar aaj se yeh karoge.\n\n#TheMarketingGuru #SalesTipsHindi #FollowUp #SalesTraining #FieldSales",
+  "first_comment": "Meeting ke baad aap customer ko kya message bhejte ho? Comment mein batao.",
+  "yt_title": "\"Thank You Sir\" Kaafi Nahi | Sales Tips in Hindi",
+  "yt_tags": [
+    "sales tips in hindi",
+    "follow up kaise kare",
+    "customer follow up message",
+    "sales training hindi",
+    "marketing guru"
+  ],
+  "yt_description": "Sales tips in Hindi: meeting ke baad 24 ghante mein customer ki kahi hui baat ke saath specific follow-up bhejo, sirf thank you nahi. Daily sales lessons from 25 years in field sales by Vinay Pandey, The Marketing Guru.\n\n#FollowUp #FieldSales #SalesLessonDaily #Shorts",
+  "speed": 1.12
+}

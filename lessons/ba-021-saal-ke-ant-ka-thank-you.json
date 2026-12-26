@@ -1,0 +1,31 @@
+{
+  "slug": "ba-021-saal-ke-ant-ka-thank-you",
+  "n": 21,
+  "brand": "ba",
+  "lang": "hi",
+  "theme": "bokeh",
+  "chords": 2,
+  "speed": 1.12,
+  "hook": {
+    "text": "साल ख़त्म। Customer को *Thank You* बोला? ये *Prompt* लो।",
+    "vo": "साल ख़त्म हो रहा है। कस्टमर को थैंक यू बोला? ये प्रॉम्प्ट लो।",
+    "t0": 0.0,
+    "stagger": 0.04
+  },
+  "fix": {
+    "text": "\"Write a *2-line year-end thank-you* for my customer. Mention *what they bought*. *Warm. Hinglish.*\"",
+    "vo": "ए आई में लिखो: मेरे कस्टमर के लिए साल के अंत का दो लाइन का थैंक यू मैसेज। उसने क्या खरीदा, वो भी लिखो।"
+  },
+  "cta": {
+    "share": "हर customer का नाम और सामान बदलकर भेजो।",
+    "keyword": "THANKS",
+    "vo": "सेव करो। हर कस्टमर का नाम और सामान बदलकर भेजना।"
+  },
+  "caption": "साल ख़त्म हो रहा है। Customer को Thank You बोला? ये prompt लो।\n\nअपने AI assistant में ये लिखो: \"Write a 2-line year-end thank-you for my customer. Mention what they bought. Warm. Hinglish.\" साथ में customer का नाम और उसने इस साल क्या लिया, ये बताओ। सबको एक ही forward मत भेजो: नाम और सामान बदलते ही message अपना लगता है। इस message में कुछ बेचो मत, सिर्फ़ धन्यवाद।\n\nSAVE करो साल के आख़िरी हफ़्ते के लिए।\nउस दोस्त को भेजो जो सबको एक ही forward भेजता है।\n\nइस reel की voice और visuals AI से बने हैं।\n\n#BharatAI #AITipsHindi #SalesTips #AIForBusiness #ChatGPTHindi",
+  "first_comment": "आप साल के अंत में customer को thank-you message भेजते हो या call करते हो?",
+  "scenes": [
+    "hook",
+    "fix",
+    "cta"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "ba-018-instagram-bio-ai-se",
+  "n": 18,
+  "brand": "ba",
+  "lang": "hi",
+  "theme": "streaks",
+  "chords": 2,
+  "speed": 1.12,
+  "hook": {
+    "text": "*Bio* पढ़कर पता नहीं चलता आप *क्या बेचते हो?*",
+    "vo": "बायो पढ़कर पता ही नहीं चलता कि आप क्या बेचते हो?",
+    "t0": 0.0,
+    "stagger": 0.04
+  },
+  "fix": {
+    "text": "\"Write *3 short Instagram bios* for my [business]. *What I sell, for whom, how to order.*\"",
+    "vo": "ए आई में लिखो: मेरे बिज़नेस के तीन छोटे बायो। क्या बेचता हूँ, किसके लिए, ऑर्डर कैसे।"
+  },
+  "cta": {
+    "share": "उस दोस्त को भेजो जिसका bio अब भी खाली है।",
+    "keyword": "BIO",
+    "vo": "सेव करो। आज शाम बायो बदल देना।"
+  },
+  "caption": "Bio पढ़कर पता नहीं चलता आप क्या बेचते हो? AI से 3 option लो।\n\nअपने AI assistant में ये लिखो: \"Write 3 short Instagram bios for my [business]. What I sell, for whom, how to order.\" [business] की जगह अपना काम और शहर लिखो, जैसे \"home bakery, Lucknow\"। तीन में से जो सबसे साफ़ लगे वही रखो, और phone number या order का तरीका खुद जाँचकर डालो।\n\nSAVE करो आज शाम bio बदलने के लिए।\nउस दोस्त को भेजो जिसका bio अब भी खाली है।\n\nइस reel की voice और visuals AI से बने हैं।\n\n#BharatAI #AITipsHindi #AIForBusiness #ChatGPTHindi #SalesTips",
+  "first_comment": "आपके bio की पहली line अभी क्या है?",
+  "scenes": [
+    "hook",
+    "fix",
+    "cta"
+  ]
+}

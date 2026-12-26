@@ -1,0 +1,32 @@
+{
+  "slug": "ba-016-order-maangne-ki-line",
+  "n": 16,
+  "brand": "ba",
+  "lang": "hi",
+  "theme": "grid",
+  "chords": 3,
+  "speed": 1.12,
+  "hook": {
+    "text": "Demo अच्छा गया, पर *Order माँगने में झिझक?* AI से *line* लो।",
+    "vo": "डेमो अच्छा गया, पर ऑर्डर माँगने में झिझक? ए आई से लाइन लो।"
+  },
+  "mistake": {
+    "text": "\"ठीक है sir, *सोच के बता दीजिए।*\" और order *लटक गया।*",
+    "vo": "ठीक है सर, सोच के बता दीजिए। और ऑर्डर लटक गया।"
+  },
+  "fix": {
+    "text": "\"Give *3 polite lines* to ask for the order after a demo. *No pressure.* Hinglish.\"",
+    "vo": "ए आई में लिखो: डेमो के बाद ऑर्डर माँगने के लिए तीन विनम्र लाइनें दो। बिना दबाव के।"
+  },
+  "why": {
+    "text": "Line *तैयार* हो तो *झिझक कम* होती है। *माँगोगे* तभी order मिलेगा।",
+    "vo": "लाइन तैयार हो तो झिझक कम होती है। माँगोगे, तभी ऑर्डर मिलेगा।"
+  },
+  "cta": {
+    "share": "उस teammate को भेजो जो demo के बाद order माँगना भूल जाता है।",
+    "keyword": "ORDER",
+    "vo": "सेव करो, और उस टीममेट को भेजो जो डेमो के बाद ऑर्डर माँगना भूल जाता है।"
+  },
+  "caption": "Demo अच्छा गया, पर order माँगने में झिझक? AI से line लो।\n\nअपने AI assistant में ये लिखो: \"Give 3 polite lines to ask for the order after a demo. No pressure. Hinglish.\" साथ में बताओ क्या बेचते हो और customer कौन है। तीन में से जो line आपकी अपनी भाषा जैसी लगे, वही चुनो और एक बार बोलकर practice करो।\n\nSAVE करो अगले demo से पहले के लिए।\nउस teammate को भेजो जो demo के बाद order माँगना भूल जाता है।\n\nइस reel की voice और visuals AI से बने हैं।\n\n#BharatAI #AITipsHindi #SalesTips #AIForBusiness #ChatGPTHindi",
+  "first_comment": "Demo के बाद order माँगने के लिए आप कौन सी line बोलते हो?"
+}

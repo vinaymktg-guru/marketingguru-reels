@@ -1,0 +1,42 @@
+{
+  "slug": "031-pasand-aaya-mat-pucho",
+  "n": 31,
+  "lang": "hi",
+  "voice": "hm_omega",
+  "theme": "bokeh",
+  "chords": 3,
+  "hook": {
+    "text": "Demo ke baad *\"Pasand aaya?\"* mat pucho.",
+    "vo": "डेमो के बाद... पसंद आया? मत पूछो।"
+  },
+  "mistake": {
+    "text": "\"Sir, pasand aaya?\" Customer: *\"Haan, accha hai.\"* Order zero.",
+    "vo": "सर, पसंद आया? कस्टमर बोला, हाँ, अच्छा है। ऑर्डर ज़ीरो।"
+  },
+  "fix": {
+    "text": "Poocho: *\"Sir, shuru karne mein kya rukawat hai?\"*",
+    "vo": "पूछो। सर, शुरू करने में क्या रुकावट है?"
+  },
+  "why": {
+    "text": "Asli doubt *bahar aata hai.* Doubt solve, *order paas.*",
+    "vo": "असली डाउट बाहर आता है। डाउट सॉल्व, ऑर्डर पास।"
+  },
+  "cta": {
+    "share": "Us teammate ko bhejo jo har demo ke baad \"pasand aaya\" poochta hai.",
+    "keyword": "RUKAWAT",
+    "ask": "agar agle demo pe poochoge",
+    "vo": "सेव करो, और उस टीममेट को भेजो जो हर डेमो के बाद यही पूछता है। और अगली बार..."
+  },
+  "caption": "Demo ke baad \"Pasand aaya?\" mat pucho. Sales tips in Hindi: closing ka ek better sawaal.\n\n\"Pasand aaya?\" ka jawab hamesha \"haan, accha hai\" hota hai, aur order phir bhi nahi aata. Poocho: \"Sir, shuru karne mein kya rukawat hai?\" Asli doubt bahar aayega, aur aap use solve kar paoge.\n\nSAVE karo apne agle demo ke liye.\nUs teammate ko bhejo jo har demo ke baad \"pasand aaya\" poochta hai.\n\nComment RUKAWAT agar agle demo pe poochoge.\n\n#TheMarketingGuru #SalesTipsHindi #SalesTraining #Closing #FieldSales",
+  "first_comment": "Customer ki sabse common rukawat kya hoti hai aapke field mein? Comment mein batao.",
+  "yt_title": "\"Pasand Aaya?\" Mat Pucho | Sales Tips in Hindi",
+  "yt_tags": [
+    "sales tips in hindi",
+    "closing kaise kare",
+    "objection handling hindi",
+    "sales training hindi",
+    "marketing guru"
+  ],
+  "yt_description": "Sales tips in Hindi: demo ke baad \"pasand aaya\" ki jagah poocho shuru karne mein kya rukawat hai, taaki asli objection saamne aaye aur closing ho. Daily sales lessons from 25 years in field sales by Vinay Pandey, The Marketing Guru.\n\n#Closing #ObjectionHandling #SalesLessonDaily #Shorts",
+  "speed": 1.12
+}

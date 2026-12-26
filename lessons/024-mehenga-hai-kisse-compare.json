@@ -1,0 +1,42 @@
+{
+  "slug": "024-mehenga-hai-kisse-compare",
+  "n": 24,
+  "lang": "hi",
+  "voice": "hm_omega",
+  "theme": "streaks",
+  "chords": 0,
+  "hook": {
+    "text": "\"Mehenga hai\" pe *safai mat do.*",
+    "vo": "महँगा है... पे सफ़ाई मत दो।"
+  },
+  "mistake": {
+    "text": "\"Nahi sir, quality dekhiye, *bahut accha product hai...*\"",
+    "vo": "नहीं सर, क्वालिटी देखिए, बहुत अच्छा प्रोडक्ट है..."
+  },
+  "fix": {
+    "text": "Shaanti se poocho: *\"Sir, kisse compare kar rahe hain?\"*",
+    "vo": "शांति से पूछो। सर, किससे कम्पेयर कर रहे हैं?"
+  },
+  "why": {
+    "text": "Jawab se pata chalta hai *asli tulna kya hai.* Phir *sahi baat* hogi.",
+    "vo": "जवाब से पता चलता है असली तुलना क्या है। फिर सही बात होगी।"
+  },
+  "cta": {
+    "share": "Us teammate ko bhejo jo price pe bahas karta hai.",
+    "keyword": "TULNA",
+    "ask": "agar agli baar yeh poochoge",
+    "vo": "सेव करो, और उस टीममेट को भेजो जो प्राइस पे बहस करता है। और अगली बार..."
+  },
+  "caption": "\"Mehenga hai\" pe safai mat do. Sales tips in Hindi: price objection handling ka ek simple sawaal.\n\nCustomer bole \"mehenga hai\", to quality ka lecture mat do. Shaanti se poocho: \"Sir, kisse compare kar rahe hain?\" Jawab se pata chalega asli tulna kya hai, aur tab aap sahi baat kar paoge.\n\nSAVE karo agle price objection ke liye.\nUs teammate ko bhejo jo price pe bahas karta hai.\n\nComment TULNA agar agli baar yeh poochoge.\n\n#TheMarketingGuru #SalesTipsHindi #SalesTraining #FieldSales #SalesMotivation",
+  "first_comment": "\"Mehenga hai\" sunke aap kya bolte ho? Comment mein batao.",
+  "yt_title": "\"Mehenga Hai\" Pe Kya Bole? | Sales Tips in Hindi",
+  "yt_tags": [
+    "sales tips in hindi",
+    "objection handling hindi",
+    "mehenga hai objection",
+    "sales training hindi",
+    "marketing guru"
+  ],
+  "yt_description": "Sales tips in Hindi: price objection handling, \"mehenga hai\" sunke safai dene ki jagah ek sawaal poocho. Daily sales lessons from 25 years in field sales by Vinay Pandey, The Marketing Guru.\n\n#ObjectionHandling #SalesTips #SalesLessonDaily #Shorts",
+  "speed": 1.12
+}

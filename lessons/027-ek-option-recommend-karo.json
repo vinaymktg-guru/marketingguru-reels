@@ -1,0 +1,42 @@
+{
+  "slug": "027-ek-option-recommend-karo",
+  "n": 27,
+  "lang": "hi",
+  "voice": "hm_omega",
+  "theme": "streaks",
+  "chords": 3,
+  "hook": {
+    "text": "*5 option* diye, *order zero.*",
+    "vo": "पाँच ऑप्शन दिए, ऑर्डर ज़ीरो।"
+  },
+  "mistake": {
+    "text": "\"Sir, yeh bhi hai, woh bhi hai, *jo chahiye le lo.*\"",
+    "vo": "सर, ये भी है, वो भी है, जो चाहिए ले लो।"
+  },
+  "fix": {
+    "text": "\"Sir, aapke liye *yeh ek* sahi rahega, *kyunki...*\" Ek recommend karo, reason do.",
+    "vo": "सर, आपके लिए ये एक सही रहेगा, क्योंकि... एक रिकमेंड करो, वजह बताओ।"
+  },
+  "why": {
+    "text": "Zyada option, *zyada confusion.* Confused customer *\"baad mein\"* bolta hai.",
+    "vo": "ज़्यादा ऑप्शन, ज़्यादा कन्फ्यूज़न। कन्फ्यूज़्ड कस्टमर बाद में बोलता है।"
+  },
+  "cta": {
+    "share": "Us teammate ko bhejo jo poora catalogue khol deta hai.",
+    "keyword": "EK",
+    "ask": "agar kal ek hi recommend karoge",
+    "vo": "सेव करो, और उस टीममेट को भेजो जो पूरा कैटलॉग खोल देता है। और याद रखो..."
+  },
+  "caption": "5 option diye, order zero. Sales tips in Hindi: closing ke liye ek clear recommendation do.\n\nPoora catalogue khol doge to customer confuse hoga aur bolega \"baad mein dekhte hain\". Unki zaroorat suno, phir ek product recommend karo aur ek reason do: \"Sir, aapke liye yeh ek sahi rahega, kyunki...\"\n\nSAVE karo agli pitch ke liye.\nUs teammate ko bhejo jo poora catalogue khol deta hai.\n\nComment EK agar kal ek hi recommend karoge.\n\n#TheMarketingGuru #SalesTipsHindi #SalesTraining #FieldSales #SalesMotivation",
+  "first_comment": "Aapne kabhi zyada option dikhake order khoya hai? Comment mein batao.",
+  "yt_title": "5 Option Diye, Order Zero | Sales Tips in Hindi",
+  "yt_tags": [
+    "sales tips in hindi",
+    "closing kaise kare",
+    "sales pitch hindi",
+    "sales training hindi",
+    "marketing guru"
+  ],
+  "yt_description": "Sales tips in Hindi: customer ko 5 option dene ki jagah ek product recommend karo aur reason do, closing aasaan hogi. Daily sales lessons from 25 years in field sales by Vinay Pandey, The Marketing Guru.\n\n#Closing #SalesTips #SalesLessonDaily #Shorts",
+  "speed": 1.12
+}

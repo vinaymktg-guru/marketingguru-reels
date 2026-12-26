@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="description" content="Free trial: make a CV in any field, check every line and download it as PDF or Word."><title>ResuMantra CV maker</title>
+<meta name="claude:search" content="ResuMantra is a CV and resume maker for any field. Paste CV lines to see which ones sound generic, answer short questions to turn true stories into strong lines, choose from 100 templates in each of 40 industries, match a job advert, prepare interview questions and download PDF or Word. White, bright blue and lemon highlighter look. Also called a resume builder.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="resume.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1030);--ink:light-dark(#10132b,#f3f4ff);--mut:light-dark(#4b4f6b,#b3b8da);--line:light-dark(#c9cce0,#343a6b);--g:#e6fb4b;--gd:light-dark(#1f2fd0,#b9c2ff);--p:light-dark(#ffd9de,#5a2338);--soft:light-dark(#eef0fb,#161b45);--blue:#1f2fd0}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Rethink Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:800;text-wrap:balance}p{margin:0}
+button,select,input,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--gd);outline-offset:2px}
+.b{min-height:44px;padding:9px 18px;border:2px solid var(--ink);background:transparent;border-radius:6px;font-weight:600;color:inherit}.b.on{background:var(--ink);color:var(--bg)}.b.go,a.b.go{background:var(--g);border-color:var(--g);color:#10132b}
+.in{width:100%;min-height:44px;padding:9px 12px;border:1.5px solid var(--line);border-radius:6px;background:var(--bg);font-size:16px}textarea.in{resize:vertical;line-height:1.45}
+.w{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.nav{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1.5px solid var(--ink)}.nav .w{display:flex;align-items:center;gap:4px;height:60px}
+.nav b{font-weight:800;font-size:22px;margin-right:auto}.nav a{color:inherit;text-decoration:none;padding:11px 10px;font-weight:600;border-radius:6px;font-size:15px}.nav a.on{background:var(--ink);color:var(--bg)}
+.nav a{white-space:nowrap}@media(max-width:430px){.nav a{padding:11px 8px;font-size:14px}.nav a span{display:none}.nav b{font-size:19px;flex:none}}@media(max-width:385px){.nav a{padding:11px 6px;font-size:13px}.nav b{font-size:17px}.nav .w{gap:0}}
+.tr{background:#e6fb4b;color:#10132b;text-align:center;padding:7px 16px;font-size:14px;font-weight:600}@media(min-width:861px){#v-editor{height:calc(100dvh - 97px)!important}}.nav a.ac{display:flex;align-items:center;min-height:44px}@media(max-width:385px){.nav a{padding-inline:5px!important}}.nav a.br{margin-right:auto;padding-left:0;background:none!important;color:var(--ink)!important}</style>
+<nav class="nav"><div class="w"><a class="br" href="#home"><b id="brand">ResuMantra</b></a><a href="#templates">Templates</a><a href="#editor">My CV</a><a href="#feedback">Feedback</a></div></nav>
+<p class="tr">Free trial version. Your CV stays in this browser.</p>
+
+<div id="v-home">
+<style>
+.ho{background:var(--blue);color:#fff}.ho .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(26px,4vw,60px);padding-block:clamp(30px,5vw,68px);align-items:center}
+.ho h1{font-size:clamp(36px,5.4vw,52px);line-height:1.02}.ho p.l{font-size:18px;margin:16px 0 24px;max-width:34em}.ho label{font-weight:600;display:block;margin-bottom:6px}.ho textarea{background:#fff;color:#10132b;border-color:#fff}.ho .b.go{margin-top:12px}
+.paper{background:#fff;color:#10132b;padding:clamp(20px,3vw,38px);box-shadow:14px 14px 0 #131f9c;position:relative}.paper h2{font-size:clamp(21px,2.6vw,29px);padding-bottom:14px;border-bottom:3px solid #10132b}.paper ul{list-style:none;padding:0;margin:0;max-height:430px;overflow:auto}.paper li{padding:11px 0;border-bottom:1px solid #d5d7e6;line-height:1.6;overflow-wrap:anywhere}.paper del{background:#ffd0d7}.paper .nf{border-color:#1f2fd0}.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;margin-top:14px}
+@media(max-width:760px){.ho .w{grid-template-columns:minmax(0,1fr)}.paper{margin-right:10px}}
+</style>
+<section class="ho"><div class="w"><div><h1>A CV that still sounds like you</h1><p class="l">Recruiters see the same polished lines all day. ResuMantra asks what you really did, asks for a fact for every line and gets you ready to explain it.</p><label for="xin">Try it: paste lines from your CV</label><textarea id="xin" class="in" rows="6">Results-driven professional with a proven track record
+Responsible for handling customer complaints
+Trained new staff on the billing system
+Cut average customer waiting time from 12 minutes to 5
+Excellent communication skills and a team player</textarea><label for="xf" style="margin-top:12px">Your field</label><select id="xf" class="in" style="background:#fff;color:#10132b;border-color:#fff"></select><button class="b" id="cont" style="border-color:#fff;margin:12px 8px 0 0" hidden>Continue my CV</button><button class="b go" id="xgo">Check and fix these lines</button></div>
+<div class="paper" aria-live="polite"><h2 id="xn"></h2><ul id="xout"></ul><p class="key"><mark>Has a fact</mark><span class="nf">Needs a fact</span><del>Overused phrase</del></p></div></div></section>
+<style>
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,52px);padding-block:clamp(36px,5vw,66px)}.why b{font-size:clamp(50px,8vw,92px);line-height:.95;display:block;font-weight:800;color:var(--gd)}.why p{margin-top:8px;font-size:17px}.why small{display:block;color:var(--mut);font-size:13px;margin-top:8px}
+@media(max-width:640px){.why{grid-template-columns:1fr;gap:26px}}
+</style>
+<section class="w why"><div><b>77%</b><p>of hiring managers say many resumes look partly or fully written by AI</p><small>Resume Genius, 1,000 US hiring managers, 2026</small></div><div><b>49%</b><p>call heavily AI-written applications a red flag</p><small>Resume Genius, 1,500 US hiring managers, June 2026</small></div><div><b>63%</b><p>of resume writers name generic text as the top problem</p><small>Kickresume, 152 resume writers, 2026</small></div></section>
+<style>
+.ste{background:var(--g);color:#10132b}.ste .w{padding-block:clamp(36px,5vw,66px)}.ste h2,.fi h2{font-size:clamp(29px,4vw,44px);max-width:18em}.ste ol{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 28px}.ste li{border-top:3px solid #10132b;padding:14px 0 18px}.ste h3{font-size:21px;margin-bottom:8px}
+@media(max-width:860px){.ste ol{grid-template-columns:1fr 1fr}}@media(max-width:520px){.ste ol{grid-template-columns:1fr}}
+</style>
+<section class="ste"><div class="w"><h2>From a true story to a line you can explain</h2><ol><li><h3>Tell it</h3>Three short questions: what you did, how big it was, what changed.</li><li><h3>Prove it</h3>Note who or what could confirm it. The note stays private.</li><li><h3>Match it</h3>Paste a job advert. A missing skill goes in only with your own example.</li><li><h3>Explain it</h3>See likely interview questions about your own lines and save short answers.</li></ol></div></section>
+<style>
+.fi{padding-block:clamp(36px,5vw,66px)}.fg{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(22px,4vw,54px);margin-top:24px;align-items:start}#fl{display:flex;flex-wrap:wrap;gap:8px}#fl button{border:1.5px solid var(--line);background:none;border-radius:6px;min-height:44px;padding:6px 13px;font-size:15px}#fl button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#fq{background:var(--soft);padding:clamp(20px,3vw,34px);scroll-margin-top:76px}#fq h3{font-size:25px}#fq dl{display:block;padding:0;margin:14px 0}#fq dt{font-size:15px;margin-top:12px}#fq dd{margin:2px 0 0}#fq .ex{font-size:18px;line-height:1.65;margin:20px 0 10px}#fq .q{margin-bottom:20px}#fq .q::before{content:"They may ask: ";font-weight:600}
+@media(max-width:760px){.fg{grid-template-columns:minmax(0,1fr)}#fl{flex-wrap:nowrap;overflow-x:auto;padding-bottom:8px}#fl button{flex:none}}
+.end{background:var(--blue);color:#fff}.end .w{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;padding-block:clamp(34px,5vw,58px)}.end h2{font-size:clamp(28px,4vw,42px)}.end p{margin-top:8px;font-size:17px}.end a{display:inline-flex;align-items:center;text-decoration:none}
+</style>
+<section class="w fi"><h2>Built for 40 fields, not only office jobs</h2><div class="fg"><div id="fl"></div><div id="fq"></div></div></section>
+<section class="end"><div class="w"><div><h2>Free for everyone in this trial</h2><p>All 100 templates, PDF, Word, cover letter and interview sheet. No card, no login, no watermark.</p></div><button class="b go" id="endgo">Choose my field</button></div></section>
+</div>
+
+<div id="v-templates" hidden>
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}.hero>div{padding:clamp(28px,5vw,72px) max(16px,4vw)}
+.h1{background:var(--blue);color:#fff}.h1 h1{font-size:clamp(34px,5.2vw,52px);line-height:1.03}.h1 p{margin:16px 0 22px;font-size:18px;max-width:34em}
+.h1 label{font-weight:600;display:block;margin-bottom:6px}.h1 select{background:#fff;color:#10132b;border-color:#fff;font-weight:600;max-width:440px}
+.h1 .fx{margin:22px 0 0;font-size:15px}
+.h2{background:var(--g);position:relative;overflow:hidden;min-height:330px}.fan{position:absolute;inset:0}
+.fan .th{position:absolute;width:46%;box-shadow:0 6px 24px #0004}.fan .th:nth-child(1){left:4%;top:16%;transform:rotate(-7deg)}.fan .th:nth-child(2){right:3%;top:20%;transform:rotate(7deg)}.fan .th:nth-child(3){left:27%;top:9%}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.h2{min-height:270px}.h1 p{font-size:17px}}
+.th{display:block;aspect-ratio:794/1123;background:#fff;overflow:hidden;position:relative}.th.lt2{aspect-ratio:816/1056}.th .rz{position:absolute;left:0;top:0;transform-origin:0 0}
+</style>
+<section class="hero"><div class="h1"><h1>100 CV templates for your field</h1><p>Pick your field, add your details and download a CV that suits the country you are applying to.</p><label for="ind">Your field</label><select id="ind" class="in"></select><p class="fx" id="facts"></p></div><div class="h2" aria-hidden="true"><div class="fan" id="fan"></div></div></section>
+<style>
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 20px}.bar h2{font-size:clamp(24px,3vw,34px);width:100%;margin:34px 0 4px}.bar .b{padding:7px 14px}
+.bar select{width:auto;max-width:100%}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:22px 18px;padding-bottom:50px}
+.card{padding:0;border:0;background:none;text-align:left;display:block;width:100%}.card .th{border:1.5px solid var(--line)}.card:hover .th{border-color:var(--gd)}.card.cur .th{outline:4px solid var(--g)}
+.card span.c{display:flex;justify-content:space-between;gap:8px;padding-top:8px;font-weight:600;font-size:15px}.card i{font-style:normal;font-weight:600;font-size:13px;padding:1px 8px;border-radius:4px;background:var(--p);flex:none;align-self:start}.card i.f{background:var(--g);color:#10132b}
+.card small{color:var(--mut);font-size:13px}
+@media(max-width:520px){#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}.card span.c{display:block}.card i{display:inline-block;margin-top:3px}}
+</style>
+<section class="w"><div class="bar"><h2 id="gt"></h2><button class="b" data-f="all">All</button><button class="b" data-f="1">Single column</button><button class="b" data-f="2">Two column</button><select id="region" class="in" aria-label="Country format"></select></div><p id="gtip" style="margin:-8px 0 18px;color:var(--mut)"></p><div id="grid"></div></section>
+</div>
+
+<div id="v-editor" hidden>
+<style>
+#v-editor{display:grid;grid-template-columns:minmax(330px,440px) minmax(0,1fr);height:calc(100dvh - 62px)}
+.pan{overflow-y:auto;border-right:1.5px solid var(--ink);padding:0 18px 90px}.tabs{position:sticky;top:0;background:var(--bg);z-index:3;display:flex;gap:4px;padding:12px 0;border-bottom:1px solid var(--line);margin-bottom:14px}.tabs{overflow-x:auto}.tabs .b{flex:1 0 auto;padding:6px 7px;font-size:14px!important;font-size:15px;border-color:transparent}.tabs .b.on{border-color:var(--ink)}
+.pan label{display:block;font-weight:600;font-size:15px;margin:12px 0 5px}.pan h2{font-size:21px;margin:28px 0 4px}.pan h2:first-child{margin-top:4px}
+.two2{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}.box{border:1.5px solid var(--line);border-radius:8px;padding:4px 12px 14px;margin-top:12px}.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.row .b{padding:6px 13px;font-size:15px}
+.note{background:var(--p);padding:12px 14px;border-radius:8px;font-size:15px;margin-bottom:8px}.hint{color:var(--mut);font-size:14px;margin-top:4px}
+.chip{border:1.5px solid var(--line);background:none;border-radius:20px;min-height:36px;padding:4px 12px;font-size:14px;text-align:left}.chip.no{border-style:dashed}.chip.ok{background:var(--g);border-color:var(--g);color:#10132b}
+.sw{width:44px;height:44px;border-radius:6px;border:2px solid var(--line)}.sw.on{outline:3px solid var(--ink);outline-offset:2px}
+.mini{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.mini .card span.c{font-size:13px;font-weight:400}.mini .card i{display:none}
+.score{display:flex;align-items:baseline;gap:12px}.score b{font-size:62px;line-height:1;font-weight:800}.track{height:14px;background:var(--soft);border-radius:7px;overflow:hidden;margin:10px 0 14px}.track i{display:block;height:100%;background:var(--g)}
+.chk{list-style:none;padding:0;margin:0}.chk li{padding:9px 0;border-bottom:1px solid var(--line);display:flex;gap:10px;font-size:15px}.chk b{flex:none;width:44px}
+.pre{background:var(--soft);display:flex;flex-direction:column}.act{display:flex;flex-wrap:wrap;gap:8px;padding:12px 16px;border-bottom:1px solid var(--line);align-items:center;background:var(--bg)}.act p{margin-right:auto;font-weight:600;font-size:15px}.act .b{padding:6px 14px}
+.stage{flex:1;overflow:auto;padding:20px}.sheet{position:relative;margin:auto;box-shadow:0 4px 22px #0003;background:#fff}.sheet .rz{transform-origin:0 0;position:absolute;left:0;top:0}.pb{position:absolute;left:-8px;right:-8px;height:0;border-top:2px dashed #1f2fd0;z-index:2}
+.mob{display:none}
+#toast button{margin-left:14px;background:none;border:0;text-decoration:underline;font-weight:800;min-height:32px}.ho,.h1,.end{--gd:#fff}.in{border-color:light-dark(#858aa8,#6a72a8)}@media(max-width:860px){.tabs{flex-wrap:wrap;overflow:visible;background:var(--bg)}.tabs .b{flex:1 0 30%}}
+mark{background:#e6fb4b;color:#10132b;box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:1px 3px}del{background:var(--p);text-decoration-thickness:2px;padding:1px 2px}.nf{border-bottom:2px dashed var(--gd)}
+.pan h3{font-size:18px;margin:10px 0 2px}.story{background:var(--soft);border-color:transparent;padding-bottom:16px}.meter{display:flex;height:16px;border-radius:4px;overflow:hidden;margin:12px 0 6px;border:1.5px solid var(--ink)}.meter .ok{background:#e6fb4b}.meter .fact{background:var(--bg)}.meter .gen{background:#ff8c9c}
+.pl{list-style:none;padding:0;margin:8px 0}.pl>li{border-top:1.5px solid var(--line);padding:16px 0}.pl p{overflow-wrap:anywhere}.pl ol{margin:8px 0;padding-left:20px}.tag{display:inline-block;font-size:13px;font-weight:600;padding:1px 8px;border-radius:4px;margin-bottom:6px;border:1.5px solid var(--line)}.tag.ok{background:#e6fb4b;color:#10132b;border-color:#e6fb4b}.tag.gen{background:var(--p);border-color:var(--p)}.chip.alt{display:block;width:100%;border-radius:8px;margin-top:8px;min-height:44px;font-size:15px}
+@media(max-width:860px){#dp{display:none}#v-editor{display:block;height:auto}.pan{border:0;overflow:visible;padding-bottom:110px}.tabs{top:62px}.pre{display:none;padding-bottom:90px}.show .pre{display:flex}.show .pan{display:none}.stage{padding:14px}.mob{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:8px;position:fixed;bottom:0;left:0;right:0;background:var(--bg);border-top:1.5px solid var(--ink);padding:10px 16px max(10px,env(safe-area-inset-bottom));z-index:15}.mob .b{padding:6px}}
+</style>
+<section class="pan"><div class="tabs" role="tablist"><button class="b" data-t="proof">Improve</button><button class="b" data-t="content">Content</button><button class="b" data-t="check">Job match</button><button class="b" data-t="interview">Interview</button><button class="b" data-t="design">Design</button><button class="b" data-t="letter">Letter</button></div><div id="panel"></div></section>
+<section class="pre"><div class="act"><p id="tn"></p><button class="b" id="undo">Undo</button><button class="b" id="dw" title="Simple layout, easy to edit">Word</button><button class="b go" id="dp">Download PDF</button></div><div class="stage" id="stage"><div class="sheet" id="sheet"></div></div></section>
+<div class="mob"><button class="b" data-m="0">Edit</button><button class="b" data-m="1">Preview</button><button class="b go" id="dp2">Download</button></div>
+</div>
+
+<div id="v-feedback" hidden>
+<style>#fbf{max-width:720px;margin:auto;padding:clamp(28px,6vw,60px) 16px 60px}#fbf h1{font-size:clamp(32px,5vw,44px)}#fbf p{margin:12px 0 18px}#fbf iframe{width:100%;height:1150px;border:0;background:#fff;border-radius:8px;display:block}#fbf a{color:var(--gd)}</style>
+<section id="fbf"><h1>Tell us what to fix</h1><p>Seven short questions. Your answers go to the ResuMantra team through Jotform. Your CV is not sent. If the form does not show, <a href="https://form.jotform.com/263592430483056" target="_blank" rel="noopener">open it here</a>.</p><iframe id="fbfr" title="ResuMantra trial feedback form"></iframe></section></div>
+
+<style>
+dialog{border:0;border-radius:10px;padding:26px;max-width:min(440px,calc(100vw - 32px));background:var(--bg);color:var(--ink)}dialog::backdrop{background:#0c1030b0}dialog h2{font-size:26px;margin-bottom:10px}dialog .row{margin-top:20px}
+#toast{position:fixed;left:50%;bottom:86px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:8px;z-index:40;max-width:calc(100vw - 32px);font-weight:600;font-size:15px}
+</style>
+<dialog id="dlg"></dialog><div id="toast" role="status" hidden></div>
+<script src="config.js"></script><script src="account.js"></script><script src="data.js"></script><script src="proof.js"></script><script src="engine.js"></script><script src="app.js"></script>
+</body></html>

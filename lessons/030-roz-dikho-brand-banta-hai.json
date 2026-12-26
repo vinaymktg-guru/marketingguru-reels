@@ -1,0 +1,42 @@
+{
+  "slug": "030-roz-dikho-brand-banta-hai",
+  "n": 30,
+  "lang": "hi",
+  "voice": "hm_omega",
+  "theme": "streaks",
+  "chords": 2,
+  "hook": {
+    "text": "Ek din dikhe, *10 din gayab?*",
+    "vo": "एक दिन दिखे, दस दिन गायब?"
+  },
+  "mistake": {
+    "text": "Mahine mein ek *bada visit*, phir customer *bhool gaya.*",
+    "vo": "महीने में एक बड़ा विज़िट, फिर कस्टमर भूल गया।"
+  },
+  "fix": {
+    "text": "Chhota par *roz dikho:* fixed din ka visit, ek kaam ka *WhatsApp.*",
+    "vo": "छोटा पर रोज़ दिखो। फ़िक्स्ड दिन का विज़िट, एक काम का व्हाट्सऐप।"
+  },
+  "why": {
+    "text": "Customer usi ko yaad rakhta hai *jo baar baar dikhta hai.*",
+    "vo": "कस्टमर उसी को याद रखता है जो बार बार दिखता है।"
+  },
+  "cta": {
+    "share": "Us teammate ko bhejo jo mahine mein ek baar dikhta hai.",
+    "keyword": "ROZ",
+    "ask": "agar is hafte roz dikhoge",
+    "vo": "सेव करो, और उस टीममेट को भेजो जो महीने में एक बार दिखता है। और याद रखो..."
+  },
+  "caption": "Ek din dikhe, 10 din gayab? Marketing tips in Hindi: consistency hi aapki branding hai.\n\nMahine mein ek bada visit karke customer bhool jaata hai. Chhota par roz dikho: fixed din ka visit, ek kaam ka WhatsApp, ek chhoti update. Customer usi ko yaad rakhta hai jo baar baar dikhta hai.\n\nSAVE karo apne visit plan ke liye.\nUs teammate ko bhejo jo mahine mein ek baar dikhta hai.\n\nComment ROZ agar is hafte roz dikhoge.\n\n#TheMarketingGuru #MarketingTipsHindi #SalesTipsHindi #FieldSales #SalesTraining",
+  "first_comment": "Aap apne customer se kitne din mein ek baar milte ho? Comment mein batao.",
+  "yt_title": "Ek Din Dikhe, 10 Din Gayab? | Marketing Tips in Hindi",
+  "yt_tags": [
+    "marketing tips in hindi",
+    "branding kaise kare",
+    "consistency in sales",
+    "sales training hindi",
+    "marketing guru"
+  ],
+  "yt_description": "Marketing tips in Hindi: field sales mein branding ka asli raaz consistency hai, chhota par roz customer ke saamne dikhna. Daily sales lessons from 25 years in field sales by Vinay Pandey, The Marketing Guru.\n\n#MarketingTipsHindi #Branding #SalesLessonDaily #Shorts",
+  "speed": 1.12
+}

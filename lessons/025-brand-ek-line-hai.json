@@ -1,0 +1,42 @@
+{
+  "slug": "025-brand-ek-line-hai",
+  "n": 25,
+  "lang": "hi",
+  "voice": "hm_omega",
+  "theme": "bokeh",
+  "chords": 1,
+  "hook": {
+    "text": "Aapka brand *aapke peeche* banta hai.",
+    "vo": "आपका ब्रांड आपके पीछे बनता है।"
+  },
+  "mistake": {
+    "text": "Socha brand matlab *logo, visiting card* aur bada banner.",
+    "vo": "सोचा ब्रांड मतलब लोगो, विज़िटिंग कार्ड, और बड़ा बैनर।"
+  },
+  "fix": {
+    "text": "Socho: customer *aapke baare mein* doosron ko *ek line mein kya bolta hai?*",
+    "vo": "सोचो, कस्टमर आपके बारे में दूसरों को एक लाइन में क्या बोलता है?"
+  },
+  "why": {
+    "text": "Woh ek line *aapka asli brand hai.* Har visit use banati hai.",
+    "vo": "वो एक लाइन आपका असली ब्रांड है। हर विज़िट उसे बनाती है।"
+  },
+  "cta": {
+    "share": "Us teammate ko bhejo jo brand ko sirf logo samajhta hai.",
+    "keyword": "BRAND",
+    "ask": "agar apni ek line likhoge",
+    "vo": "सेव करो, और उस टीममेट को भेजो जो ब्रांड को बस लोगो समझता है। और याद रखो..."
+  },
+  "caption": "Aapka brand aapke peeche banta hai. Marketing tips in Hindi: personal branding logo se nahi, customer ki ek line se banti hai.\n\nJab aap room mein nahi ho, customer aapke baare mein kya bolta hai? \"Time pe aata hai\", \"kaam ki baat karta hai\"? Woh ek line hi aapka asli brand hai, aur har visit use banati ya bigaadti hai.\n\nSAVE karo apni branding ke liye.\nUs teammate ko bhejo jo brand ko sirf logo samajhta hai.\n\nComment BRAND agar apni ek line likhoge.\n\n#TheMarketingGuru #MarketingTipsHindi #SalesTipsHindi #FieldSales #IndianEntrepreneur",
+  "first_comment": "Aap chahte ho customer aapke baare mein kaunsi ek line bole? Comment mein batao.",
+  "yt_title": "Brand Logo Nahi, Ek Line Hai | Marketing Tips in Hindi",
+  "yt_tags": [
+    "marketing tips in hindi",
+    "personal branding hindi",
+    "branding kya hai",
+    "sales training hindi",
+    "marketing guru"
+  ],
+  "yt_description": "Marketing tips in Hindi: aapka brand woh ek line hai jo customer aapke peeche bolta hai, logo nahi. Field sales personal branding. Daily sales lessons from 25 years in field sales by Vinay Pandey, The Marketing Guru.\n\n#Branding #MarketingTips #SalesLessonDaily #Shorts",
+  "speed": 1.12
+}

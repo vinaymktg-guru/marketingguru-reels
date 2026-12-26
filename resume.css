@@ -1,0 +1,64 @@
+@font-face{font-family:SourceSans3;src:url(fonts/SourceSans3-Regular.ttf)}@font-face{font-family:SourceSans3;font-weight:700;src:url(fonts/SourceSans3-Bold.ttf)}
+@font-face{font-family:WorkSans;src:url(fonts/WorkSans-Regular.ttf)}@font-face{font-family:WorkSans;font-weight:700;src:url(fonts/WorkSans-Bold.ttf)}
+@font-face{font-family:PTSerif;src:url(fonts/PTSerif-Regular.ttf)}@font-face{font-family:PTSerif;font-weight:700;src:url(fonts/PTSerif-Bold.ttf)}
+@font-face{font-family:IBMPlexSans;src:url(fonts/IBMPlexSans-Regular.ttf)}@font-face{font-family:IBMPlexSans;font-weight:700;src:url(fonts/IBMPlexSans-Bold.ttf)}
+@font-face{font-family:NunitoSans;src:url(fonts/NunitoSans-Regular.ttf)}@font-face{font-family:NunitoSans;font-weight:700;src:url(fonts/NunitoSans-Bold.ttf)}
+@font-face{font-family:EBGaramond;src:url(fonts/EBGaramond-Regular.ttf)}@font-face{font-family:EBGaramond;font-weight:700;src:url(fonts/EBGaramond-Bold.ttf)}
+@font-face{font-family:Merriweather;src:url(fonts/Merriweather-Regular.ttf)}@font-face{font-family:Merriweather;font-weight:700;src:url(fonts/Merriweather-Bold.ttf)}
+@font-face{font-family:Montserrat;src:url(fonts/Montserrat-Regular.ttf)}@font-face{font-family:Montserrat;font-weight:700;src:url(fonts/Montserrat-Bold.ttf)}
+.rz{position:relative;box-sizing:border-box;background:#fff;color:#222;font-family:var(--fb),Arial,sans-serif;font-size:var(--fs);line-height:1.42;text-align:left;font-kerning:none;font-variant-ligatures:none;overflow-wrap:break-word;font-weight:400;letter-spacing:0}
+.rz *{box-sizing:border-box;margin:0;padding:0;font-style:normal;text-decoration:none;max-width:none;min-width:0}
+.rz h1,.rz h2,.rz .mg{font-family:var(--fh),Arial,sans-serif;font-weight:700}
+.rz h1{font-size:2.45em;line-height:1.12;color:var(--ac)}
+.rz .r{font-size:1.2em;color:#444;margin-top:3px}
+.rz .ct{font-size:.95em;color:#444;margin-top:7px}.rz .ct s{color:#aaa;padding:0 7px}
+.rz .ct span{display:inline-block}
+.rz .top{padding:46px 54px 0;display:flex;gap:22px;align-items:center}.rz .nm{flex:1}
+.rz main{padding:4px 54px 46px}
+.rz .s{margin-top:var(--gap)}
+.rz h2{font-size:1.14em;line-height:1.3;color:var(--ac);margin-bottom:7px;position:relative}
+.rz h2 i{display:none}
+.rz .it+.it{margin-top:calc(var(--gap)*.62)}
+.rz .hd{display:flex;gap:14px;align-items:baseline}.rz .hd u{display:none}.rz h3{font-size:1.06em;font-weight:700;flex:1;line-height:1.35;color:#1b1b1b}.rz .hd em{color:#555;font-size:.94em;white-space:nowrap}
+.rz .o{color:var(--ac)}
+.rz ul{list-style:none;margin-top:3px}.rz li{display:flex;gap:8px;margin-top:2px}.rz li b{color:var(--ac);font-weight:400}.rz li span{flex:1}
+.rz .sk{display:flex;flex-wrap:wrap;gap:6px;align-items:flex-end}.rz .sk span{line-height:1.35}
+.rz .chips span{background:var(--t1);padding:3px 9px;border-radius:4px}
+.rz .outline span{border:1px solid var(--t2);padding:2px 9px;border-radius:11px;background:#fff;color:#222}
+.rz .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3px 14px}.rz .grid span{border-bottom:1px solid var(--t2);padding-bottom:2px}
+.rz .ph{width:104px;height:124px;object-fit:cover;flex:none;display:block}.rz .none{background:var(--t2);display:flex;align-items:center;justify-content:center;color:#444}
+/* heading looks */
+.H-rule h2{border-bottom:1.5px solid var(--ac);padding-bottom:3px}
+.H-bar h2{border-left:5px solid var(--ac);padding-left:9px}
+.H-fill h2{background:var(--ac);color:#fff;padding:3px 10px}
+.H-tint h2{background:var(--t1);padding:4px 10px}
+.H-both h2{border-top:1px solid var(--ac);border-bottom:1px solid var(--ac);padding:3px 0;text-align:center}
+.H-short h2 i{display:block;width:38px;height:3px;background:var(--ac);margin-top:3px}
+.H-plain h2{text-transform:uppercase;letter-spacing:1.2px;font-size:1.02em}
+/* 0 classic */
+.L0 .top{text-align:center}.L0 .top:has(.ph){text-align:left}
+/* 1 modern */
+.L1 .top{margin:0 54px;padding:46px 0 14px;border-bottom:4px solid var(--ac)}.L1 h1{color:#1b1b1b}.L1 .r{color:var(--ac)}
+/* 2 banner */
+.L2 .top{background:var(--ac);padding:36px 54px 30px}.L2 h1,.L2 .r,.L2 .ct{color:#fff}.L2 .ct s{color:#fff}.L2 main{padding-top:10px}
+/* two column */
+.rz.two{display:grid;grid-template-columns:minmax(0,1fr) 246px}.two main{padding:46px 40px 46px 34px}.two aside{padding:46px 24px;font-size:.95em}
+.two .nm{margin-bottom:4px}.two h1{font-size:2.3em}.two .ph{width:120px;height:142px}.two aside .grid{grid-template-columns:1fr}.two aside .s:first-child{margin-top:0}
+.L3.two,.L4.two{grid-template-columns:246px minmax(0,1fr)}.L3 main,.L4 main{order:2}
+.L3 aside{background:var(--t1)}.L3 .chips span{background:#fff}.L3.H-tint aside h2{background:var(--t2)}
+.L4 aside{background:var(--ac);color:#fff}.L4 aside h2,.L4 aside li b{color:#fff}.L4 aside h2{border-color:#fff}.L4 aside .chips span{background:#fff;color:#222}.L4 aside .grid span{border-color:#fff}.L4 aside h2 i{background:#fff}
+.L4.H-fill aside h2,.L4.H-tint aside h2{background:#fff;color:var(--ac)}
+.L5 main{padding:46px 28px 46px 54px}.L5 aside{border-left:1px solid var(--t2);padding-right:40px}.L5 .nm{border-bottom:3px solid var(--ac);padding-bottom:12px}
+/* 6 margin */
+.L6 main .s{display:grid;grid-template-columns:142px minmax(0,1fr);gap:20px;border-top:1px solid var(--t2);padding-top:11px;margin-top:calc(var(--gap)*.8)}.L6 main h2{align-self:start;font-size:1.03em;text-align:left;margin:0}
+.L6.H-both h2,.L6.H-rule h2{border-width:0;padding:0}.L6 main{padding-top:14px}
+/* 7 timeline */
+.L7 .s-exp .c,.L7 .s-edu .c{border-left:2px solid var(--t2);margin-left:6px;padding-left:20px}.L7 .s-exp .hd,.L7 .s-edu .hd{position:relative}.L7 .s-exp u,.L7 .s-edu u{display:block;position:absolute;left:-27px;top:5px;width:12px;height:12px;border-radius:6px;background:var(--ac)}
+.L7 .top{padding-bottom:6px}
+/* 8 executive */
+.L8{border-top:14px solid var(--ac)}.L8 .top{margin:0 54px;padding:34px 0 16px;border-bottom:1px solid var(--ac);text-align:center}.L8 .top:has(.ph){text-align:left}.L8 h1{font-size:2.7em}.L8 .s-summary h2{display:none}.L8 .s-summary{background:var(--t1);padding:12px 16px}
+/* 9 monogram */
+.L9 .mg{width:78px;height:78px;background:var(--ac);color:#fff;flex:none;display:flex;align-items:center;justify-content:center;font-size:2.1em}.L9 .top .ct{text-align:right;margin:0;flex:none;max-width:260px}.L9 h1{color:#1b1b1b;font-size:2.15em}
+.letter.L9 .top .ct{text-align:left}.lt{padding-top:30px!important}.lt p{margin-top:14px}
+
+.L9.letter .top .ct{max-width:none;text-align:left}.L9 .top .ct{overflow-wrap:anywhere}

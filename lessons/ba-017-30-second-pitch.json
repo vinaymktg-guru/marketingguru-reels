@@ -1,0 +1,31 @@
+{
+  "slug": "ba-017-30-second-pitch",
+  "n": 17,
+  "brand": "ba",
+  "lang": "hi",
+  "theme": "bokeh",
+  "chords": 0,
+  "speed": 1.12,
+  "hook": {
+    "text": "Customer *10 second* में *bore* हो गया? ये *Prompt* लो।",
+    "vo": "कस्टमर दस सेकंड में बोर हो गया? ये प्रॉम्प्ट लो।",
+    "t0": 0.0,
+    "stagger": 0.04
+  },
+  "fix": {
+    "text": "\"Write a *30-second pitch* for [product]. *Problem, benefit, one question.* Hinglish.\"",
+    "vo": "ए आई में लिखो: तीस सेकंड की पिच। समस्या, फ़ायदा, और एक सवाल।"
+  },
+  "cta": {
+    "share": "उस teammate को भेजो जिसकी pitch लंबी हो जाती है।",
+    "keyword": "PITCH",
+    "vo": "सेव करो। अगली मीटिंग में काम आएगा।"
+  },
+  "caption": "Customer 10 second में bore हो गया? ये prompt लो।\n\nअपने AI assistant में ये लिखो: \"Write a 30-second pitch for [product]. Problem, benefit, one question. Hinglish.\" [product] की जगह अपना product लिखो और बताओ customer कौन है। Pitch में वही बात रखो जो आपके product के बारे में सच है, और उसे दो-तीन बार बोलकर अपने शब्दों में ढालो।\n\nSAVE करो अगली meeting से पहले के लिए।\nउस teammate को भेजो जिसकी pitch लंबी हो जाती है।\n\nइस reel की voice और visuals AI से बने हैं।\n\n#BharatAI #AITipsHindi #SalesTips #ChatGPTHindi #AIForBusiness",
+  "first_comment": "आपकी pitch अभी कितने second की है?",
+  "scenes": [
+    "hook",
+    "fix",
+    "cta"
+  ]
+}

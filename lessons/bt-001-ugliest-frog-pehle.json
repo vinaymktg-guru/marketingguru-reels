@@ -1,0 +1,37 @@
+{
+  "slug": "bt-001-ugliest-frog-pehle",
+  "n": 2,
+  "lang": "hi",
+  "voice": "hm_omega",
+  "theme": "grid",
+  "chords": 2,
+  "hook": {
+    "label": "BRIAN TRACY KA MANTRA",
+    "text": "Do frog khaane hon, to *pehle kaunsa?*",
+    "vo": "दो फ्रॉग खाने हों, तो पहले कौन सा?"
+  },
+  "mistake": {
+    "label": "AKSAR HUM",
+    "text": "Tough call ko *shaam tak taalte rehna.*",
+    "vo": "टफ कॉल को शाम तक टालते रहना।"
+  },
+  "fix": {
+    "label": "KAL YEH KARO",
+    "text": "Brian Tracy: *\"Eat the ugliest one first.\"* Sabse tough call *subah pehle.*",
+    "vo": "ब्रायन ट्रेसी कहते हैं, सबसे बदसूरत फ्रॉग पहले खाओ। सबसे टफ कॉल, सुबह सबसे पहले।"
+  },
+  "why": {
+    "label": "KYUN KAAM KARTA HAI",
+    "text": "Mushkil kaam pehle ho gaya, to *baaki din halka.*",
+    "vo": "मुश्किल काम पहले हो गया, तो बाक़ी दिन हल्का।"
+  },
+  "cta": {
+    "share": "Us teammate ko bhejo jo tough call kal pe taalta hai.",
+    "keyword": "FROG",
+    "ask": "agar kal subah pehle karoge",
+    "vo": "सेव करो, और उस टीममेट को भेजो जो टफ कॉल कल पे टालता है। तो बताओ, दो फ्रॉग हों..."
+  },
+  "caption": "Do frog khaane hon, to pehle kaunsa? Brian Tracy ka mantra, sales tips in Hindi, time management.\n\nEat That Frog! mein Brian Tracy kehte hain: \"If you have to eat two frogs, eat the ugliest one first.\" Sales mein woh frog hai sabse tough call: naraz customer, pending payment, bada order. Kal subah sabse pehle wahi karo.\n\nSAVE karo kal subah ke liye.\nUs teammate ko bhejo jo tough call kal pe taalta hai.\n\nComment FROG agar kal subah pehle karoge.\n\n#TheMarketingGuru #SalesTipsHindi #HindiMotivation #SalesMotivation #SalesTraining",
+  "first_comment": "Aapka kal ka sabse bada frog kaunsa call hai? Comment mein batao.",
+  "speed": 1.12
+}

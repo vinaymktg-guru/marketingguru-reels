@@ -1,0 +1,38 @@
+{
+  "slug": "sr-001-raj-shamani-demo",
+  "n": 1,
+  "lang": "hi",
+  "voice": "hm_omega",
+  "theme": "bokeh",
+  "chords": 1,
+  "hook": {
+    "label": "SACHCHI KAHANI",
+    "text": "16 saal, Rs 10,000, aur *ghar ka dishwash.*",
+    "vo": "सोलह साल, दस हज़ार रुपये, और घर का डिशवॉश।"
+  },
+  "mistake": {
+    "label": "KYA HUA",
+    "text": "Raj Shamani ne papa se paise liye, liquid banaya, *ghar ghar khud becha.*",
+    "vo": "राज शमानी ने पापा से पैसे लिए, लिक्विड बनाया, घर घर खुद बेचा।",
+    "story": true
+  },
+  "fix": {
+    "label": "KAL YEH KARO",
+    "text": "Har visit pe *1 live demo* do. Product batao mat, *dikhao.*",
+    "vo": "हर विज़िट पे एक लाइव डेमो दो। प्रोडक्ट बताओ मत, दिखाओ।"
+  },
+  "why": {
+    "label": "SABAK",
+    "text": "Customer apni aankh se dekhta hai, to *bharosa khud banta hai.*",
+    "vo": "कस्टमर अपनी आँख से देखता है, तो भरोसा खुद बनता है।"
+  },
+  "cta": {
+    "share": "Us teammate ko bhejo jo sirf brochure padhta hai.",
+    "keyword": "DEMO",
+    "ask": "agar kal ek demo doge",
+    "vo": "सेव करो, और उस टीममेट को भेजो जो सिर्फ़ ब्रोशर पढ़ता है। याद रखो, सोलह साल..."
+  },
+  "caption": "16 saal, Rs 10,000 aur ghar ka dishwash liquid. Raj Shamani ki pehli sale ka sabak. Business story in Hindi, sales tips.\n\nRaj Shamani ne 16 saal ki umar mein papa se Rs 10,000 liye, ghar pe dishwash liquid banaya aur ghar ghar jaakar khud becha, demo dikha ke. Product batao mat, dikhao. Customer jo apni aankh se dekhta hai, us pe bharosa karta hai.\n\nSAVE karo kal ki visit se pehle.\nUs teammate ko bhejo jo sirf brochure padhta hai.\n\nComment DEMO agar kal ek demo doge.\n\n#TheMarketingGuru #BusinessStoryHindi #SalesTipsHindi #FieldSales #HindiMotivation",
+  "first_comment": "Aapne kabhi demo dikhake order liya hai? Kya dikhaya tha? Comment mein batao.",
+  "speed": 1.12
+}
