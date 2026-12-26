@@ -24,7 +24,7 @@ button,select,input,textarea{font:inherit;color:inherit}button{cursor:pointer}
 .nav a{white-space:nowrap}@media(max-width:430px){.nav a{padding:11px 8px;font-size:14px}.nav a span{display:none}.nav b{font-size:19px;flex:none}}@media(max-width:385px){.nav a{padding:11px 6px;font-size:13px}.nav b{font-size:17px}.nav .w{gap:0}}
 .tr{background:#e6fb4b;color:#10132b;text-align:center;padding:7px 16px;font-size:14px;font-weight:600}@media(min-width:861px){#v-editor{height:calc(100dvh - 97px)!important}}.nav a.ac{display:flex;align-items:center;min-height:44px}@media(max-width:385px){.nav a{padding-inline:5px!important}}.nav a.br{margin-right:auto;padding-left:0;background:none!important;color:var(--ink)!important}</style>
 <nav class="nav"><div class="w"><a class="br" href="#home"><b id="brand">ResuMantra</b></a><a href="#templates">Templates</a><a href="#editor">My CV</a><a href="#feedback">Feedback</a></div></nav>
-<p class="tr">Free trial version. Your CV stays in this browser.</p>
+<p class="tr">Free trial version. Your CV stays in this browser unless you choose to share it.</p>
 
 <div id="v-home">
 <style>
@@ -56,7 +56,7 @@ Excellent communication skills and a team player</textarea><label for="xf" style
 .end{background:var(--blue);color:#fff}.end .w{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;padding-block:clamp(34px,5vw,58px)}.end h2{font-size:clamp(28px,4vw,42px)}.end p{margin-top:8px;font-size:17px}.end a{display:inline-flex;align-items:center;text-decoration:none}
 </style>
 <section class="w fi"><h2>Built for 40 fields, not only office jobs</h2><div class="fg"><div id="fl"></div><div id="fq"></div></div></section>
-<section class="end"><div class="w"><div><h2>Free for everyone in this trial</h2><p>All 100 templates, PDF, Word, cover letter and interview sheet. No card, no login, no watermark.</p><p style="font-size:15px">We count visits and CV downloads as plain totals through a counter service. No name or CV detail is sent.</p></div><button class="b go" id="endgo">Choose my field</button></div></section>
+<section class="end"><div class="w"><div><h2>Free for everyone in this trial</h2><p>All 100 templates, PDF, Word, cover letter and interview sheet. No card, no login, no watermark.</p><p style="font-size:15px">We count visits and CV downloads as plain totals through a counter service. Your name, contact or CV reaches us only if you tick a box and send it when you download.</p></div><button class="b go" id="endgo">Choose my field</button></div></section>
 </div>
 
 <div id="v-templates" hidden>
@@ -114,7 +114,7 @@ mark{background:#e6fb4b;color:#10132b;box-decoration-break:clone;-webkit-box-dec
 <section id="fbf"><h1>Tell us what to fix</h1><p>Seven short questions. Your answers go to the ResuMantra team through Jotform. Your CV is not sent. If the form does not show, <a href="https://form.jotform.com/263592430483056" target="_blank" rel="noopener">open it here</a>.</p><iframe id="fbfr" title="ResuMantra trial feedback form"></iframe></section></div>
 
 <style>
-dialog{border:0;border-radius:10px;padding:26px;max-width:min(440px,calc(100vw - 32px));background:var(--bg);color:var(--ink)}dialog::backdrop{background:#0c1030b0}dialog h2{font-size:26px;margin-bottom:10px}dialog .row{margin-top:20px}
+dialog{border:0;border-radius:10px;padding:26px;max-width:min(440px,calc(100vw - 32px));background:var(--bg);color:var(--ink)}dialog::backdrop{background:#0c1030b0}dialog h2{font-size:26px;margin-bottom:10px}dialog .row{margin-top:20px}#shf label{display:block;font-weight:600;font-size:15px;margin:12px 0 5px}#shf .ck{display:flex;gap:12px;align-items:flex-start;font-weight:400;line-height:1.4;padding:6px 0;margin:8px 0 0;cursor:pointer}#shf .ck input{width:24px;height:24px;flex:none;margin:0;accent-color:var(--blue)}#shf .er{color:light-dark(#b00020,#ff9aa8);font-weight:600;font-size:15px}#shf .er:not(:empty){margin-top:10px}#shf .row{margin-top:14px}#shf .row .b{flex:1 1 auto}#shf .fine{font-size:13px;color:var(--mut);margin-top:16px}#shf a{color:var(--gd)}
 #toast{position:fixed;left:50%;bottom:86px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:8px;z-index:40;max-width:calc(100vw - 32px);font-weight:600;font-size:15px}
 </style>
 <dialog id="dlg"></dialog><div id="toast" role="status" hidden></div>

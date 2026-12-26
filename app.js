@@ -178,7 +178,7 @@ $('#panel').addEventListener('click', e => {
   if (a === 'stfix') { fix = items(o)[i]; st = { a: '', b: '', c: '', e: o.proof?.[fix.line]?.e || '' }; panel(); $('.story').scrollIntoView({ block: 'center' }); return $('#st-a').focus({ preventScroll: true }); }
   if (a === 'ivs') return sheet(b);
   if (a === 'skq') { const g = $('#dlg'); g.innerHTML = `<h2>Where did you use ${esc(v)}?</h2><p>One true example. If you have none, leave it out: a skill you cannot explain can hurt you in the interview.</p><label for="sw" style="display:block;margin:14px 0 6px;font-weight:600">My example</label><input id="sw" class="in" autocomplete="off"><div class="row"><button class="b go" id="dy">Add this skill</button><button class="b" id="dn">Leave it out</button></div>`; g.showModal(); $('#dn').onclick = () => g.close(); $('#dy').onclick = () => { const x = $('#sw').value.trim(); if (!x) return $('#sw').focus(); g.close(); snap(); d.skills = [d.skills.trim().replace(/,$/, ''), v].filter(Boolean).join(', '); note(o, 'Skill: ' + v).e = x; save(); panel(); draw(); toast(v + ' added, with your example saved for the interview'); }; return; }
-  if (a === 'wipe') return ask('Delete everything on this device?', 'All CVs, notes and photos saved in this browser are removed. This cannot be undone.', 'Delete everything', () => { localStorage.removeItem(KEY); ['visitors', 'cv-people'].forEach(k => localStorage.removeItem('rm-n-' + k)); location.hash = ''; location.reload(); });
+  if (a === 'wipe') return ask('Delete everything on this device?', 'All CVs, notes and photos saved in this browser are removed. This cannot be undone. If you shared details with ResuMantra, write to vinaymktg@gmail.com to delete those too.', 'Delete everything', () => { localStorage.removeItem(KEY); ['visitors', 'cv-people'].forEach(k => localStorage.removeItem('rm-n-' + k)); localStorage.removeItem(SHARE_KEY); location.hash = ''; location.reload(); });
   if (a === 'del') return ask('Delete this CV?', 'This removes it from this browser. It cannot be undone.', 'Delete', () => { S.docs.splice(S.cur, 1); S.cur = 0; undo = []; save(); panel(); draw(); });
   if (a === 'new' || a === 'dup') { const n = a === 'new' ? fresh(o.ind, o.region) : { ...structuredClone(o), id: 'r' + Date.now() }; n.title = 'CV ' + (S.docs.length + 1); S.docs.push(n); S.cur = S.docs.length - 1; undo = []; reset(); save(); panel(); return draw(); }
   if (a === 'stadd') { const x = $('#sline').value.trim().replace(/\s*\n\s*/g, ' '); if (!x) return toast('Answer the first question to make a line.'); }
@@ -205,7 +205,7 @@ const tick = (k, once) => { try { if (/^(localhost|127\.)/.test(location.hostnam
 
 /* saving files */
 async function give(name, blob) {
-  name = name.replace(/[^\p{L}\p{N}. _-]/gu, '').trim();
+  name = name.replace(/[^\p{L}\p{M}\p{N}. _-]/gu, '').trim();
   if (window.AndroidFile) { const r = new FileReader(); r.onload = () => AndroidFile.save(name, r.result.split(',')[1]); r.readAsDataURL(blob); }
   else if (DL) { try { await DL.save({ filename: name, data: blob }); toast('Saved'); } catch (e) { toast(e.code === 'declined' ? 'Download cancelled' : 'This file could not be saved here. Try again in a browser.'); } }
   else if (window.claude) toast('Downloads are not available in this view.');
@@ -217,12 +217,50 @@ async function sheet(btn) {
   try { await give(`${o.d.name || 'My'} interview sheet.pdf`, await pdf({ ...o, layout: 1, letter: { date: 'Private notes. Do not send this page to an employer.', to: '', body } })); } catch (e) { toast(e.message || 'Something went wrong. Please try again.'); }
   btn.textContent = t; btn.disabled = false;
 }
+/* optional sharing: nothing leaves the browser unless a box is ticked and Send is tapped */
+const SHARE_KEY = 'rm-shared', SHARE_TEXT = 'v1 26 Dec 2026';
+let shareNow = null;
+const answered = () => { try { return !!localStorage.getItem(SHARE_KEY); } catch { return true; } };
+function shareAsk(o, go) {
+  const d = $('#dlg'), x = o.d;
+  d.innerHTML = `<form id="shf" novalidate><h2>Your CV is ready 🎉</h2><p>You can share your details with ResuMantra. This is your choice. The download is free either way.</p>
+    <label for="sh-n">Name</label><input class="in" id="sh-n" autocomplete="name" maxlength="100" value="${esc(x.name || '')}">
+    <label for="sh-c">Mobile or email</label><input class="in" id="sh-c" maxlength="100" value="${esc(x.phone || x.email || '')}">
+    <label for="sh-f">Field of work</label><input class="in" id="sh-f" maxlength="100" value="${esc(byId(ind).name || '')}">
+    <label class="ck"><input type="checkbox" id="sh-1"><span>ResuMantra may contact me about my CV and updates.</span></label>
+    <label class="ck"><input type="checkbox" id="sh-2"><span>Share a copy of my CV with the ResuMantra team, to improve the software. It includes everything written in my CV.</span></label>
+    <p class="er" id="sh-e" role="alert"></p>
+    <div class="row"><button class="b go" type="submit">Send and download</button><button class="b" type="button" id="sh-no">Just download</button></div>
+    <p class="fine">Only for people aged 18 or over. Your details are stored in a private list on Jotform for up to 6 months. We do not give them to employers, recruiters or anyone else. To see, correct or delete them, or to change your mind, write to <a href="mailto:vinaymktg@gmail.com">vinaymktg@gmail.com</a>.</p></form>`;
+  const done = p => { shareNow = p; try { localStorage.setItem(SHARE_KEY, p ? 'yes' : 'no'); } catch { } d.close(); go(); };
+  $('#sh-no').onclick = () => done(null);
+  $('#shf').onsubmit = e => {
+    e.preventDefault(); const c = $('#sh-1').checked, f = $('#sh-2').checked, m = $('#sh-c').value.trim(), bad = (t, el) => { $('#sh-e').textContent = t; $(el).focus(); };
+    if (!c && !f) return bad('Tick a box to share, or tap Just download.', '#sh-1');
+    if (c && !/^\S+@\S+\.\S+$/.test(m) && m.replace(/\D/g, '').length < 7) return bad('Add your mobile number or email so we can contact you.', '#sh-c');
+    done({ name: c ? $('#sh-n').value.trim() : '', contact: c ? m : '', field: $('#sh-f').value.trim(), c, f });
+  };
+  d.showModal(); d.scrollTop = 0; $('#sh-no').focus({ preventScroll: true });
+}
+function shareSend(p, name, blob) {
+  try {
+    if (/^(localhost|127\.)/.test(location.hostname) && !window.__shareTest) return;
+    const id = '263594445123055', fr = document.createElement('iframe'), fm = document.createElement('form'), add = (n, v) => { const i = document.createElement('input'); i.type = 'hidden'; i.name = n; i.value = v; fm.append(i); };
+    fr.name = 'shfr' + Date.now(); fr.hidden = fm.hidden = true; fr.title = 'Sending';
+    Object.assign(fm, { method: 'POST', enctype: 'multipart/form-data', action: 'https://submit.jotform.com/submit/' + id, target: fr.name });
+    const big = p.f && blob.size > 5e6;
+    [['formID', id], ['simple_spc', id + '-' + id], ['website', ''], ['q2_textbox0', p.name], ['q3_textbox1', p.contact], ['q4_textbox2', p.field], ['q5_textbox3', p.c ? 'Yes' : 'No'], ['q6_textbox4', p.f ? (big ? 'Yes, but file too large to send' : 'Yes') : 'No'], ['q7_textbox5', SHARE_TEXT + ' | ' + new Date().toISOString()]].forEach(a => add(...a));
+    if (p.f && !big) { const i = document.createElement('input'), t = new DataTransfer(); i.type = 'file'; i.name = 'q8_fileupload6[]'; t.items.add(new File([blob], name.replace(/[^\p{L}\p{M}\p{N}. _-]/gu, '').trim(), { type: blob.type })); i.files = t.files; fm.append(i); }
+    document.body.append(fr, fm); fm.submit(); setTimeout(() => { fr.remove(); fm.remove(); }, 120000);
+  } catch (e) { console.warn('Sharing did not work', e); }
+}
 async function out(kind, btn, sure) {
   const o = view(), bad = leftover(o), go = (h, p, yes) => { ask(h, p, yes, () => { tab = 'content'; mob(0); panel(); draw(); scrollTo(0, 0); $('#f-d-name')?.focus({ preventScroll: true }); }); const b = document.createElement('button'); b.className = 'b'; b.textContent = 'Download anyway'; b.onclick = () => { $('#dlg').close(); out(kind, btn, true); }; $('#dn').replaceWith(b); };
   if (!sure && !o.d.name.trim()) return go('Your name is missing', 'Add your name so employers know whose CV this is.', 'Add my name');
   if (!sure && bad.length) return go('Sample details are still in your CV', `These are not yours yet: ${bad.join(', ')}. Change or remove them first.`, 'Fix them');
+  if (!o.letter && !answered()) return shareAsk(o, () => out(kind, btn, true));
   const t = btn.textContent; btn.textContent = 'Preparing…'; btn.disabled = true;
-  try { const base = `${o.d.name || 'My'} ${o.letter ? 'cover letter' : REGIONS[o.region].word}`; await give(`${base}.${kind === 'word' ? 'docx' : 'pdf'}`, await (kind === 'word' ? word(o) : pdf(o))); if (!o.letter) { tick('cv-people', true); tick(kind === 'word' ? 'cv-word' : 'cv-pdf'); } } catch (e) { if (e.script) ask('Use Word for this CV', esc(e.message) + ' Word supports Hindi and other languages.', 'Download Word', () => out('word', $('#dw'), true)); else { toast(e.message || 'Something went wrong. Please try again.'); console.error(e); } }
+  try { const base = `${o.d.name || 'My'} ${o.letter ? 'cover letter' : REGIONS[o.region].word}`; const fn = `${base}.${kind === 'word' ? 'docx' : 'pdf'}`, file = await (kind === 'word' ? word(o) : pdf(o)); await give(fn, file); if (!o.letter) { if (shareNow) { const p = shareNow; shareNow = null; shareSend(p, fn, file); } tick('cv-people', true); tick(kind === 'word' ? 'cv-word' : 'cv-pdf'); } } catch (e) { if (e.script) ask('Use Word for this CV', esc(e.message) + ' Word supports Hindi and other languages.', 'Download Word', () => out('word', $('#dw'), true)); else { toast(e.message || 'Something went wrong. Please try again.'); console.error(e); } }
   btn.textContent = t; btn.disabled = false;
 }
 /* start */
