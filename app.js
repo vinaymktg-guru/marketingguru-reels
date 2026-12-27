@@ -71,7 +71,7 @@ const P = {
   }
 };
 const SAMPLE = [[d => /@example\.com$/.test(d.email), 'email'], [d => d.phone === '+00 555 0142', 'phone'], [d => d.link === 'linkedin.com/in/example', 'link'], [d => d.exp.some(e => ['Northline Group', 'Eastbridge & Co.', 'Example Industries', 'City Learning Centre'].includes(e.org)), 'jobs'], [d => d.edu.some(e => e.org === 'Example University'), 'education'], [d => /Known for clear communication, steady delivery|ready to contribute from the first week/.test(d.summary), 'profile'], [d => INDUSTRIES.some(i => i.certs.length > 1 && d.certs === i.certs.join('\n')), 'certifications'], [d => INDUSTRIES.some(i => d.skills === i.skills.join(', ')), 'skills']];
-const SLINE = new Set([...INDUSTRIES.flatMap(i => i.points), 'Promoted after consistently strong yearly reviews'].map(x => x.trim().toLowerCase())), isS = x => SLINE.has(x.trim().toLowerCase()), SORG = ['Northline Group', 'Eastbridge & Co.', 'Example Industries', 'City Learning Centre'], SLANG = 'English – Fluent\nSpanish – Working level';
+const SLINE = new Set([...INDUSTRIES.flatMap(i => i.points), 'Promoted after consistently strong yearly reviews', ...lines($('#xin').defaultValue)].map(x => x.trim().toLowerCase())), isS = x => SLINE.has(x.trim().toLowerCase()), SORG = ['Northline Group', 'Eastbridge & Co.', 'Example Industries', 'City Learning Centre'], SLANG = 'English – Fluent\nSpanish – Working level';
 SAMPLE.push([d => [...d.exp.flatMap(e => lines(e.pts)), ...lines(d.ach)].some(isS), 'achievement lines'], [d => d.langs === SLANG, 'languages']);
 /* takes out only what we invented; everything the person typed stays */
 function strip(o) {
