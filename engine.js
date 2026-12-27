@@ -104,7 +104,7 @@ function paginate(el) {
   el.querySelectorAll('.k').forEach(k => {
     if (k.parentElement.closest('.k')) return;
     let r = k.getBoundingClientRect(), y = r.top - top, bot = r.bottom - top;
-    const fst = k.tagName === 'H2' && k.parentElement.querySelector('.c .k'), next = k.tagName === 'H2' ? Math.max(46, fst ? Math.min(160, fst.getBoundingClientRect().bottom - r.bottom + (fst.matches('.hd') ? 46 : 2)) : 0) : k.matches('.hd,.o') ? 46 : 0; // keep headings with what follows
+    const fst = k.tagName === 'H2' && k.parentElement.querySelector('.c .k'), next = k.tagName === 'H2' ? Math.max(46, fst ? Math.min(160, fst.getBoundingClientRect().bottom - r.bottom + (fst.matches('.hd') ? 66 : 2)) : 0) : k.matches('.hd') ? (k.nextElementSibling?.matches('.o') ? 66 : 46) : k.matches('.o') ? 46 : 0; // keep headings with what follows
     const pg = Math.floor(y / H), lim = (pg + 1) * H - M;
     if (bot + next > lim && r.height < H - 2 * M) {
       const want = (pg + 1) * H + M, t = k.tagName === 'H2' && getComputedStyle(k.parentElement).display === 'grid' ? k.parentElement : k; // side headings move with their section, skill chips move one row at a time
