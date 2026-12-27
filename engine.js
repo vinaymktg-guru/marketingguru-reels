@@ -125,7 +125,9 @@ const b64 = async f => cache[f] ??= await fetch('fonts/' + f).then(r => { if (!r
 async function pdf(o) {
   const tidy = s => s.replace(/^[ \t]*[●•▪■◆✔✓✅➤►★☆➢‣◦*-]+[ \t]*/gmu, '').replace(/[ \t]*(→|➜|➔|=>)[ \t]*/gu, ' to ').replace(/[\u{1f000}-\u{1faff}\u{2600}-\u{27bf}\u{fe0f}\u{200d}●▪■◆►]/gu, '').replace(/[ \t]{2,}/g, ' '), walkText = v => typeof v === 'string' ? tidy(v) : Array.isArray(v) ? v.map(walkText) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, walkText(x)])) : v;
   o = { ...o, d: walkText(o.d), letter: o.letter && walkText(o.letter) };
-  const odd = JSON.stringify([o.d, o.letter]).match(/[^\s\u0020-\u024f\u2010-\u2026\u20ac\u20b9\u2122\u2212]/u);
+  const each0 = v => typeof v === 'string' ? v.normalize('NFC') : Array.isArray(v) ? v.map(each0) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, each0(x)])) : v;
+  o.d = each0(o.d); if (o.letter) o.letter = each0(o.letter);
+  const odd = JSON.stringify([o.d, o.letter]).match(/[^\s\u0020-\u007e\u00a0-\u00ac\u00ae-\u0109\u010c-\u0113\u0116-\u011f\u0122-\u0127\u012a-\u012b\u012e-\u0131\u0134-\u0137\u0139-\u013e\u0141-\u0148\u014c-\u014d\u0150-\u0165\u016a-\u0173\u0178-\u017e\u0192\u0218-\u021b\u0237\u2013-\u2014\u2018-\u201a\u201c-\u201e\u2020-\u2022\u2026\u20ac\u20b9\u2122\u2212]/u);
   if (odd) throw Object.assign(new Error(`PDF works with English letters only, and your CV has “${odd[0]}”.`), { script: true });
   await need('jspdf.umd.min.js', () => window.jspdf);
   const box = document.createElement('div'); box.style.cssText = 'position:absolute;left:0;top:0;visibility:hidden;pointer-events:none;width:0;height:0;overflow:hidden';
