@@ -1,3 +1,5 @@
+@font-face{font-family:"Rethink Sans";font-weight:400;font-display:swap;src:url(fonts/RethinkSans-400.woff2)}@font-face{font-family:"Rethink Sans";font-weight:600;font-display:swap;src:url(fonts/RethinkSans-600.woff2)}@font-face{font-family:"Rethink Sans";font-weight:800;font-display:swap;src:url(fonts/RethinkSans-800.woff2)}
+@font-face{font-family:NotoDeva;src:url(fonts/NotoSansDevanagari-Regular.woff2);unicode-range:U+0900-097F,U+200C-200D,U+25CC,U+A8E0-A8FF}@font-face{font-family:NotoDeva;font-weight:700;src:url(fonts/NotoSansDevanagari-Bold.woff2);unicode-range:U+0900-097F,U+200C-200D,U+25CC,U+A8E0-A8FF}
 @font-face{font-family:SourceSans3;src:url(fonts/SourceSans3-Regular.ttf)}@font-face{font-family:SourceSans3;font-weight:700;src:url(fonts/SourceSans3-Bold.ttf)}
 @font-face{font-family:WorkSans;src:url(fonts/WorkSans-Regular.ttf)}@font-face{font-family:WorkSans;font-weight:700;src:url(fonts/WorkSans-Bold.ttf)}
 @font-face{font-family:PTSerif;src:url(fonts/PTSerif-Regular.ttf)}@font-face{font-family:PTSerif;font-weight:700;src:url(fonts/PTSerif-Bold.ttf)}
@@ -6,9 +8,9 @@
 @font-face{font-family:EBGaramond;src:url(fonts/EBGaramond-Regular.ttf)}@font-face{font-family:EBGaramond;font-weight:700;src:url(fonts/EBGaramond-Bold.ttf)}
 @font-face{font-family:Merriweather;src:url(fonts/Merriweather-Regular.ttf)}@font-face{font-family:Merriweather;font-weight:700;src:url(fonts/Merriweather-Bold.ttf)}
 @font-face{font-family:Montserrat;src:url(fonts/Montserrat-Regular.ttf)}@font-face{font-family:Montserrat;font-weight:700;src:url(fonts/Montserrat-Bold.ttf)}
-.rz{position:relative;box-sizing:border-box;background:#fff;color:#222;font-family:var(--fb),Arial,sans-serif;font-size:var(--fs);line-height:1.42;text-align:left;font-kerning:none;font-variant-ligatures:none;overflow-wrap:break-word;font-weight:400;letter-spacing:0}
+.rz{position:relative;box-sizing:border-box;background:#fff;color:#222;font-family:var(--fb),NotoDeva,Arial,sans-serif;font-size:var(--fs);line-height:1.42;text-align:left;font-kerning:none;font-variant-ligatures:none;overflow-wrap:break-word;font-weight:400;letter-spacing:0}
 .rz *{box-sizing:border-box;margin:0;padding:0;font-style:normal;text-decoration:none;max-width:none;min-width:0}
-.rz h1,.rz h2,.rz .mg{font-family:var(--fh),Arial,sans-serif;font-weight:700}
+.rz h1,.rz h2,.rz .mg{font-family:var(--fh),NotoDeva,Arial,sans-serif;font-weight:700}
 .rz h1{font-size:2.45em;line-height:1.12;color:var(--ac)}
 .rz .r{font-size:1.2em;color:#444;margin-top:3px}
 .rz .ct{font-size:.95em;color:#444;margin-top:7px}.rz .ct s{color:#aaa;padding:0 7px}
@@ -62,3 +64,7 @@
 .letter.L9 .top .ct{text-align:left}.lt{padding-top:30px!important}.lt p{margin-top:14px}
 
 .L9.letter .top .ct{max-width:none;text-align:left}.L9 .top .ct{overflow-wrap:anywhere}
+
+/* saving through the phone's own print screen: keeps Hindi letters correct */
+#prn{display:none}
+@media print{@page{size:A4;margin:0}html.prn,html.prn body{background:#fff!important;margin:0;overflow:visible}html.prn body>*:not(#prn){display:none!important}html.prn #prn{display:block}#prn .pp{position:relative;overflow:hidden;break-after:page;break-inside:avoid}#prn .pp:last-child{break-after:auto}#prn .rz{position:absolute;left:0}#prn *{-webkit-print-color-adjust:exact;print-color-adjust:exact}}

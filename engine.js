@@ -191,5 +191,21 @@ async function word(o) {
   return D.Packer.toBlob(new D.Document({ creator: d.name, title: d.name, styles: { default: { document: { run: { font: 'Calibri', size: 21 } } } }, sections: [{ properties: { page: { size: { width: wide, height: R.page === 'letter' ? 15840 : 16838 }, margin: { top: 1000, bottom: 1000, left: 1080, right: 1080 } } }, children: c }] }));
 }
 
-window.RZ = { esc, LAYOUTS, STYLES, FONTS, REGIONS, LANGS, SHEET, palette, sample, html, paginate, pdf, word, lines, commas };
+// Hindi and other Indian scripts: lay the pages out here, then let the browser make the PDF, because it joins the letters correctly.
+async function print(o) {
+  document.getElementById('prn')?.remove();
+  const box = document.createElement('div'); box.style.cssText = 'position:absolute;left:0;top:0;visibility:hidden'; box.innerHTML = html(o); document.body.append(box);
+  const el = box.firstChild, t = JSON.stringify([o.d, o.letter]);
+  const fam = [...new Set([el, el.querySelector('h1')].map(x => getComputedStyle(x).fontFamily.split(',')[0]))];
+  await Promise.all([...fam, 'NotoDeva'].flatMap(f => [400, 700].map(w => document.fonts.load(`${w} 14px ${f}`, t).catch(() => 0))));
+  await Promise.all([...el.querySelectorAll('img')].map(i => i.decode().catch(() => 0)));
+  const n = paginate(el), H = +el.dataset.h, W = el.offsetWidth, letter = REGIONS[o.region].page === 'letter', p = document.createElement('div');
+  p.id = 'prn'; p.setAttribute('aria-hidden', 'true'); p.innerHTML = `<style>@media print{@page{size:${letter ? 'letter' : 'A4'};margin:0}}</style>`;
+  for (let i = 0; i < n; i++) { const g = document.createElement('div'), k = el.cloneNode(true); g.className = 'pp'; g.style.cssText = `width:${W}px;height:${H - 1}px`; k.style.top = -i * H + 'px'; g.append(k); p.append(g); }
+  box.remove(); document.body.append(p); document.documentElement.classList.add('prn');
+  const was = document.title; document.title = `${o.d.name || 'My'} ${o.letter ? 'cover letter' : REGIONS[o.region].word}`; setTimeout(() => document.title = was, 60000);
+  window.print();
+}
+
+window.RZ = { print, esc, LAYOUTS, STYLES, FONTS, REGIONS, LANGS, SHEET, palette, sample, html, paginate, pdf, word, lines, commas };
 })();

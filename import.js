@@ -56,8 +56,8 @@ function wrap(a) {
   return o.filter(l => l.t);
 }
 async function fromDocx(buf) {
-  await load('fflate.js'); let z;
-  try { z = window.fflate.unzipSync(new Uint8Array(buf), { filter: f => /^word\/(document|header\d*)\.xml$/.test(f.name) && f.originalSize < 25e6 }); } catch { throw fail('This Word file could not be opened. Save it again as .docx or PDF and try once more.'); }
+  await load('fflate.js'); let z, sum = 0, cnt = 0;
+  try { z = window.fflate.unzipSync(new Uint8Array(buf), { filter: f => { if (!/^word\/(document|header\d*)\.xml$/.test(f.name)) return false; if ((sum += f.originalSize) > 2e7 || ++cnt > 12) throw 0; return true; } }); } catch { throw fail('This Word file could not be opened. Save it again as .docx or PDF and try once more.'); }
   if (!z['word/document.xml']) throw fail('This is not a Word CV that we can read. Save it as .docx or PDF and try again.');
   const out = [], own = (p, tag) => [...p.getElementsByTagName(tag)].filter(x => { let q = x.parentNode; while (q && q.nodeName !== 'w:p') q = q.parentNode; return q === p; });
   const para = p => {
@@ -71,7 +71,7 @@ async function fromDocx(buf) {
     if (c.nodeName === 'w:p') { [...c.getElementsByTagName('w:txbxContent')].filter(x => { let q = x.parentNode; while (q !== c) { if (q.nodeName === 'mc:Fallback' || q.nodeName === 'w:txbxContent') return false; q = q.parentNode; } return true; }).forEach(walk); out.push(...para(c)); return; }
     walk(c);
   });
-  Object.keys(z).sort((a, b) => /document/.test(a) - /document/.test(b)).forEach(k => walk(new DOMParser().parseFromString(new TextDecoder().decode(z[k]), 'application/xml')));
+  Object.keys(z).sort((a, b) => /document/.test(a) - /document/.test(b)).forEach(k => { const x = new DOMParser().parseFromString(new TextDecoder().decode(z[k]), 'application/xml'); if (x.getElementsByTagName('parsererror').length) { if (/document/.test(k)) throw fail('This Word file is damaged. Save it again as .docx or PDF, or paste the text.'); return; } walk(x); });
   if (out.map(l => l.t).join('').length < 40) throw fail('This Word file has no readable text. It may contain only a picture. Paste the text instead.', 'scan');
   return out;
 }
@@ -187,7 +187,7 @@ window.CVREAD = {
   parse, fromText, field, fromPdf,
   async file(f) {
     if (f.size > 15e6) throw fail('This file is larger than 15 MB. Save a smaller copy and try again.'); const n = f.name.toLowerCase(), b = await f.arrayBuffer(), h = String.fromCharCode(...new Uint8Array(b.slice(0, 5)));
-    if (h.startsWith('%PDF') || n.endsWith('.pdf')) return parse(await fromPdf(b)); if (h.startsWith('PK')) return parse(await fromDocx(b));
+    if (h.startsWith('%PDF') || n.endsWith('.pdf')) return parse(await Promise.race([fromPdf(b), new Promise((_, j) => setTimeout(() => j(fail('This PDF is taking too long to read. Try the Word version or paste the text.')), 45000))])); if (h.startsWith('PK')) return parse(await fromDocx(b));
     if (n.endsWith('.txt') || f.type === 'text/plain') return parse(fromText(new TextDecoder().decode(b)));
     if (n.endsWith('.doc') || h.startsWith('\u00d0\u00cf')) throw fail('This is an old Word file (.doc). Open it in Word, save it as .docx or PDF, then try again.');
     if (/^image\//.test(f.type)) throw fail('This is a picture. Choose the PDF or Word file of your CV, or paste the text.', 'scan'); throw fail('Choose a PDF or Word (.docx) file.');

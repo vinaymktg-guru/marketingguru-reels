@@ -2,8 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><meta name="description" content="Free trial: make a new CV in 4 steps or upload your old one, then download it as PDF or Word."><title>ResuMantra CV maker</title>
 <meta name="claude:search" content="ResuMantra is a CV and resume maker for any field. Paste CV lines to see which ones sound generic, answer short questions to turn true stories into strong lines, choose from 100 templates in each of 40 industries, match a job advert, prepare interview questions and download PDF or Word. White, bright blue and lemon highlighter look. Also called a resume builder.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@400;600;800&display=swap">
-<link rel="stylesheet" href="resume.css">
+<link rel="stylesheet" href="resume.css?v=1227b">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0c1030);--ink:light-dark(#10132b,#f3f4ff);--mut:light-dark(#4b4f6b,#b3b8da);--line:light-dark(#c9cce0,#343a6b);--g:#e6fb4b;--gd:light-dark(#1f2fd0,#b9c2ff);--p:light-dark(#ffd9de,#5a2338);--soft:light-dark(#eef0fb,#161b45);--blue:#1f2fd0}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -22,9 +21,11 @@ button,select,input,textarea{font:inherit;color:inherit}button{cursor:pointer}
 .nav{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1.5px solid var(--ink)}.nav .w{display:flex;align-items:center;gap:4px;height:60px}
 .nav b{font-weight:800;font-size:22px;margin-right:auto}.nav a{color:inherit;text-decoration:none;padding:11px 10px;font-weight:600;border-radius:6px;font-size:15px}.nav a.on{background:var(--ink);color:var(--bg)}
 .nav a{white-space:nowrap}@media(max-width:430px){.nav a{padding:11px 8px;font-size:14px}.nav a span{display:none}.nav b{font-size:19px;flex:none}}@media(max-width:385px){.nav a{padding:11px 6px;font-size:13px}.nav b{font-size:17px}.nav .w{gap:0}}
-.tr{background:#e6fb4b;color:#10132b;text-align:center;padding:7px 16px;font-size:14px;font-weight:600}@media(min-width:861px){#v-editor{height:calc(100dvh - 97px)!important}}.nav a.ac{display:flex;align-items:center;min-height:44px}@media(max-width:385px){.nav a{padding-inline:5px!important}}.nav a.br{margin-right:auto;padding-left:0;background:none!important;color:var(--ink)!important}</style>
+.tr{background:#e6fb4b;color:#10132b;text-align:center;padding:7px 16px;font-size:14px;font-weight:600}@media(min-width:861px){#v-editor{height:calc(100dvh - 97px)!important}}.nav a.ac{display:flex;align-items:center;min-height:44px}@media(max-width:385px){.nav a{padding-inline:5px!important}}.nav a.br{margin-right:auto;padding-left:0;background:none!important;color:var(--ink)!important}#nosave{background:#b00020;color:#fff;padding:10px 16px;font-size:15px;position:sticky;top:61px;z-index:19}.sv{color:var(--mut);font-size:13px;font-weight:400}.pan>.sv{padding-top:10px}.tr a{color:inherit}#v-privacy .w{max-width:760px;padding-block:clamp(28px,5vw,60px)}#v-privacy h1{font-size:clamp(32px,5vw,44px)}#v-privacy h2{font-size:22px;margin:28px 0 6px}#v-privacy p,#v-privacy li{margin-top:8px}#v-privacy ul{padding-left:20px;margin:0}#v-privacy a,.end a.pl1{color:var(--gd)}.end a.pl1{text-decoration:underline;display:inline}</style>
 <nav class="nav"><div class="w"><a class="br" href="#home"><b id="brand">ResuMantra</b></a><a href="#templates">Templates</a><a href="#editor">My CV</a><a href="#feedback">Feedback</a></div></nav>
-<p class="tr">Free trial version. Your CV stays in this browser unless you choose to share it.</p>
+<p class="tr">Free trial version. Your CV stays in this browser unless you choose to share it. <a href="#privacy">How we use data</a></p>
+
+<div id="nosave" role="alert" hidden><b>Your latest changes are not saved.</b> This browser is out of space or blocks saving. Download your CV before you close this page, then try again in Chrome or remove your photo.</div>
 
 <div id="v-home">
 <style>
@@ -60,7 +61,7 @@ Excellent communication skills and a team player</textarea><label for="xf">Your 
 .end{background:var(--blue);color:#fff}.end .w{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;padding-block:clamp(34px,5vw,58px)}.end h2{font-size:clamp(28px,4vw,42px)}.end p{margin-top:8px;font-size:17px}.end a{display:inline-flex;align-items:center;text-decoration:none}
 </style>
 <section class="w fi"><h2>Built for 40 fields, not only office jobs</h2><div class="fg"><div id="fl"></div><div id="fq"></div></div></section>
-<section class="end"><div class="w"><div><h2>Free for everyone in this trial</h2><p>All 100 templates, PDF, Word, cover letter and interview sheet. No card, no login, no watermark.</p><p style="font-size:15px">We count visits and CV downloads as plain totals through a counter service. Your name, contact or CV reaches us only if you tick a box and send it when you download.</p></div><button class="b go" id="endgo">Make a new CV</button></div></section>
+<section class="end"><div class="w"><div><h2>Free for everyone in this trial</h2><p>All 100 templates, PDF, Word, cover letter and interview sheet. No card, no login, no watermark.</p><p style="font-size:15px">We count visits and CV downloads as plain totals through a counter service. Your name, contact or CV reaches us only if you tick a box and send it when you download. <a class="pl1" href="#privacy" style="color:#fff">Read about your data</a></p></div><button class="b go" id="endgo">Make a new CV</button></div></section>
 </div>
 
 <div id="v-start" hidden>
@@ -112,10 +113,17 @@ mark{background:#e6fb4b;color:#10132b;box-decoration-break:clone;-webkit-box-dec
 .pl{list-style:none;padding:0;margin:8px 0}.pl>li{border-top:1.5px solid var(--line);padding:16px 0}.pl p{overflow-wrap:anywhere}.pl ol{margin:8px 0;padding-left:20px}.tag{display:inline-block;font-size:13px;font-weight:600;padding:1px 8px;border-radius:4px;margin-bottom:6px;border:1.5px solid var(--line)}.tag.ok{background:#e6fb4b;color:#10132b;border-color:#e6fb4b}.tag.gen{background:var(--p);border-color:var(--p)}.chip.alt{display:block;width:100%;border-radius:8px;margin-top:8px;min-height:44px;font-size:15px}
 @media(max-width:860px){#dp{display:none}#v-editor{display:block;height:auto}.pan{border:0;overflow:visible;padding-bottom:110px}.tabs{top:62px}.pre{display:none;padding-bottom:90px}.show .pre{display:flex}.show .pan{display:none}.stage{padding:14px}.mob{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:8px;position:fixed;bottom:0;left:0;right:0;background:var(--bg);border-top:1.5px solid var(--ink);padding:10px 16px max(10px,env(safe-area-inset-bottom));z-index:15}.mob .b{padding:6px}}
 </style>
-<section class="pan"><div class="tabs" role="tablist"><button class="b" data-t="proof">Improve</button><button class="b" data-t="content">Content</button><button class="b" data-t="check">Job match</button><button class="b" data-t="interview">Interview</button><button class="b" data-t="design">Design</button><button class="b" data-t="letter">Letter</button></div><div id="panel"></div></section>
+<section class="pan"><p class="sv" role="status"></p><div class="tabs" role="tablist"><button class="b" data-t="proof">Improve</button><button class="b" data-t="content">Content</button><button class="b" data-t="check">Job match</button><button class="b" data-t="interview">Interview</button><button class="b" data-t="design">Design</button><button class="b" data-t="letter">Letter</button></div><div id="panel"></div></section>
 <section class="pre"><div class="act"><p id="tn"></p><button class="b" id="undo">Undo</button><button class="b" id="dw" title="Simple layout, easy to edit">Word</button><button class="b go" id="dp">Download PDF</button></div><div class="stage" id="stage"><div class="sheet" id="sheet"></div></div></section>
 <div class="mob"><button class="b" data-m="0">Edit</button><button class="b" data-m="1">Preview</button><button class="b go" id="dp2">Download</button></div>
 </div>
+
+<div id="v-privacy" hidden><section class="w"><h1>Your data, in plain words</h1><p>This page is about the free trial version of ResuMantra.</p>
+<h2>What stays on your device</h2><p>Everything you type, your photo and your old CV file. They are saved or read in this browser only. If you clear your browser data or change your phone, they are gone, so keep a copy of your CV.</p>
+<h2>What leaves your device</h2><ul><li><b>Only if you agree when you download:</b> your name, mobile or email, field of work and, if you tick that box, a copy of your CV. They go to a private list on Jotform.</li><li><b>Only if you send feedback:</b> your answers in the feedback form, also on Jotform. The form loads from Jotform when you open that page.</li><li><b>Visit and download totals:</b> we add 1 to a counter at Abacus. We do not send your name or CV. Like any website, the counter service can see your internet address.</li><li><b>Opening this website:</b> it is hosted on GitHub Pages, which can record your internet address for security.</li></ul>
+<h2>Why we ask, and how long we keep it</h2><p>To contact you if you allow it, and to improve the software. We keep shared details for up to 6 months. We do not give them to employers, recruiters or anyone else, and we do not sell them.</p>
+<h2>Your choices</h2><ul><li>Tap <b>Just download</b> to share nothing. The CV is still free.</li><li>To delete everything on this device, open My CV, then Content, then <b>Delete all my data</b>.</li><li>To see, correct or delete details you shared, or for any complaint, write to <a href="mailto:vinaymktg@gmail.com">vinaymktg@gmail.com</a>.</li><li>Please share details only if you are 18 or older.</li></ul>
+<h2>About your CV</h2><p>You are responsible for what your CV says, so check every name, date and number. ResuMantra helps you write it. It cannot promise an interview or a job.</p></section></div>
 
 <div id="v-feedback" hidden>
 <style>#fbf{max-width:720px;margin:auto;padding:clamp(28px,6vw,60px) 16px 60px}#fbf h1{font-size:clamp(32px,5vw,44px)}#fbf p{margin:12px 0 18px}#fbf iframe{width:100%;height:1150px;border:0;background:#fff;border-radius:8px;display:block}#fbf a{color:var(--gd)}</style>
@@ -126,5 +134,5 @@ dialog{border:0;border-radius:10px;padding:26px;max-width:min(440px,calc(100vw -
 #toast{position:fixed;left:50%;bottom:86px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:8px;z-index:40;width:max-content;max-width:calc(100vw - 32px);font-weight:600;font-size:15px}
 </style>
 <input type="file" id="cvf" accept=".pdf,.docx,.doc,.txt,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document,text/plain" hidden aria-label="Choose your old CV"><dialog id="dlg"></dialog><div id="toast" role="status" hidden></div>
-<script src="config.js"></script><script src="account.js"></script><script src="data.js"></script><script src="proof.js"></script><script src="import.js"></script><script src="engine.js"></script><script src="app.js"></script>
+<script src="config.js?v=1227b"></script><script src="account.js?v=1227b"></script><script src="data.js?v=1227b"></script><script src="proof.js?v=1227b"></script><script src="import.js?v=1227b"></script><script src="engine.js?v=1227b"></script><script src="app.js?v=1227b"></script>
 </body></html>
