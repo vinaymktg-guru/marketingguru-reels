@@ -99,7 +99,7 @@ def cta(hand, l1, l2, q, ph, fs1=92, fs2=100):
 <div class="big pop" style="font-size:{fs2}px;margin-top:6px">{l2}</div>
 {wave('#111')}
 <div class="hand pk" style="font-size:44px">{q}</div>
-<div class=hand style="font-size:36px;margin-top:18px">Follow Vinay Pandey for more.</div></div>{ph}{strip('INDIA CAN. इंडिया जीतेगा.')}"""
+<div class=hand style="font-size:36px;margin-top:18px">Follow Vinay Pandey for more.</div></div>{ph}{strip('INDIA CAN. INDIA WILL WIN.')}"""
     return inner
 
 OR = dict(bg=ORANGE, ink='#fff', stripc=LIME, numc=LIME)
@@ -119,7 +119,7 @@ POSTS = {
  ],
  # TUE 29 Dec – field story single image
  'tue_story': [
-  (cover('One senior doctor. Every visit, the same line:', '"ABHI TIME', 'NAHI HAI."', 'ONE QUESTION. EVERY VISIT.',
+  (cover('One senior doctor. Every visit, the same line:', '"NO TIME', 'TODAY."', 'ONE QUESTION. EVERY VISIT.',
          photo('grey_smile', 470, 150, 560), fs1=104, fs2=118, burst_at=(-40, -30, 115), hand2='What changed it in 6 weeks:', l1pop=False), {}),
  ],
  # WED 30 Dec – AI carousel
@@ -157,7 +157,7 @@ POSTS = {
   (point('5–10', 'What worked, and can someone else copy it?', 'ONE WIN EACH.', 'Wins are training material.'), PK),
   (point('10–20', 'The biggest gap only. Solve it together.', 'ONE PROBLEM.', 'One problem solved beats five listed.'), OR),
   (point('20–30', 'Owner + date. Written before anyone leaves.', 'ONE ACTION<br>PER PERSON.', 'After the call: coach one person, one to one.'), PK),
-  (cta('Naya saal, nayi shuruaat:', 'SHORTER MEETINGS.', 'CLEARER ACTIONS.', 'How long is your review today?',
+  (cta('New year, new start:', 'SHORTER MEETINGS.', 'CLEARER ACTIONS.', 'How long is your review today?',
        photo('grey_full', 620, 150, 390), fs1=80, fs2=86), {}),
  ],
  # SAT 2 Jan – reflection single image
@@ -167,7 +167,7 @@ POSTS = {
  ],
  # SUN 3 Jan – one-line lesson
  'sun_line': [
-  (cover('One line for the first Sunday of 2027:', "TARGETS DON'T<br>MOVE PEOPLE.", 'CLARITY<br>DOES.', 'INDIA CAN. इंडिया जीतेगा.',
+  (cover('One line for the first Sunday of 2027:', "TARGETS DON'T<br>MOVE PEOPLE.", 'CLARITY<br>DOES.', 'INDIA CAN. INDIA WILL WIN.',
          photo('arms_crossed', 600, 150, 420), fs1=78, fs2=124, top=210, burst_at=(-40, -20, 125), hand2='Week 1 recap in the post.'), {}),
  ],
 }
