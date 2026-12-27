@@ -838,7 +838,13 @@ def title(c, ep, t):
     text(c, ' vs ', x, -6, 'b', 60, '#f2b632', 255 * u, align='l'); x += wv
     text(c, good, x, 0, 'b', 84, '#ffffff', 255 * u, align='l')
     c.restore()
-    text(c, 'FARK DEKHO  •  EP %02d' % ep['n'], W / 2, 285, 'm', 28, '#c9ccd4', 220 * u, spacing=4)
+    lt = ep.get('_lastt0', 1e9)
+    if t > lt + 1.0 and ep.get('_next'):
+        k = ease((t - lt - 1.0) / .4)
+        rrect(c, W / 2 - 330, 252, W / 2 + 330, 300, 24, paint('#0095f6', 235 * k))
+        text(c, '+ FOLLOW  •  KAL EP %02d: %s' % (ep['_next'][0], ep['_next'][2]), W / 2, 286, 'b', 26, '#ffffff', 255 * k, spacing=1, shadow=False)
+    else:
+        text(c, 'FARK DEKHO  •  EP %02d/30  •  ROZ 7:30 PM' % ep['n'], W / 2, 285, 'm', 28, '#c9ccd4', 220 * u, spacing=4)
 
 _LOGO = None
 def logo(c, x, y, h, a=1.):
@@ -850,19 +856,59 @@ def logo(c, x, y, h, a=1.):
     c.drawImageRect(_LOGO, skia.Rect.MakeXYWH(x, y, w, h), skia.SamplingOptions(skia.FilterMode.kLinear), p)
     return w
 
+_AV = None
+def avatar(c, cx, cy, r, a):
+    global _AV
+    if _AV is None: _AV = skia.Image.open(os.path.join(ROOT, 'assets', 'vinay_avatar.png'))
+    c.drawCircle(cx, cy, r + 16, paint('#f2b632', 60 * a, blur=14))
+    p = skia.Paint(AntiAlias=True); p.setAlphaf(a)
+    c.drawImageRect(_AV, skia.Rect.MakeXYWH(cx - r, cy - r, 2 * r, 2 * r), skia.SamplingOptions(skia.FilterMode.kLinear), p)
+    c.drawCircle(cx, cy, r + 3, paint('#f2b632', 255 * a, stroke=7))
+
 def end_card(c, ep, u, t):
-    c.drawRect(skia.Rect.MakeWH(W, H), paint('#07080b', 235 * u))
-    a1 = ease((t - .2) / .5) * u; a2 = ease((t - 1.1) / .5) * u; a3 = ease((t - 2.0) / .5) * u
-    y = 760
-    for i, line in enumerate(ep['end'][0]): draw_marked(c, line, y + i * 86, 66, '#ffffff', '#ff3b44', 255 * a1)
-    y2 = y + 86 * len(ep['end'][0]) + 70
-    for i, line in enumerate(ep['end'][1]): draw_marked(c, line, y2 + i * 86, 66, '#ffffff', '#f2b632', 255 * a2)
-    yb = y2 + 86 * len(ep['end'][1]) + 60
-    text(c, ep['share'], W / 2, yb + 40, 'm', 36, '#c9ccd4', 255 * a3)
-    lw = logo(c, 0, 0, 0.0001, 0) if False else None
-    h = 110; w = _LOGO.width() * h / _LOGO.height() if _LOGO else 110
-    logo(c, W / 2 - w / 2, 420, h, a1)
-    text(c, '@marketingguru_vp', W / 2, 590, 'm', 34, '#f2b632', 255 * a1, spacing=2)
+    c.drawRect(skia.Rect.MakeWH(W, H), paint('#07080b', 238 * u))
+    a1 = ease((t - .2) / .45) * u; a2 = ease((t - .9) / .45) * u; a3 = ease((t - 1.5) / .4) * u
+    a4 = ease((t - 1.9) / .45) * u; a5 = ease((t - 2.4) / .35) * u; a6 = ease((t - 3.5) / .4) * u
+    y = 430
+    for i, line in enumerate(ep['end'][0]): draw_marked(c, line, y + i * 86, 62, '#ffffff', '#ff3b44', 255 * a1)
+    y2 = y + 86 * (len(ep['end'][0]) - 1) + 120
+    for i, line in enumerate(ep['end'][1]): draw_marked(c, line, y2 + i * 86, 62, '#ffffff', '#f2b632', 255 * a2)
+    yb = y2 + 86 * (len(ep['end'][1]) - 1) + 95
+    text(c, ep['share'], W / 2, yb, 'm', 34, '#c9ccd4', 255 * a3)
+    # follow block (person + button)
+    rise = 40 * (1 - a4)
+    cy = 1030 + rise
+    avatar(c, W / 2, cy, 118, a4)
+    text(c, 'Vinay Pandey', W / 2, cy + 178, 'b', 46, '#ffffff', 255 * a4)
+    text(c, '@marketingguru_vp  •  25 saal field ka sach', W / 2, cy + 226, 'm', 30, '#c9ccd4', 255 * a4)
+    if a5 > 0:
+        followed = t > 3.05
+        pulse = 1 + (.045 * math.sin(t * 9) if not followed else 0)
+        bw, bh, by = 470, 104, cy + 262
+        c.save(); c.translate(W / 2, by + bh / 2); c.scale(pulse * (.85 + .15 * a5), pulse * (.85 + .15 * a5))
+        rrect(c, -bw / 2, -bh / 2, bw / 2, bh / 2, 22, paint('#000000', 120 * a5, blur=10))
+        rrect(c, -bw / 2, -bh / 2, bw / 2, bh / 2, 22, paint('#3a3d45' if followed else '#0095f6', 255 * a5))
+        if followed:
+            text(c, 'FOLLOWING', -24, 17, 'b', 46, '#ffffff', 255 * a5, shadow=False, spacing=2)
+            ck = skia.Path(); ck.moveTo(150, 0); ck.lineTo(166, 16); ck.lineTo(194, -16)
+            c.drawPath(ck, paint('#ffffff', 255 * a5, stroke=8))
+        else:
+            text(c, '+  FOLLOW', 0, 17, 'b', 46, '#ffffff', 255 * a5, shadow=False, spacing=2)
+        c.restore()
+        # tap ripple
+        if 2.75 < t < 3.5:
+            k = (t - 2.75) / .75; tx, ty = W / 2 + 150, by + 70
+            c.drawCircle(tx, ty, 20 + 90 * k, paint('#ffffff', 200 * (1 - k), stroke=6))
+            c.drawCircle(tx, ty, 18, paint('#ffffff', 230 * (1 - k)))
+    # tomorrow teaser
+    nx = ep.get('_next')
+    ty = cy + 470
+    if nx: 
+        text(c, 'KAL SHAAM 7:30  •  EP %02d' % nx[0], W / 2, ty, 'm', 30, '#f2b632', 255 * a6, spacing=4)
+        text(c, nx[1], W / 2, ty + 58, 'b', 48, '#ffffff', 255 * a6)
+    else:
+        text(c, 'SEASON 2  •  FEBRUARY', W / 2, ty, 'm', 30, '#f2b632', 255 * a6, spacing=4)
+        text(c, 'Follow karo, miss mat karna', W / 2, ty + 58, 'b', 48, '#ffffff', 255 * a6)
 
 # ------------------------------------------------------------------ timeline
 def timeline(ep):
@@ -1006,10 +1052,16 @@ def soundtrack(ep, seq, total, dur):
     return np.stack([out, out], 1)
 
 # ------------------------------------------------------------------ main
-END_DUR = 4.2
+END_DUR = 5.6
 def load_ep(n):
     eps = json.load(open(os.path.join(HERE, 'episodes.json')))
-    ep = next(e for e in eps if e['n'] == n); return ep
+    ep = next(e for e in eps if e['n'] == n)
+    nx = next((e for e in eps if e['n'] == n + 1), None)
+    if nx:
+        nm = '%s vs %s' % (nx['bad'].title(), nx['good'].title())
+        ep['_next'] = (nx['n'], nm, nm.upper() if len(nm) < 24 else nx['good'].upper())
+    seq, total = timeline(ep); ep['_lastt0'] = seq[-1]['t0']
+    return ep
 
 def main():
     n = int(sys.argv[1]); preview = '--preview' in sys.argv

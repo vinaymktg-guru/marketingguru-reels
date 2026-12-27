@@ -67,25 +67,40 @@ E = [
   ['30 din pehle *sochta* tha.'], ['Aaj *kar raha* hoon.'], 'Us dost ko bhejo jo aapke saath shuru karega', '30 din mein aapne kya badla?'),
 ]
 
-def caption(n, bad, good, share, q):
-    return (f"{bad.title()} vs {good.title()} – fark dekho, aakhir tak. 👀\n\n"
-            f"{q} Comment mein batao.\n\n"
-            f"{share}. 🔁\n\n"
-            f"Fark Dekho #{n} – roz shaam 7:30 baje, 30 din.\n"
+def tag(x): return '#' + ''.join(w.capitalize() for w in x.replace('-', ' ').split())
+
+def hashtags(bad, good, fam):
+    topic = '#BossVsLeader' if bad == 'BOSS' else tag(bad + ' vs ' + good)
+    rest = ['#LeadershipHindi', '#HindiMotivation', '#SalesMotivation'] if fam == 'team' else ['#HindiMotivation', '#SalesMotivation', '#SuccessMindset']
+    return ' '.join(['#FarkDekho', topic] + rest)
+
+def caption(n, bad, good, share, q, nxt, fam):
+    title = f"{bad.title()} vs {good.title()}"
+    follow = f"➕ Follow @marketingguru_vp – roz shaam 7:30 baje naya FARK. 30 din, 30 sabak."
+    tomorrow = f"Kal #{n + 1}: {nxt}." if nxt else "Season 2 February mein aa raha hai."
+    return (f"{title} – Hindi motivation, fark dekho aakhir tak 👀 (Fark Dekho #{n}/30)\n\n"
+            f"{q} Comment mein batao 👇\n\n"
+            f"{share} 🔁\n\n"
+            f"{follow}\n{tomorrow}\n\n"
             f"25 saal field ka sach. Roz ek sabak.\n\n"
-            f"#FarkDekho #Leadership #HindiMotivation")
+            f"{hashtags(bad, good, fam)}")
 
 out = []
 start = datetime.date(2027, 1, 1)
 for i, (slug, bad, good, beats, eb, eg, share, q) in enumerate(E):
     n = i + 1; d = start + datetime.timedelta(days=i)
     fam = 'team' if beats[0][0] in ('rocks', 'gap', 'gate', 'boulder', 'wall', 'mistake', 'credit', 'door') else 'solo'
+    nxt = ('%s vs %s' % (E[i + 1][1].title(), E[i + 1][2].title())) if i + 1 < len(E) else None
     ep = dict(n=n, date=d.isoformat(), day=d.strftime('%a'), slug=slug, bad=bad, good=good, family=fam, palette=PAL[i % 5],
               beats=[list(b) for b in beats], end=[eb, eg], share=share, question=q,
-              caption=caption(n, bad, good, share, q),
-              yt_title=f"{bad.title()} vs {good.title()} | Fark Dekho #{n} | Hindi Motivation",
+              caption=caption(n, bad, good, share, q, nxt, fam),
+              first_comment=(f"Kal shaam 7:30 – Fark Dekho #{n + 1}: {nxt}. Follow kar lo taaki miss na ho 🔔" if nxt
+                             else "Season 2 February mein. Follow kar lo taaki miss na ho 🔔"),
+              yt_title=f"{bad.title()} vs {good.title()} 🔥 Fark Dekho #{n}/30 | Hindi Motivation #shorts",
+              yt_tags=[(bad + ' vs ' + good).lower(), 'hindi motivation', 'leadership hindi', 'sales motivation hindi', 'fark dekho', 'motivational shorts'],
               cover_t=3.4)
     if slug == 'old-me-vs-new-me': ep['count_to'] = 30
     out.append(ep)
-json.dump(out, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'episodes.json'), 'w'), ensure_ascii=False, indent=1)
+P = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'episodes.json')
+json.dump(out, open(P + '.tmp', 'w'), ensure_ascii=False, indent=1); os.replace(P + '.tmp', P)
 print(len(out), 'episodes', out[0]['date'], '->', out[-1]['date'])
