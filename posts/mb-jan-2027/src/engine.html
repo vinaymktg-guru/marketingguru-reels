@@ -1,0 +1,78 @@
+<!doctype html><html lang="hi"><head><meta charset="utf-8"><style>
+@font-face{font-family:D;src:url(FONTDIR/noto-sans-devanagari-devanagari-800-normal.woff2);font-weight:800}
+@font-face{font-family:D;src:url(FONTDIR/noto-sans-devanagari-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:D;src:url(FONTDIR/noto-sans-devanagari-devanagari-700-normal.woff2);font-weight:700}
+@font-face{font-family:D;src:url(FONTDIR/noto-sans-devanagari-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:D;src:url(FONTDIR/noto-sans-devanagari-devanagari-500-normal.woff2);font-weight:500}
+@font-face{font-family:O;src:url(OUTFIT);font-weight:100 900}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#FBF4F1;font-family:D,O}
+#stage{position:absolute;inset:0}
+.card{position:absolute;left:0;right:0;top:220px;text-align:center;opacity:0}
+.card>div{display:inline-block;background:#fff;border-radius:34px;padding:24px 46px 30px;box-shadow:0 14px 40px rgba(58,16,41,.18);border-bottom:12px solid #F2A33A;max-width:940px}
+.a{font-size:50px;font-weight:700;color:#6E5A63;line-height:1.3}.b{font-size:76px;font-weight:800;color:#6D1B4F;line-height:1.22}
+.hook>div{background:#6D1B4F;border-bottom:none}.hook .a{color:#F2A33A}.hook .b{color:#fff;font-size:86px}
+#pill{position:absolute;right:24px;top:30px;display:flex;align-items:center;gap:14px;background:rgba(109,27,79,.94);border-radius:999px;padding:10px 28px 10px 10px}
+#pill .m{background:#FBF4F1;border-radius:999px;width:78px;height:78px;display:flex;align-items:center;justify-content:center}
+#series{position:absolute;left:24px;top:48px;background:#F2A33A;color:#6D1B4F;border-radius:999px;padding:12px 28px;font-size:30px;font-weight:800}
+#info{position:absolute;inset:0;opacity:0;background:linear-gradient(#FBF4F1,#F6E6E9);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 70px;text-align:center}
+#info .box{background:#fff;border-radius:40px;padding:50px 56px 46px;box-shadow:0 20px 50px rgba(58,16,41,.16);border-top:16px solid #6D1B4F}
+#info .lab{display:inline-block;background:#6D1B4F;color:#F2A33A;border-radius:999px;padding:12px 34px;font-size:38px;font-weight:800;margin-bottom:28px}
+#info .txt{font-size:56px;font-weight:800;color:#6D1B4F;line-height:1.38}
+#info .src{font-size:32px;font-weight:700;color:#6E5A63;margin-top:30px;line-height:1.4}
+#end{position:absolute;inset:0;opacity:0;background:radial-gradient(circle at 50% 36%,#8A2A66,#6D1B4F 60%,#4A0F35);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 80px}
+</style></head><body>
+<svg id="stage" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+<div id="cards"></div>
+<div id="series"></div>
+<div id="pill"><div class="m">MARK56</div><div><div style="font-family:O;font-size:36px;font-weight:600;color:#fff;line-height:1.05">mera bachcha</div><div style="font-family:O;font-size:22px;font-weight:500;color:#F2A33A;margin-top:3px">@merabachcha_india</div></div></div>
+<div id="info"><div class="box"><div class="lab" id="ilab"></div><div class="txt" id="itxt"></div><div class="src" id="isrc"></div></div></div>
+<div id="end">
+<div id="el1" style="font-size:58px;font-weight:700;color:#F3DCE7;line-height:1.35"></div>
+<div id="ebig" style="font-size:96px;font-weight:800;color:#F2A33A;line-height:1.25;margin-top:20px"></div>
+<div id="el2" style="margin-top:64px;background:#FBF4F1;border-radius:32px;padding:28px 44px;font-size:46px;font-weight:800;color:#6D1B4F;line-height:1.35"></div>
+<div style="margin-top:64px;display:flex;align-items:center;gap:18px"><div style="background:#FBF4F1;border-radius:999px;width:120px;height:120px;display:flex;align-items:center;justify-content:center;border:6px solid #F2A33A">MARK84</div>
+<div style="text-align:left"><div style="font-family:O;font-size:64px;font-weight:700;color:#fff;line-height:1">mera bachcha</div><div style="font-size:32px;font-weight:700;color:#F2A33A;margin-top:8px">माँ की गोद से सपनों तक</div></div></div>
+<div style="margin-top:46px;background:#F2A33A;border-radius:999px;padding:20px 48px;font-size:46px;font-weight:800;color:#6D1B4F">फ़ॉलो करें <span style="font-family:O">@merabachcha_india</span></div></div>
+<script src="FIGSJS"></script>
+<script>
+const R=/*REEL*/null;
+const SP=1300, GY=1560;
+const ease=u=>u<0?0:u>1?1:u*u*(3-2*u);
+const HOOK=2.3, S0=5.2, SD=3.3, INFO=R.info?4.6:0, ENDD=3.4;
+const NS=R.scenes.length;
+const TS=R.scenes.map((_,i)=>i===0?0:S0+(i-1)*SD);
+const SC_END=S0+(NS-1)*SD;
+const INFO_START=SC_END, END_START=SC_END+INFO, DUR=END_START+ENDD;
+// cards
+let ch=`<div class="card hook" id="c_hook"><div><div class="a">${R.hook[0]}</div><div class="b">${R.hook[1]}</div></div></div>`;
+R.scenes.forEach((s,i)=>{ ch+=`<div class="card" id="c${i}"><div>${s.a?`<div class="a">${s.a}</div>`:''}<div class="b">${s.b}</div></div></div>`; });
+document.getElementById('cards').innerHTML=ch;
+document.getElementById('series').textContent=R.series||'';
+if(!R.series) document.getElementById('series').style.display='none';
+if(R.info){ document.getElementById('ilab').textContent=R.info.lab; document.getElementById('itxt').innerHTML=R.info.txt; document.getElementById('isrc').innerHTML=R.info.src||''; if(!R.info.src) document.getElementById('isrc').style.display='none'; }
+document.getElementById('el1').innerHTML=R.end.l1; document.getElementById('ebig').innerHTML=R.end.big; document.getElementById('el2').innerHTML=R.end.l2;
+function op(t,a,b,f=0.3){ if(t<a||t>b) return 0; return Math.min(1,(t-a)/f,(b-t)/f); }
+function cam(t){ let x=R.scenes[0].fx||0, z=R.scenes[0].z||1.25;
+  for(let i=1;i<NS;i++){ const u=ease((t-(TS[i]-0.9))/0.9); x=x+((i*SP+(R.scenes[i].fx||0))-x)*u; z=z+((R.scenes[i].z||1.25)-z)*u; }
+  return [x,z]; }
+function draw(it,t){
+  if(it.i) return ICON[it.i](it.x||0,it.y||0,it.s||1,t);
+  const g=FIGS[it.f](t+(it.ph||0),it.o||{});
+  return `<g transform="translate(${it.x||0} 0) scale(${(it.flip?-1:1)*(it.s||1)} ${it.s||1})">${g}</g>`;
+}
+function render(t){
+  const [cx,z]=cam(t); let w='';
+  w+=`<path d="M-1200 ${GY} ${R.scenes.map((_,i)=>`Q${i*SP-650} ${GY+(i%2?40:-40)} ${i*SP} ${GY}`).join(' ')} T${(NS-1)*SP+1300} ${GY}" fill="none" stroke="#F2A33A" stroke-width="14" stroke-linecap="round" stroke-dasharray="2 34"/>`;
+  R.scenes.forEach((s,i)=>{ const X=i*SP; w+=`<circle cx="${X+(s.cx||0)}" cy="${GY-(s.cy||400)}" r="${s.r||430}" fill="#F7E3C7"/>`;
+    w+=`<ellipse cx="${X+(s.cx||0)}" cy="${GY+6}" rx="${s.sh||260}" ry="22" fill="#3A1029" opacity=".10"/>`;
+    w+=`<g transform="translate(${X} ${GY})">${s.items.map(it=>draw(it,t+i*0.37)).join('')}</g>`; });
+  document.getElementById('stage').innerHTML=`<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBF4F1"/><stop offset="1" stop-color="#F6E6E9"/></linearGradient></defs><rect width="1080" height="1920" fill="url(#bg)"/><g transform="translate(540 1700) scale(${z}) translate(${-cx} ${-GY})">${w}</g>`;
+  const set=(id,o)=>{const e=document.getElementById(id); if(e) e.style.opacity=o;};
+  set('c_hook',op(t,0.15,HOOK)); set('c0',op(t,HOOK+0.2,S0-0.3));
+  for(let i=1;i<NS;i++) set('c'+i,op(t,TS[i]+0.05,i<NS-1?TS[i+1]-0.95:SC_END-0.1));
+  const fi=R.info?ease((t-INFO_START)/0.5)*(1-ease((t-END_START)/0.5)):0; set('info',fi);
+  const e=ease((t-END_START)/0.5); set('end',e);
+  set('pill',1-e); set('series',(1-e));
+}
+window.render=render; window.DUR=DUR; render(0);
+</script></body></html>
