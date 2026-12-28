@@ -842,9 +842,10 @@ def title(c, ep, t):
     if t > lt + 1.0 and ep.get('_next'):
         k = ease((t - lt - 1.0) / .4)
         rrect(c, W / 2 - 330, 252, W / 2 + 330, 300, 24, paint('#0095f6', 235 * k))
-        text(c, '+ FOLLOW  •  KAL EP %02d: %s' % (ep['_next'][0], ep['_next'][2]), W / 2, 286, 'b', 26, '#ffffff', 255 * k, spacing=1, shadow=False)
+        nxs = ('+ FOLLOW  •  KAL: %s' % ep['_next'][2]) if ep['_next'][3] else ('+ FOLLOW  •  KAL EP %02d: %s' % (ep['_next'][0], ep['_next'][2]))
+        text(c, nxs, W / 2, 286, 'b', 26, '#ffffff', 255 * k, spacing=1, shadow=False)
     else:
-        text(c, 'FARK DEKHO  •  EP %02d/30  •  ROZ 7:30 PM' % ep['n'], W / 2, 285, 'm', 28, '#c9ccd4', 220 * u, spacing=4)
+        text(c, ep.get('label') or ('FARK DEKHO  •  EP %02d/30  •  ROZ 7:30 PM' % ep['n']), W / 2, 285, 'm', 28, '#c9ccd4', 220 * u, spacing=4)
 
 _LOGO = None
 def logo(c, x, y, h, a=1.):
@@ -904,7 +905,8 @@ def end_card(c, ep, u, t):
     nx = ep.get('_next')
     ty = cy + 470
     if nx: 
-        text(c, 'KAL SHAAM 7:30  •  EP %02d' % nx[0], W / 2, ty, 'm', 30, '#f2b632', 255 * a6, spacing=4)
+        lbl = 'KAL SHAAM 7:30  •  NEW YEAR SPECIAL' if nx[3] else ('KAL SHAAM 7:30  •  EP %02d' % nx[0]) if not ep.get('special') else '1 JAN SE ROZ 7:30  •  EP %02d/30' % nx[0]
+        text(c, lbl, W / 2, ty, 'm', 30, '#f2b632', 255 * a6, spacing=4)
         text(c, nx[1], W / 2, ty + 58, 'b', 48, '#ffffff', 255 * a6)
     else:
         text(c, 'SEASON 2  •  FEBRUARY', W / 2, ty, 'm', 30, '#f2b632', 255 * a6, spacing=4)
@@ -1056,10 +1058,10 @@ END_DUR = 5.6
 def load_ep(n):
     eps = json.load(open(os.path.join(HERE, 'episodes.json')))
     ep = next(e for e in eps if e['n'] == n)
-    nx = next((e for e in eps if e['n'] == n + 1), None)
+    nx = next((e for e in eps if e['n'] == ep.get('next_n', n + 1)), None)
     if nx:
         nm = '%s vs %s' % (nx['bad'].title(), nx['good'].title())
-        ep['_next'] = (nx['n'], nm, nm.upper() if len(nm) < 24 else nx['good'].upper())
+        ep['_next'] = (nx['n'], nm, nm.upper() if len(nm) < 24 else nx['good'].upper(), nx.get('special'))
     seq, total = timeline(ep); ep['_lastt0'] = seq[-1]['t0']
     return ep
 

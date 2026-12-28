@@ -101,6 +101,39 @@ for i, (slug, bad, good, beats, eb, eg, share, q) in enumerate(E):
               cover_t=3.4)
     if slug == 'old-me-vs-new-me': ep['count_to'] = 30
     out.append(ep)
+
+# New Year specials, 28-31 Dec 2026 (Vinay, 28 Dec: "Keep Fark Dekho type reel" for the empty evenings before the series)
+SP = [
+ ('2026-12-28', 'busy-vs-productive', 'BUSY', 'PRODUCTIVE', [('s_phone', 'SCROLLING'), ('s_rocks', 'NOISE'), ('s_weight', 'PRIORITY'), ('s_goal', 'RESULT')],
+  ['Busy *thak* jaata hai.'], ['Productive *pahunch* jaata hai.'], 'Us dost ko bhejo jo hamesha "busy" rehta hai', 'Aaj ka aapka sabse zaroori kaam kya hai?', 'navy'),
+ ('2026-12-29', 'resolution-vs-routine', 'RESOLUTION', 'ROUTINE', [('s_weight', 'DAY 1'), ('s_phone', 'DISTRACTION'), ('s_rocks', 'BAD DAYS'), ('s_stairs', 'DAY')],
+  ['Resolution *January* mein toot jaata hai.'], ['Routine *December* tak chalta hai.'], 'Us dost ko bhejo jo har saal naya resolution leta hai', '2027 ke liye aapka ek routine kya hoga?', 'teal'),
+ ('2026-12-30', 'pressure-vs-plan', 'PRESSURE', 'PLAN', [('rocks', 'PRESSURE'), ('gate', 'DEADLINE'), ('boulder', 'TARGET'), ('door', 'ACHIEVED')],
+  ['Pressure se team *bhaagti* hai.'], ['Plan se team *jeetti* hai.'], 'Ye reel apne manager ko bhejo', 'January ka target aapki team kaise poora karegi?', 'plum'),
+ ('2026-12-31', 'saal-badla-vs-main-badla', 'SIRF SAAL BADLA', 'MAIN BADLA', [('s_phone', 'PARTY'), ('s_gap', 'FIRST STEP'), ('s_weight', 'PRACTICE'), ('s_doors', '2027')],
+  ['Sirf *saal* badalta hai.'], ['Aap badlo, to *zindagi* badalti hai.'], 'Us dost ko bhejo jiske saath 2027 jeetna hai', '2027 mein aap kya badloge?', 'brown'),
+]
+TOPIC = lambda b, g: '%s vs %s' % (b.title(), g.title())
+for i, (d, slug, bad, good, beats, eb, eg, share, q, pal) in enumerate(SP):
+    n = 91 + i; dd = datetime.date.fromisoformat(d)
+    fam = 'team' if beats[0][0] in ('rocks', 'gap', 'gate', 'boulder', 'wall', 'mistake', 'credit', 'door') else 'solo'
+    if i + 1 < len(SP):
+        nxt_n, nxt = 92 + i, TOPIC(SP[i + 1][2], SP[i + 1][3]); kal = f"Kal shaam 7:30: {nxt}."
+    else:
+        nxt_n, nxt = 1, TOPIC(E[0][1], E[0][2]); kal = f"Kal 1 Jan se roz 7:30: Fark Dekho 30-din series. EP 1: {nxt}."
+    title = TOPIC(bad, good)
+    cap = (f"{title} – Hindi motivation, fark dekho aakhir tak 👀 (Fark Dekho New Year Special {i + 1}/4)\n\n"
+           f"{q} Comment mein batao 👇\n\n{share} 🔁\n\n"
+           f"➕ Follow @marketingguru_vp – roz shaam 7:30 baje naya FARK.\n{kal}\n\n"
+           f"25 saal field ka sach. Roz ek sabak.\n\n{hashtags(bad, good, fam)}").replace("#SirfSaalBadlaVsMainBadla", "#NewYear2027")
+    out.append(dict(n=n, special=i + 1, date=d, day=dd.strftime('%a'), slug=slug, bad=bad, good=good, family=fam, palette=pal,
+        beats=[list(b) for b in beats], end=[eb, eg], share=share, question=q, caption=cap, next_n=nxt_n,
+        label='FARK DEKHO  •  NEW YEAR SPECIAL %d/4  •  7:30 PM' % (i + 1),
+        first_comment=(f"Kal shaam 7:30 – {nxt}. Follow kar lo taaki miss na ho 🔔" if i + 1 < len(SP)
+                       else f"Kal 1 Jan se roz shaam 7:30 – Fark Dekho 30-din series. EP 1: {nxt}. Follow kar lo taaki miss na ho 🔔"),
+        yt_title=f"{title} 🔥 Fark Dekho New Year Special | Hindi Motivation #shorts",
+        yt_tags=[title.lower(), 'hindi motivation', 'new year motivation', 'sales motivation hindi', 'fark dekho', 'motivational shorts'],
+        cover_t=3.4))
 P = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'episodes.json')
 json.dump(out, open(P + '.tmp', 'w'), ensure_ascii=False, indent=1); os.replace(P + '.tmp', P)
 print(len(out), 'episodes', out[0]['date'], '->', out[-1]['date'])
