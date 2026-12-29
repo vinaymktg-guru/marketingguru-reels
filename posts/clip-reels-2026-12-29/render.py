@@ -128,31 +128,36 @@ def nudge(box):
     return im
 
 
+PHOTO = '/home/claude/work/vinay_front.jpg'  # Drive "21_grey_blazer_smile_signature.jpg" (id 10nnbOXz9aChh2S6NfEDEvxn0sY5UpVVJ); kept out of the public repo
+
+
 def endcard(path):
+    """Full photo (no cutout, no circle crop), front facing, gold frame."""
     bg = gradient().convert('RGBA')
-    d = ImageDraw.Draw(bg)
-    lg = logo(260)
-    bg.alpha_composite(lg, ((W - lg.width) // 2, 120))
-    av = Image.open(os.path.join(REPO, 'assets', 'vinay_avatar.png')).convert('RGBA').resize((520, 520), Image.LANCZOS)
-    m = Image.new('L', (520, 520), 0); ImageDraw.Draw(m).ellipse([0, 0, 519, 519], fill=255)
-    av.putalpha(Image.composite(av.getchannel('A'), m, m))
-    cx, cy = W // 2, 760
+    lg = logo(200)
+    bg.alpha_composite(lg, ((W - lg.width) // 2, 80))
+    ph = Image.open(PHOTO).convert('RGB')
+    pw = 860; phh = int(ph.height * pw / ph.width)
+    ph = ph.resize((pw, phh), Image.LANCZOS)
+    px, py = (W - pw) // 2, 265
     glow = Image.new('RGBA', (W, H), (0, 0, 0, 0)); gd = ImageDraw.Draw(glow)
-    gd.ellipse([cx - 300, cy - 300, cx + 300, cy + 300], fill=(245, 179, 1, 120))
-    bg.alpha_composite(glow.filter(ImageFilter.GaussianBlur(30)))
+    gd.rounded_rectangle([px - 22, py - 22, px + pw + 22, py + phh + 22], radius=40, fill=(245, 179, 1, 110))
+    bg.alpha_composite(glow.filter(ImageFilter.GaussianBlur(26)))
     d = ImageDraw.Draw(bg)
-    d.ellipse([cx - 278, cy - 278, cx + 278, cy + 278], fill=GOLD)
-    bg.alpha_composite(av, (cx - 260, cy - 260))
-    f1 = F('anton.ttf', 92); f2 = F('Poppins-Bold.ttf', 44); f3 = F('Poppins-Medium.ttf', 36)
-    for t, f, c, y in [('VINAY KUMAR PANDEY', f1, WHITE, 1080), ('THE MARKETING GURU', f2, GOLD, 1200),
-                       ('25 saal ka field experience. Roz ek sabak.', f3, WHITE, 1275)]:
-        d.text(((W - f.getlength(t)) / 2, y), t, font=f, fill=c)
+    d.rounded_rectangle([px - 9, py - 9, px + pw + 9, py + phh + 9], radius=28, fill=GOLD)
+    m = Image.new('L', (pw, phh), 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, pw - 1, phh - 1], radius=22, fill=255)
+    bg.paste(ph, (px, py), m)
+    d = ImageDraw.Draw(bg)
+    f2 = F('Poppins-Bold.ttf', 44); f3 = F('Poppins-Medium.ttf', 38)
+    y0 = py + phh + 40
+    t = '25 saal ka field experience. Roz ek sabak.'
+    d.text(((W - f3.getlength(t)) / 2, y0), t, font=f3, fill=WHITE)
     fb = F('anton.ttf', 76); t = 'FOLLOW KARO'
     bw = fb.getlength(t) + 120
-    d.rounded_rectangle([(W - bw) / 2, 1390, (W + bw) / 2, 1520], radius=65, fill=GOLD)
-    d.text(((W - fb.getlength(t)) / 2, 1405), t, font=fb, fill=NAVY)
+    d.rounded_rectangle([(W - bw) / 2, y0 + 70, (W + bw) / 2, y0 + 195], radius=62, fill=GOLD)
+    d.text(((W - fb.getlength(t)) / 2, y0 + 82), t, font=fb, fill=NAVY)
     t = '@marketingguru_vp'
-    d.text(((W - f2.getlength(t)) / 2, 1570), t, font=f2, fill=WHITE)
+    d.text(((W - f2.getlength(t)) / 2, y0 + 225), t, font=f2, fill=WHITE)
     bg.convert('RGB').save(path)
 
 
