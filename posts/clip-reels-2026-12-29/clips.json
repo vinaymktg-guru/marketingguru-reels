@@ -1,0 +1,202 @@
+{
+ "c01": {
+  "src": "/home/claude/work/clips/c01.mp4",
+  "crop": [
+   0,
+   120,
+   720,
+   860
+  ],
+  "pill": "SUCCESS",
+  "hook": [
+   "DUNIYA *PAISA* DENE KO TAIYAR HAI.",
+   "KYA TUM *BEST* BANNE KO TAIYAR HO?"
+  ],
+  "credit": "Video credit: original creator"
+ },
+ "c02": {
+  "src": "/home/claude/work/clips/c02.mp4",
+  "crop": [
+   0,
+   330,
+   720,
+   585
+  ],
+  "pill": "LEADERSHIP",
+  "hook": [
+   "LEADER KO *THAKNE* KI",
+   "*IJAAZAT* NAHI HOTI."
+  ],
+  "credit": "Video credit: original creator"
+ },
+ "c03": {
+  "src": "/home/claude/work/clips/c03.mp4",
+  "crop": [
+   0,
+   230,
+   720,
+   853
+  ],
+  "pill": "MOTIVATION",
+  "hook": [
+   "KOI HAI JO BOLTA HAI",
+   "*\"TU KAR LEGA\"?*",
+   "USKA *SHUKRIYA* KARO."
+  ],
+  "credit": "Video credit: original creator"
+ },
+ "c04": {
+  "src": "/home/claude/work/clips/c04.mp4",
+  "crop": [
+   0,
+   200,
+   720,
+   853
+  ],
+  "pill": "SALES",
+  "hook": [
+   "*BEST* CHAHIYE?",
+   "TO *BEST* DENA BHI PADEGA."
+  ],
+  "credit": "Video credit: Manish Gupta (original creator)"
+ },
+ "c05": {
+  "src": "/home/claude/work/clips/c05.mp4",
+  "crop": [
+   0,
+   300,
+   720,
+   640
+  ],
+  "segments": [
+   [
+    0,
+    19.3
+   ]
+  ],
+  "pill": "MOTIVATION",
+  "hook": [
+   "*MEHNAT* KABHI",
+   "*WASTE* NAHI JAATI."
+  ],
+  "credit": "Video credit: original creator",
+  "cover_t": 4.0
+ },
+ "c06": {
+  "src": "/home/claude/work/clips/c06.mp4",
+  "crop": [
+   0,
+   410,
+   720,
+   580
+  ],
+  "pill": "MINDSET",
+  "hook": [
+   "TAKLEEF *TODNE* NAHI,",
+   "*BANANE* AATI HAI."
+  ],
+  "credit": "Video credit: original creator"
+ },
+ "c07": {
+  "src": "/home/claude/work/clips/c07.mp4",
+  "crop": [
+   0,
+   150,
+   720,
+   853
+  ],
+  "pill": "SALES",
+  "hook": [
+   "SABKO *COMPETITION* DIKHTA HAI.",
+   "TOP 1% KO *OPPORTUNITY.*"
+  ],
+  "credit": "Video credit: original creator"
+ },
+ "c08": {
+  "src": "/home/claude/work/clips/c08.mp4",
+  "crop": [
+   0,
+   254,
+   720,
+   668
+  ],
+  "pill": "MOTIVATION",
+  "hook": [
+   "EK AADMI KI *MEHNAT*",
+   "POORE KHANDAAN KI",
+   "*KISMAT* BADAL DETI HAI."
+  ],
+  "credit": "Video credit: Zakir Khan (original creator)"
+ },
+ "c09": {
+  "src": "/home/claude/work/clips/c09.mp4",
+  "crop": [
+   0,
+   378,
+   716,
+   442
+  ],
+  "segments": [
+   [
+    26.0,
+    68.3
+   ],
+   [
+    125.9,
+    164.4
+   ]
+  ],
+  "pill": "SALES",
+  "hook": [
+   "*REJECTED* MILLIONAIRE",
+   "YA *RESPECTED* BROKE?",
+   "SALES MEIN CHUNNA PADTA HAI."
+  ],
+  "credit": "Video credit: Raj Shamani Podcast"
+ },
+ "c10": {
+  "src": "/home/claude/work/clips/c10.mp4",
+  "crop": [
+   0,
+   250,
+   720,
+   870
+  ],
+  "pill": "MINDSET",
+  "hook": [
+   "*BADA* BANNA HAI?",
+   "PEHLE *DIMAAG* MEIN DEKHO."
+  ],
+  "credit": "Video credit: original creator"
+ },
+ "c11": {
+  "src": "/home/claude/work/clips/c11.mp4",
+  "crop": [
+   0,
+   280,
+   720,
+   730
+  ],
+  "pill": "SUCCESS",
+  "hook": [
+   "KABHI *₹200* KE LIYE KHELTE THE.",
+   "AAJ *G-WAGON* HAI."
+  ],
+  "credit": "Video credit: original creator"
+ },
+ "c12": {
+  "src": "/home/claude/work/clips/c12.mp4",
+  "crop": [
+   0,
+   40,
+   720,
+   853
+  ],
+  "pill": "SUCCESS",
+  "hook": [
+   "SUCCESSFUL LOG *TUKKE* SE NAHI,",
+   "*FITRAT* SE BANTE HAIN."
+  ],
+  "credit": "Video credit: original creator"
+ }
+}
