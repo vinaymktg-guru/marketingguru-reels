@@ -5,7 +5,7 @@ import numpy as np, skia
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import fd, music2 as m2, fd2
 from fd import *
-from fd2 import MB, cam, vis, big, sky, brand, follow, slab, GOLD, WHITE, RED
+from fd2 import MB, PRE, meas, text, cam, vis, big, sky, brand, follow, slab, GOLD, WHITE, RED
 PINK, SAREE, MAN = '#ff7fa8', '#b8325e', '#4f9be8'
 
 def hairdo(c, J, p, face, cl, kind, A=255):
@@ -34,7 +34,7 @@ def man(c, p, x, g, face=1, body=MAN, hair='#17181f', **k):
     J = person(c, p, x, g, body, face=face, **k); male_hair(c, J, p, face, hair, x, g, k.get('s', 1.)); return J
 def bubble(c, x, y, s, v, size=44, bg='#fff6e0', fg='#1a1426', tail=0):
     if v <= 0: return
-    f = font('b', size); w = f.measureText(s) / 2 + 34; k = .8 + .2 * ease(v); c.save(); c.translate(x, y); c.scale(k, k)
+    w = meas(s, 'b', size) / 2 + 34; k = .8 + .2 * ease(v); c.save(); c.translate(x, y); c.scale(k, k)
     q = skia.Path(); q.moveTo(tail - 18, 30); q.lineTo(tail + 18, 30); q.lineTo(tail * 1.25, 78); q.close(); c.drawPath(q, paint(bg, 255 * v))
     rrect(c, -w, -size * .95, w, size * .8, 30, paint(bg, 255 * v)); text(c, s, 0, size * .3, 'b', size, fg, 255 * v, shadow=False); c.restore()
 def shade(c, h=640): c.drawRect(skia.Rect.MakeWH(W, h), paint(shader=skia.GradientShader.MakeLinear([(0, 0), (0, h)], [col('#050914', 235), col('#050914', 0)])))
@@ -259,7 +259,7 @@ def main():
         for i, t in enumerate(ts): sh.paste(Image.fromarray(fr(t)[..., :3]).resize((324, 576)), (324 * (i % 6), 576 * (i // 6)))
         sh.save('out/%s_sheet.jpg' % k, quality=88); return
     with wave.open('/tmp/%s.wav' % k, 'wb') as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(m2.SR); w.writeframes((np.clip(audio(dur, secs, ev, key, n), -1, 1) * 32767).astype('<i2').tobytes())
-    out = 'out/%sfark-dekho-ep%02d-%s.mp4' % ('mb-' if MB else '', n, k)
+    out = 'out/%sfark-dekho-ep%02d-%s.mp4' % (PRE, n, k)
     p = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', '%dx%d' % (W, H), '-r', '30', '-i', '-', '-i', '/tmp/%s.wav' % k, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-profile:v', 'high', '-level', '4.1', '-af', 'loudnorm=I=-14:TP=-1.5', '-ar', '44100', '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', out], stdin=subprocess.PIPE)
     for i in range(int(dur * 30)): p.stdin.write(fr(i / 30).tobytes())
     p.stdin.close(); p.wait(); print(out)

@@ -13,11 +13,28 @@ if MB:
         if b >= r and b > g and r + g + b < 330: h = '#%02x%02x%02x' % (min(255, int(b * 1.02)), int(r * .5), int(b * .76))
         return _col(h, a)
     fd.col = _plum
+BA = os.environ.get('BRAND') == 'ba'   # Bharat AI look: navy + saffron, Devanagari Hindi
+PRE = 'mb-' if MB else 'ba-' if BA else ''
 from fd import *
-TF['a'] = skia.Typeface.MakeFromFile(os.path.join(ROOT, 'fonts', 'outfit800.ttf' if MB else 'anton.ttf'))
+TF['a'] = skia.Typeface.MakeFromFile(os.path.join(ROOT, 'fonts', 'outfit800.ttf' if MB else 'Poppins-Bold.ttf' if BA else 'anton.ttf'))
 TF['o'] = skia.Typeface.MakeFromFile(os.path.join(ROOT, 'fonts', 'outfit500.ttf'))
-GOLD, WHITE, RED = ('#F2A33A' if MB else '#f5b81f'), '#ffffff', ('#ff6b7d' if MB else '#ff3b3f')
-HANDLE = '@merabachcha_india' if MB else '@marketingguru_vp'
+GOLD, WHITE, RED = ('#F2A33A' if MB else '#FF8A1F' if BA else '#f5b81f'), '#ffffff', ('#ff6b7d' if MB else '#ff3b3f')
+HANDLE = '@merabachcha_india' if MB else '@bharat_ai3110' if BA else '@marketingguru_vp'
+if BA: import ba_text
+def tr(s): return ba_text.tr(s) if BA else s
+def _path(k): return os.path.join(ROOT, 'fonts', 'Poppins-Medium.ttf' if k == 'm' else 'Poppins-Bold.ttf')
+def meas(s, k, size): return ba_text.shape(tr(s), _path(k), size)[2] if BA else font(k, size).measureText(s)
+def dstr(c, s, x, y, k, size, p):
+    if not BA: c.drawString(s, x, y, font(k, size), p); return
+    g, pos, w = ba_text.shape(tr(s), _path(k), size); b = skia.TextBlobBuilder()
+    if g: b.allocRunPos(font(k, size), g, [skia.Point(*q) for q in pos]); c.drawTextBlob(b.make(), x, y, p)
+_text = text
+def text(c, s, x, y, k='b', size=40, color='#ffffff', a=255, align='c', spacing=0, shadow=True):
+    if not BA: return _text(c, s, x, y, k, size, color, a, align, spacing, shadow)
+    w = meas(s, k, size); x0 = x - w / 2 if align == 'c' else x - w if align == 'r' else x
+    if shadow: dstr(c, s, x0, y + 4, k, size, paint('#000000', a * .55, blur=6))
+    dstr(c, s, x0, y, k, size, paint(color, a)); return w
+_BL = None
 
 def cam(c, x, y, z, sx=540, sy=1000): c.translate(sx, sy); c.scale(z, z); c.translate(-x, -y)
 def vis(t, a, b, f=.18): return clamp((t - a) / f) * clamp((b - t) / f)
@@ -26,11 +43,12 @@ def big(c, t, a, b, lines, y, size=104, gap=1.16):
     v = vis(t, a, b)
     if v <= 0: return
     s = 1 + .12 * (1 - ease((t - a) / .22)); c.save(); c.translate(540, y); c.scale(s, s)
-    f = font('a', size); yy = 0
+    yy = 0
+    if BA: size *= .92
     for ln in lines:
-        w = sum(f.measureText(p[0]) for p in ln); k = min(1, 900 / w); f2 = font('a', size * k); x = -w * k / 2
+        w = sum(meas(p[0], 'a', size) for p in ln); k = min(1, 900 / w); sz = size * k; x = -w * k / 2
         for tx, cl in ln:
-            c.drawString(tx, x, yy + 5, f2, paint('#000000', 200 * v, stroke=14, blur=5)); c.drawString(tx, x, yy, f2, paint(cl, 255 * v)); x += f2.measureText(tx)
+            dstr(c, tx, x, yy + 5, 'a', sz, paint('#000000', 200 * v, stroke=14, blur=5)); dstr(c, tx, x, yy, 'a', sz, paint(cl, 255 * v)); x += meas(tx, 'a', sz)
         yy += size * gap
     c.restore()
 def sky(c, a='#0a1226', b='#1d2b4d'):
@@ -39,11 +57,15 @@ def brand(c):
     if MB:
         c.save(); c.translate(44, 146); c.scale(.8, .8); p = skia.Path(); p.addArc(skia.Rect.MakeLTRB(22, 28, 82, 88), -34.5, 270); c.drawPath(p, paint(WHITE, stroke=12))
         c.drawCircle(36, 17, 11, paint(WHITE)); c.drawCircle(52, 58, 11, paint(GOLD)); c.restore(); text(c, 'mera bachcha', 134, 203, 'o', 40, WHITE, align='l', shadow=False); return
+    if BA:
+        global _BL
+        if _BL is None: _BL = skia.Image.open(os.path.join(ROOT, 'assets', 'ba_header_transparent.png'))
+        c.drawImageRect(_BL, skia.Rect.MakeXYWH(40, 138, 104 * 994 / 327, 104), skia.SamplingOptions(skia.FilterMode.kLinear)); text(c, 'FARK DEKHO', 1036, 205, 'b', 34, GOLD, 220, align='r'); return
     logo(c, 44, 150, 84, .92); text(c, 'FARK DEKHO', 1036, 205, 'a', 34, GOLD, 210, align='r')
 def follow(c, t, a, line):
     u = ease((t - a) / .3)
     if u <= 0: return
-    y = 1530 + 60 * (1 - u); hw = max(350, font('b', 34).measureText(line) / 2 + 48); rrect(c, 540 - hw, y - 58, 540 + hw, y + 34, 46, paint(GOLD, 255 * u))
+    y = 1530 + 60 * (1 - u); hw = max(350, meas(line, 'b', 34) / 2 + 48); rrect(c, 540 - hw, y - 58, 540 + hw, y + 34, 46, paint(GOLD, 255 * u))
     text(c, line, 540, y + 3, 'b', 34, '#0b1530', 255 * u, shadow=False)
     text(c, HANDLE, 540, y + 84, 'm', 30, WHITE, 220 * u)
 
@@ -202,7 +224,7 @@ def wheel_frame(c, t):
     # counters
     calls = int(min(100, t * 17)); good = int(min(10, 1 + t * 1.6))
     for y, bg, a_, b_ in ((592, '#d3222b', 'TEZ', '%d CALLS' % calls if t < 7.4 else 'WAHIN KA WAHIN'), (1158, '#2c5fa8', 'SAHI', '%d CALLS + FOLLOW-UP' % good if t < 7.4 else 'PAHUNCH GAYA')):
-        f = font('b', 32); w_ = f.measureText(a_ + '   ' + b_); rrect(c, 36, y - 36, 76 + w_, y + 18, 27, paint(bg)); text(c, a_ + '   ' + b_, 56, y + 3, 'b', 32, WHITE, align='l', shadow=False)
+        w_ = meas(a_ + '   ' + b_, 'b', 32); rrect(c, 36, y - 36, 76 + w_, y + 18, 27, paint(bg)); text(c, a_ + '   ' + b_, 56, y + 3, 'b', 32, WHITE, align='l', shadow=False)
     brand(c)
     big(c, t + .25, 0, 3.2, [[('KAUN PEHLE', WHITE)], [('PAHUNCHEGA?', GOLD)]], 375, 122)
     big(c, t, 3.3, 5.7, [[('LAAL', RED), (' YA ', WHITE), ('SAFED?', WHITE)], [('3... 2... 1...', GOLD)]], 375, 116)
@@ -251,7 +273,7 @@ CFG = dict(papa=(papa_frame, 18.6), wheel=(wheel_frame, 13.2))
 def main():
     k = sys.argv[1]; fn, dur = CFG[k]; s = skia.Surface(W, H); c = s.getCanvas()
     def fr(t): c.save(); c.clear(col('#0a1226')); fn(c, t); c.restore(); return s.toarray(colorType=skia.kRGBA_8888_ColorType)
-    out = 'out/%sfark-dekho-pilot-%s.mp4' % ('mb-' if MB else '', k)
+    out = 'out/%sfark-dekho-pilot-%s.mp4' % (PRE, k)
     if len(sys.argv) > 2:
         from PIL import Image
         ts = [float(x) for x in sys.argv[3].split(',')]; sh = Image.new('RGB', (360 * 5, 640 * -(-len(ts) // 5)))
