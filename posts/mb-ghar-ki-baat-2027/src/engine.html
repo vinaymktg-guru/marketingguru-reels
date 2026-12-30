@@ -1,0 +1,57 @@
+<!doctype html><html lang="hi"><head><meta charset="utf-8"><style>
+@font-face{font-family:D;src:url(node_modules/@fontsource/noto-sans-devanagari/files/noto-sans-devanagari-devanagari-700-normal.woff2);font-weight:700}
+@font-face{font-family:D;src:url(node_modules/@fontsource/noto-sans-devanagari/files/noto-sans-devanagari-latin-700-normal.woff2);font-weight:700;unicode-range:U+0020-007E}
+@font-face{font-family:D;src:url(node_modules/@fontsource/noto-sans-devanagari/files/noto-sans-devanagari-devanagari-800-normal.woff2);font-weight:800}
+@font-face{font-family:D;src:url(node_modules/@fontsource/noto-sans-devanagari/files/noto-sans-devanagari-latin-800-normal.woff2);font-weight:800;unicode-range:U+0020-007E}
+@font-face{font-family:O;src:url(../marketingguru-reels/mb-kit/Outfit.ttf);font-weight:100 900}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#1D2B57;font-family:D,O}
+#stage{position:absolute;inset:0}
+#sub{position:absolute;left:60px;width:900px;top:268px;text-align:center}
+#sub span.box{text-wrap:balance;display:inline-block;background:rgba(22,32,70,.93);color:#fff;border-radius:30px;padding:20px 40px 26px;font-weight:700;font-size:60px;line-height:1.34;box-shadow:0 10px 30px rgba(8,14,40,.35)}
+#sub b{color:#FFC94A;font-weight:800}
+#sub.hook span.box{font-size:80px;font-weight:800;line-height:1.3;padding:26px 46px 34px;border-bottom:12px solid #F6B73C}
+#logo{position:absolute;left:44px;top:120px;display:flex;align-items:center;gap:12px;background:#FBF4F1;border-radius:99px;padding:8px 26px 8px 10px}
+#logo span{font-family:O;font-weight:600;font-size:32px;color:#6D1B4F}
+#stk{position:absolute;left:50%;top:1380px;transform:translateX(-50%) rotate(-3deg);background:#F6B73C;color:#1D2B57;font-weight:800;font-size:66px;padding:10px 44px 18px;border-radius:26px;white-space:nowrap;box-shadow:0 12px 30px rgba(8,14,40,.35)}
+#end{position:absolute;inset:0;background:radial-gradient(circle at 50% 38%,#FFF8E9,#FBF4F1 60%,#F7E3C7);display:flex;flex-direction:column;align-items:center;text-align:center;opacity:0}
+#cov{position:absolute;left:50px;right:50px;top:300px;text-align:center;display:none}
+#cov div{display:inline-block;background:rgba(22,32,70,.95);color:#fff;font-weight:800;font-size:104px;line-height:1.26;border-radius:40px;padding:30px 54px 44px;border-bottom:14px solid #F6B73C}
+#cov b{color:#FFC94A}
+</style></head><body><svg id="stage" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+<div id="logo">MARK52<span>mera bachcha</span></div><div id="sub"></div><div id="stk"></div>
+<div id="end"><div style="margin-top:420px">MARK230</div><div style="font-family:O;font-weight:600;font-size:92px;color:#6D1B4F;margin-top:14px;letter-spacing:-2px">mera bachcha</div>
+<div style="font-weight:800;font-size:56px;line-height:1.4;color:#1D2B57;margin-top:34px">हर बच्चे की ख़ुशी,<br>हर पेरेंट की ज़िम्मेदारी</div>
+<div id="esend" style="margin-top:50px;max-width:800px;text-wrap:balance;background:#1D2B57;color:#fff;border-radius:30px;padding:22px 42px 30px;font-weight:700;font-size:46px;line-height:1.36"></div>
+<div style="margin-top:38px;font-weight:700;font-size:40px;color:#6D1B4F">फ़ॉलो करें <span style="font-family:O">@merabachcha_india</span></div>
+<div id="esrc" style="margin-top:34px;font-weight:700;font-size:31px;line-height:1.5;color:#6E5A63"></div></div><div id="cov"></div>
+<script src="figs2.js"></script><script src="extra.js"></script><script src="reels.js"></script><script>
+let RR,TT,DUR; const ez=u=>u<0?0:u>1?1:u*u*(3-2*u), $=i=>document.getElementById(i);
+const hl=s=>s.replace(/\*([^*]+)\*/g,(m,a)=>a.split(' ').map(w=>`<b>${w}</b>`).join(' '));
+// split a line into short caption chunks at punctuation, then by length
+function chunks(line){ let parts=line.match(/[^,।?!…]+[,।?!…"*]*\s*/g)||[line], out=[]; parts=parts.map(s=>s.trim()).filter(Boolean);
+ // keep highlight markers balanced
+ let buf=''; parts.forEach(p=>{ buf=buf?buf+' '+p:p; const n=(buf.match(/\*/g)||[]).length; if(n%2===0){ out.push(buf); buf=''; } }); if(buf) out.push(buf);
+ let m=[]; out.forEach(p=>{ const L=m[m.length-1]; if(L&&(L+' '+p).replace(/\*/g,'').length<=30) m[m.length-1]=L+' '+p; else m.push(p); });
+ let f=[]; m.forEach(p=>{ const len=p.replace(/\*/g,'').length; if(len<=44){f.push(p);return;} const w=p.split(' '); let k=Math.ceil(w.length/2); const bal=a=>((a.join(' ').match(/\*/g)||[]).length%2===0); while(k<w.length&&!bal(w.slice(0,k)))k++; if(k>=w.length){k=Math.ceil(w.length/2);while(k>1&&!bal(w.slice(0,k)))k--;} f.push(w.slice(0,k).join(' ')); if(k<w.length) f.push(w.slice(k).join(' ')); }); return f; }
+let CH;
+function load(i,T){ RR=REELS[i]; TT=T; DUR=T.dur; CH=RR.lines.map(chunks); $('esend').innerHTML=RR.send; $('esrc').innerHTML=RR.src?`स्रोत: ${RR.src}<br>${DOC}`:(/डॉक्टर/.test(RR.cap)?DOC:''); }
+const sp=(v,u)=>{ if(typeof v!=='string'||!v.includes('>')) return v; const [a,b]=v.split('>'); return u<.55?a:b; };
+function scene(i,t0,t,u){ const s=RR.sc[i], z=s.z||[1.2,540,1150,1.3,540,1150], q=ez(u); let Z=mix(z[0],z[3],q), cx=mix(z[1],z[4],q), cy=mix(z[2],z[5],q);
+ if(s.a.length){ const xs=s.a.map(a=>[a.x-(KIND[a.k].sw*1.7+45)*(a.s||1),a.x+(KIND[a.k].sw*1.7+45)*(a.s||1)]), lo=Math.min(...xs.map(v=>v[0])), hi=Math.max(...xs.map(v=>v[1])); const zm=Math.max(1,Math.min(1.9,1080/(hi-lo+30))); if(Z>zm) Z=zm-(1-q)*.06*(zm>1.08?1:0); const h=540/Z; const lo2=hi-h, hi2=lo+h; if(lo2<=hi2) cx=Math.max(lo2,Math.min(hi2,cx)); else cx=(lo+hi)/2; }
+ if(s.a.length){ const top=Math.min(...s.a.map(a=>{const K=KIND[a.k],hip=a.sit==='kneel'?K.L*.42:a.sit==='floor'?46:a.sit==='chair'?(a.sh||190):K.L; return (a.y||1560)-(hip+K.B+K.hr*2.05)*(a.s||1);})); const lim=i===0?560:470; cy=Math.min(cy,top+(1060-lim)/Z); }
+ const FOOD=['thali','nashta','tiffinNew','dalchawal','palak','thaliRang','roti','matar','laptop'], tb=!s.insert&&(s.p||[]).find(p=>FOOD.includes(p.n)&&!s.a.every(a=>a.sit==='floor'));
+ const back=(p)=>`translate(540 1060) scale(${1+(Z-1)*p}) translate(${-mix(540,cx,p)} ${-mix(1060,cy,p)})`, tr=back(1);
+ const pr=(s.p||[]).map(p=>{ let y=p.y; if(tb===p) y=1378; if(p.bounce) y-=Math.abs(sn(t,.7,170)); return G(p.x,y,p.s,PROP[p.n](t,p),(p.r||0)+(p.bounce?t*90:0)+(s.insert&&p===s.p[0]?sn(t,.12,1.2):0)); });
+ const ac=(s.a||[]).map((a,j)=>{ const o={...a,ph:a.ph??(j*.37+i*.13),e:sp(a.e,u),pose:P(a.pose)}; if(a.look===undefined) o.look=0; return person(a.k,t,o); });
+ const bgp=['door','mirror'], behind=pr.filter((_,j)=>bgp.includes(s.p[j].n)||s.p[j].n==='drawing'), front=pr.filter((_,j)=>!(bgp.includes(s.p[j].n)||s.p[j].n==='drawing'));
+ const dust=[...Array(14)].map((_,k)=>{const x=(k*211+t*14*(1+k%3))%1180-50,y=1500-((k*157+t*22*(1+k%2))%1300);return El(x,y,3+k%3,3+k%3,s.n?'#FFD98C':'#fff',`opacity="${.25+.2*Math.sin(t+k)}"`);}).join('');
+ return `<g transform="${back(.72)}">${SET[s.bg](t,s.n)}</g>`+(s.n&&s.bg!=='stage'&&s.bg!=='hall'&&s.bg!=='rain'?`<g transform="${back(.85)}" style="mix-blend-mode:soft-light">${light(700,900,1000,'warm',1)}${light(700,900,800,'warm',1)}</g><g transform="${back(.85)}" style="mix-blend-mode:screen">${light(800,640,520,'warm',.55)}</g>`:'')+`<g transform="${tr}">${behind.join('')}${ac.join('')}${tb?Rc(tb.x-230,1392,460,30,12,s.n?'#8A6A3E':'#C98F45')+Rc(tb.x-200,1420,26,150,8,s.n?'#6B5030':'#A8713A')+Rc(tb.x+174,1420,26,150,8,s.n?'#6B5030':'#A8713A')+Rc(tb.x-212,1420,424,18,0,s.n?'#6B5030':'#A8713A'):''}${front.join('')}${(s.a||[]).filter(a=>a.front).map(a=>'').join('')}</g>`+`<g>${dust}</g>`+(s.n?`<rect width="1080" height="1920" fill="#F2A33A" opacity=".06"/>`:`<rect width="1080" height="1920" fill="#FFD27A" opacity=".07"/>`)+`<rect width="1080" height="1920" fill="url(#vig)" opacity="${s.n?1:.45}"/>`+(s.flash&&u>.45&&u<.62?`<rect width="1080" height="1920" fill="#fff" opacity="${1-Math.abs(u-.5)*8>0?1-Math.abs(u-.5)*8:0}"/>`:''); }
+function render(t,cover){ const N=RR.lines.length, st=TT.st, en=TT.end; let i=0; for(let k=0;k<N;k++) if(t>=st[k]) i=k; const a=st[i], b=i<N-1?st[i+1]:en, u=(t-a)/(b-a), X=.32;
+ let g=scene(i,a,t,u); if(i>0&&t-a<X) g=scene(i-1,st[i-1],t,1)+`<g opacity="${ez((t-a)/X)}">${g}</g>`;
+ $('stage').innerHTML=DEFS+g; const e=ez((t-en)/.45); $('end').style.opacity=e; $('end').style.display=e>0?'flex':'none';
+ // captions by character share inside speech window
+ const c=CH[i], sa=TT.sa[i], sb=TT.sb[i], L=c.map(s=>s.replace(/\*/g,'').length+6), tot=L.reduce((p,q)=>p+q,0); let k=0,ac=0; for(let j=0;j<c.length;j++){ if(t>=sa+(sb-sa)*ac/tot-.05) k=j; ac+=L[j]; }
+ const S0=$('sub'); S0.className=i===0?'hook':''; S0.innerHTML=cover||e>.5?'':`<span class="box">${hl(c[k])}</span>`;
+ const sk=RR.sc[i].sticker; $('stk').style.display=sk&&!cover&&e<.3&&u>.2?'block':'none'; if(sk){$('stk').textContent=sk;}
+ $('logo').style.opacity=1-e; $('cov').style.display=cover?'block':'none'; if(cover){ $('cov').innerHTML=`<div>${RR.title[0]}<br><b>${RR.title[1]}</b></div>`; } }
+</script></body></html>
