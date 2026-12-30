@@ -3,9 +3,9 @@
 import sys, os, math, subprocess, wave
 import numpy as np, skia
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import fd, music2 as m2
+import fd, music2 as m2, fd2
 from fd import *
-from fd2 import cam, vis, big, sky, brand, follow, slab, GOLD, WHITE, RED
+from fd2 import MB, cam, vis, big, sky, brand, follow, slab, GOLD, WHITE, RED
 PINK, SAREE, MAN = '#ff7fa8', '#b8325e', '#4f9be8'
 
 def hairdo(c, J, p, face, cl, kind, A=255):
@@ -179,7 +179,7 @@ def pul_frame(c, t):
         u = ease((t - 11.3) / .4); c.save(); c.translate(0, -290 - 8 * math.sin(t * 4)); c.scale(u * 1.5, u * 1.5); h = skia.Path(); h.moveTo(0, 22); h.cubicTo(-52, -14, -22, -44, 0, -18); h.cubicTo(22, -44, 52, -14, 0, 22); c.drawPath(h, paint('#ff4d6d')); c.restore()
     c.restore(); shade(c); brand(c)
     for (a, sd), w, s_ in zip(turns, ('"TUM HAMESHA...!"', '"TUM KABHI NAHI...!"', '"GALTI TUMHARI HAI!"', '"NAHI, TUMHARI!!"'), (42, 48, 54, 62)):
-        bubble(c, 540 + sd * (190 if s_ < 50 else 130), 660, w, vis(t, a, a + 1.15, .1), s_, '#ff5a5f', WHITE, tail=sd * 60)
+        bubble(c, 540 + sd * (190 if s_ < 50 else 130), 660, w, vis(t, a, a + (.95 if s_ == 54 else 1.15), .1), s_, '#ff5a5f', WHITE, tail=sd * 60)
     big(c, t + .25, 0, 2.6, [[('JITNA ', WHITE), ('CHILLAYE', RED)], [('UTNA DOOR GAYE.', WHITE)]], 385, 114)
     big(c, t, 2.75, 5.5, [[('AUR ', WHITE), ('DOOR...', RED)]], 415, 118)
     big(c, t, 5.7, 7.4, [[('EGO JEET GAYA.', RED)], [('RISHTA HAAR GAYA.', WHITE)]], 385, 112)
@@ -259,7 +259,7 @@ def main():
         for i, t in enumerate(ts): sh.paste(Image.fromarray(fr(t)[..., :3]).resize((324, 576)), (324 * (i % 6), 576 * (i // 6)))
         sh.save('out/%s_sheet.jpg' % k, quality=88); return
     with wave.open('/tmp/%s.wav' % k, 'wb') as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(m2.SR); w.writeframes((np.clip(audio(dur, secs, ev, key, n), -1, 1) * 32767).astype('<i2').tobytes())
-    out = 'out/fark-dekho-ep%02d-%s.mp4' % (n, k)
+    out = 'out/%sfark-dekho-ep%02d-%s.mp4' % ('mb-' if MB else '', n, k)
     p = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', '%dx%d' % (W, H), '-r', '30', '-i', '-', '-i', '/tmp/%s.wav' % k, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-profile:v', 'high', '-level', '4.1', '-af', 'loudnorm=I=-14:TP=-1.5', '-ar', '44100', '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', out], stdin=subprocess.PIPE)
     for i in range(int(dur * 30)): p.stdin.write(fr(i / 30).tobytes())
     p.stdin.close(); p.wait(); print(out)

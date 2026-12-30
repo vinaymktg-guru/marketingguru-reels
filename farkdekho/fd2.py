@@ -5,9 +5,19 @@ import sys, os, math, subprocess, wave
 import numpy as np, skia
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import fd, music2 as m2
+MB = os.environ.get('BRAND') == 'mb'   # Mera Bachcha look: plum + gold, Outfit, The Embrace mark
+if MB:
+    _col = fd.col
+    def _plum(h, a=255):
+        r, g, b = (int(h.lstrip('#')[i:i + 2], 16) for i in (0, 2, 4))
+        if b >= r and b > g and r + g + b < 330: h = '#%02x%02x%02x' % (min(255, int(b * 1.02)), int(r * .5), int(b * .76))
+        return _col(h, a)
+    fd.col = _plum
 from fd import *
-TF['a'] = skia.Typeface.MakeFromFile(os.path.join(ROOT, 'fonts', 'anton.ttf'))
-GOLD, WHITE, RED = '#f5b81f', '#ffffff', '#ff3b3f'
+TF['a'] = skia.Typeface.MakeFromFile(os.path.join(ROOT, 'fonts', 'outfit800.ttf' if MB else 'anton.ttf'))
+TF['o'] = skia.Typeface.MakeFromFile(os.path.join(ROOT, 'fonts', 'outfit500.ttf'))
+GOLD, WHITE, RED = ('#F2A33A' if MB else '#f5b81f'), '#ffffff', ('#ff6b7d' if MB else '#ff3b3f')
+HANDLE = '@merabachcha_india' if MB else '@marketingguru_vp'
 
 def cam(c, x, y, z, sx=540, sy=1000): c.translate(sx, sy); c.scale(z, z); c.translate(-x, -y)
 def vis(t, a, b, f=.18): return clamp((t - a) / f) * clamp((b - t) / f)
@@ -26,13 +36,16 @@ def big(c, t, a, b, lines, y, size=104, gap=1.16):
 def sky(c, a='#0a1226', b='#1d2b4d'):
     c.drawRect(skia.Rect.MakeWH(W, H), paint(shader=skia.GradientShader.MakeLinear([(0, 0), (0, H)], [col(a), col(b)])))
 def brand(c):
+    if MB:
+        c.save(); c.translate(44, 146); c.scale(.8, .8); p = skia.Path(); p.addArc(skia.Rect.MakeLTRB(22, 28, 82, 88), -34.5, 270); c.drawPath(p, paint(WHITE, stroke=12))
+        c.drawCircle(36, 17, 11, paint(WHITE)); c.drawCircle(52, 58, 11, paint(GOLD)); c.restore(); text(c, 'mera bachcha', 134, 203, 'o', 40, WHITE, align='l', shadow=False); return
     logo(c, 44, 150, 84, .92); text(c, 'FARK DEKHO', 1036, 205, 'a', 34, GOLD, 210, align='r')
 def follow(c, t, a, line):
     u = ease((t - a) / .3)
     if u <= 0: return
     y = 1530 + 60 * (1 - u); hw = max(350, font('b', 34).measureText(line) / 2 + 48); rrect(c, 540 - hw, y - 58, 540 + hw, y + 34, 46, paint(GOLD, 255 * u))
     text(c, line, 540, y + 3, 'b', 34, '#0b1530', 255 * u, shadow=False)
-    text(c, '@marketingguru_vp', 540, y + 84, 'm', 30, WHITE, 220 * u)
+    text(c, HANDLE, 540, y + 84, 'm', 30, WHITE, 220 * u)
 
 # ------------------------------------------------------------ PILOT 1: PAPA
 PX = [170, 430, 690, 950]; PW = 200; GY = 252; CLB = 1085
@@ -238,13 +251,14 @@ CFG = dict(papa=(papa_frame, 18.6), wheel=(wheel_frame, 13.2))
 def main():
     k = sys.argv[1]; fn, dur = CFG[k]; s = skia.Surface(W, H); c = s.getCanvas()
     def fr(t): c.save(); c.clear(col('#0a1226')); fn(c, t); c.restore(); return s.toarray(colorType=skia.kRGBA_8888_ColorType)
+    out = 'out/%sfark-dekho-pilot-%s.mp4' % ('mb-' if MB else '', k)
     if len(sys.argv) > 2:
         from PIL import Image
         ts = [float(x) for x in sys.argv[3].split(',')]; sh = Image.new('RGB', (360 * 5, 640 * -(-len(ts) // 5)))
         for i, t in enumerate(ts): sh.paste(Image.fromarray(fr(t)[..., :3]).resize((360, 640)), (360 * (i % 5), 640 * (i // 5)))
         sh.save('out/%s_sheet.jpg' % k, quality=88); return
     with wave.open('/tmp/%s.wav' % k, 'wb') as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(m2.SR); w.writeframes((np.clip(audio(k, dur), -1, 1) * 32767).astype('<i2').tobytes())
-    p = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', '%dx%d' % (W, H), '-r', '30', '-i', '-', '-i', '/tmp/%s.wav' % k, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-profile:v', 'high', '-level', '4.1', '-af', 'loudnorm=I=-14:TP=-1.5', '-ar', '44100', '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', 'out/fark-dekho-pilot-%s.mp4' % k], stdin=subprocess.PIPE)
+    p = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', '%dx%d' % (W, H), '-r', '30', '-i', '-', '-i', '/tmp/%s.wav' % k, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-profile:v', 'high', '-level', '4.1', '-af', 'loudnorm=I=-14:TP=-1.5', '-ar', '44100', '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', out], stdin=subprocess.PIPE)
     for i in range(int(dur * 30)): p.stdin.write(fr(i / 30).tobytes())
     p.stdin.close(); p.wait()
 if __name__ == "__main__": main()
