@@ -1,0 +1,38 @@
+{
+ "photo": "/tmp/claude-0/-home-claude-marketingguru-reels/d169940c-8bcd-5f4f-9cfa-c2b9f6e20f71/scratchpad/photos/nadar.jpg",
+ "photo_focus": 0.1,
+ "tag": "NUMBER",
+ "headline": [
+  [
+   "₹2,708 crore daan.",
+   "band"
+  ],
+  [
+   "Yaani roz lagbhag",
+   "band"
+  ],
+  [
+   "₹7.4 crore.",
+   "plain"
+  ]
+ ],
+ "who": "Shiv Nadar,",
+ "role": "Founder of HCL",
+ "slides": [
+  {
+   "kicker": "Kahani",
+   "title": "India ke **No. 1** daani",
+   "body": "EdelGive Hurun India Philanthropy List 2025 mein Shiv Nadar aur family **sabse upar** rahe.\nFY25 mein **₹2,708 crore** ka daan, yaani roz lagbhag ₹7.4 crore."
+  },
+  {
+   "kicker": "Salesman ke liye sabak",
+   "title": "Jo **dete** hain, wahi yaad rehte hain",
+   "body": "Badi kamai ka matlab hai badi zimmedari.\nHar client ko sirf deal nahi, **madad** do. Log product bhool jaate hain, madad nahi."
+  }
+ ],
+ "cta": "Ye post us dost ko bhejo jise aaj iski zaroorat hai.",
+ "question": "Agar aap ek cause ko daan dete, to kaun sa?",
+ "source": "Source: EdelGive Hurun India Philanthropy List 2025 (YourStory, Business Today)",
+ "credit": "Photo: Wikimedia Commons (Shiv Nadar)",
+ "out": "posts/founder-stories/2027-01-04/06_nadar.jpg"
+}

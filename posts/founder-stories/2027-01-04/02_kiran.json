@@ -1,0 +1,38 @@
+{
+ "photo": "/tmp/claude-0/-home-claude-marketingguru-reels/d169940c-8bcd-5f4f-9cfa-c2b9f6e20f71/scratchpad/photos/kiran.jpg",
+ "photo_focus": 0.18,
+ "tag": "NUMBER",
+ "headline": [
+  [
+   "₹10,000",
+   "band"
+  ],
+  [
+   "aur ek garage se",
+   "band"
+  ],
+  [
+   "shuru hua Biocon",
+   "plain"
+  ]
+ ],
+ "who": "Kiran Mazumdar-Shaw,",
+ "role": "Founder of Biocon",
+ "slides": [
+  {
+   "kicker": "Kahani",
+   "title": "**1978**, Bengaluru, ek garage",
+   "body": "Kiraye ke ghar ka garage aur sirf **₹10,000**. Yahin se Kiran Mazumdar-Shaw ne Biocon shuru kiya.\nAaj Biocon India ki sabse badi **biotech** companies mein se ek hai."
+  },
+  {
+   "kicker": "Salesman ke liye sabak",
+   "title": "Chhota start, **bada sapna**",
+   "body": "Bada office ya bada budget zaroori nahi.\nPehla client, pehla order, wahi asli shuruaat hai. **Aaj** shuru karo."
+  }
+ ],
+ "cta": "Ye post us dost ko bhejo jise aaj iski zaroorat hai.",
+ "question": "Aapka pehla kaam kitne paise se shuru hua tha?",
+ "source": "Source: WIPO Magazine; Wikipedia (Biocon, Kiran Mazumdar-Shaw)",
+ "credit": "Photo: Wikimedia Commons (Kiran Mazumdar-Shaw, 2014)",
+ "out": "posts/founder-stories/2027-01-04/02_kiran.jpg"
+}

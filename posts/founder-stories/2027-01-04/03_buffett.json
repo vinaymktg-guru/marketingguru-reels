@@ -1,0 +1,38 @@
+{
+ "photo": "/tmp/claude-0/-home-claude-marketingguru-reels/d169940c-8bcd-5f4f-9cfa-c2b9f6e20f71/scratchpad/photos/buffett.jpg",
+ "photo_focus": 0.1,
+ "tag": "QUOTE",
+ "headline": [
+  [
+   "\"Price is what you pay;",
+   "band"
+  ],
+  [
+   "value is what",
+   "band"
+  ],
+  [
+   "you get.\"",
+   "plain"
+  ]
+ ],
+ "who": "Warren Buffett,",
+ "role": "Chairman, Berkshire Hathaway",
+ "slides": [
+  {
+   "kicker": "Kahani",
+   "title": "Sasta nahi, **sahi** khareedo",
+   "body": "2008 ke shareholder letter mein Buffett ne likha: price woh hai jo aap dete ho, **value** woh hai jo aapko milti hai.\nYeh baat unhone socks aur stocks, dono par lagayi."
+  },
+  {
+   "kicker": "Salesman ke liye sabak",
+   "title": "Price pe mat lado, **value** dikhao",
+   "body": "Client bole 'mehenga hai', to pehle discount mat do.\nPucho: isse aapka **kya bachega**, kya badhega? Value samajh aayi, to price chhota lagta hai."
+  }
+ ],
+ "cta": "Ye post us dost ko bhejo jise aaj iski zaroorat hai.",
+ "question": "Aapne kabhi mehenga kharida jo baad mein sasta pada?",
+ "source": "Source: Warren Buffett, Berkshire Hathaway 2008 shareholder letter (CS Monitor)",
+ "credit": "Photo: Wikimedia Commons, SelectUSA 2015, U.S. govt, public domain",
+ "out": "posts/founder-stories/2027-01-04/03_buffett.jpg"
+}

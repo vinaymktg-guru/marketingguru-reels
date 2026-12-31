@@ -1,0 +1,38 @@
+{
+ "photo": "/tmp/claude-0/-home-claude-marketingguru-reels/d169940c-8bcd-5f4f-9cfa-c2b9f6e20f71/scratchpad/photos/bezos.jpg",
+ "photo_focus": 0.12,
+ "tag": "QUOTE",
+ "headline": [
+  [
+   "\"We are willing to be",
+   "band"
+  ],
+  [
+   "misunderstood for long",
+   "band"
+  ],
+  [
+   "periods of time.\"",
+   "plain"
+  ]
+ ],
+ "who": "Jeff Bezos,",
+ "role": "Founder of Amazon",
+ "slides": [
+  {
+   "kicker": "Kahani",
+   "title": "Log **shak** karenge. Bezos ruke nahi.",
+   "body": "2011 ki Amazon shareholder meeting mein Bezos ne kaha: kuch **naya** karoge, to log lambe samay tak galat samjhenge.\nUnke liye yeh daam tha naya banane ka."
+  },
+  {
+   "kicker": "Salesman ke liye sabak",
+   "title": "Pehli **'NO'** final nahi hoti",
+   "body": "Naya product ho ya naya tareeka, client pehle shak karega.\nApni baat par tike raho, **follow-up** karte raho. Bharosa time se banta hai."
+  }
+ ],
+ "cta": "Ye post us dost ko bhejo jo kuch naya shuru kar raha hai.",
+ "question": "Aapko kab sabne galat samjha tha? Comment mein likho.",
+ "source": "Source: Jeff Bezos, Amazon shareholder meeting 2011 (GeekWire, TechRadar)",
+ "credit": "Photo: U.S. Dept. of War / PO1 Alexander Kubitza, public domain",
+ "out": "posts/founder-stories/2027-01-04/01_bezos.jpg"
+}

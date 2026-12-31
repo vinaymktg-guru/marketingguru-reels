@@ -1,0 +1,38 @@
+{
+ "photo": "/tmp/claude-0/-home-claude-marketingguru-reels/d169940c-8bcd-5f4f-9cfa-c2b9f6e20f71/scratchpad/photos/murthy.jpg",
+ "photo_focus": 0.05,
+ "tag": "LESSON",
+ "headline": [
+  [
+   "Patni ki bachat ke",
+   "band"
+  ],
+  [
+   "₹10,000 se",
+   "band"
+  ],
+  [
+   "shuru hui Infosys",
+   "plain"
+  ]
+ ],
+ "who": "N. R. Narayana Murthy,",
+ "role": "Co-founder of Infosys",
+ "slides": [
+  {
+   "kicker": "Kahani",
+   "title": "**1981** ka bharosa",
+   "body": "Sudha Murty ki bachat thi ₹10,250. Unhone **₹10,000** Narayana Murthy ko diye aur ₹250 apne paas rakhe.\nWoh kehti hain yeh **risk** tha, kyunki unka pichla venture Softronics fail ho chuka tha."
+  },
+  {
+   "kicker": "Salesman ke liye sabak",
+   "title": "Ek **fail** ke baad bhi try karo",
+   "body": "Pehli koshish fail hui, phir bhi Murthy ruke nahi.\nKal ki 'NO' aaj ka sabak hai. Aur jo aap pe **bharosa** kare, use kabhi mat bhoolo."
+  }
+ ],
+ "cta": "Ye post us dost ko bhejo jise aaj iski zaroorat hai.",
+ "question": "Aapke career mein sabse pehle kisne aap pe bharosa kiya?",
+ "source": "Source: Sudha Murty to Business Standard (Mar 2024); Business Today",
+ "credit": "Photo: Wikimedia Commons (Narayana Murthy, CIF)",
+ "out": "posts/founder-stories/2027-01-04/07_murthy.jpg"
+}

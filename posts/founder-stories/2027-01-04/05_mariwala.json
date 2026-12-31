@@ -1,0 +1,38 @@
+{
+ "photo": "/tmp/claude-0/-home-claude-marketingguru-reels/d169940c-8bcd-5f4f-9cfa-c2b9f6e20f71/scratchpad/photos/mariwala.jpg",
+ "photo_focus": 0.05,
+ "tag": "STORY",
+ "headline": [
+  [
+   "Jo company khareedna",
+   "band"
+  ],
+  [
+   "chahti thi, usi se",
+   "band"
+  ],
+  [
+   "brand khareed liya",
+   "plain"
+  ]
+ ],
+ "who": "Harsh Mariwala,",
+ "role": "Founder of Marico",
+ "slides": [
+  {
+   "kicker": "Kahani",
+   "title": "HUL vs **Marico**",
+   "body": "1990s ke end mein Hindustan Unilever Marico ko **khareedna** chahti thi. Harsh Mariwala ne mana kar diya.\n2006 mein Marico ne HUL se hi **Nihar** brand ₹216 crore mein khareed liya."
+  },
+  {
+   "kicker": "Salesman ke liye sabak",
+   "title": "Bade competitor se **daro mat**",
+   "body": "Saamne bada player ho, phir bhi apni taakat pe kaam karo.\nMarico ne Parachute ko tin ki jagah **plastic** mein bechna shuru kiya. Chhota idea, bada fark."
+  }
+ ],
+ "cta": "Ye post us dost ko bhejo jise aaj iski zaroorat hai.",
+ "question": "Aapke market mein sabse bada competitor kaun hai?",
+ "source": "Source: Business Today (Mar 2025); Business Standard (8 Mar 2006)",
+ "credit": "Photo: Marico",
+ "out": "posts/founder-stories/2027-01-04/05_mariwala.jpg"
+}

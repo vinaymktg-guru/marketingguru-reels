@@ -1,0 +1,38 @@
+{
+ "photo": "/tmp/claude-0/-home-claude-marketingguru-reels/d169940c-8bcd-5f4f-9cfa-c2b9f6e20f71/scratchpad/photos/jobs.jpg",
+ "photo_focus": 0.08,
+ "tag": "THEN vs NOW",
+ "headline": [
+  [
+   "Garage mein 2 log.",
+   "band"
+  ],
+  [
+   "10 saal baad:",
+   "band"
+  ],
+  [
+   "$2 billion company.",
+   "plain"
+  ]
+ ],
+ "who": "Steve Jobs,",
+ "role": "Co-founder of Apple",
+ "slides": [
+  {
+   "kicker": "Then vs Now",
+   "title": "**20** saal ki umar, ek garage",
+   "body": "Stanford 2005 mein Jobs ne bataya: Woz aur maine Apple mere parents ke **garage** mein shuru kiya, jab main 20 saal ka tha.\n10 saal mein Apple **$2 billion** ki company ban gayi, 4,000 se zyada log."
+  },
+  {
+   "kicker": "Salesman ke liye sabak",
+   "title": "**Stay hungry.** Stay foolish.",
+   "body": "Speech ki aakhri line yahi thi.\nHar din kuch naya seekho, aur sawaal poochne se mat sharmao. **Bhookh** hi growth hai."
+  }
+ ],
+ "cta": "Ye post us dost ko bhejo jise aaj iski zaroorat hai.",
+ "question": "Aapka 'garage' kya tha, jahan se aapne shuru kiya?",
+ "source": "Source: Steve Jobs, Stanford commencement speech, 12 June 2005 (Stanford News)",
+ "credit": "Photo: Matthew Yohe, Wikimedia Commons, CC BY-SA 3.0",
+ "out": "posts/founder-stories/2027-01-04/04_jobs.jpg"
+}
