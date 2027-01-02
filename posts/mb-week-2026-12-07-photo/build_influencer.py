@@ -8,7 +8,7 @@ TINT="rgba(60,12,42,.66)"
 OUT="/home/claude/mbc/wki/out"; os.makedirs(OUT,exist_ok=True)
 # upscale the small dietician photos once (LANCZOS + light sharpen) so the cover stays crisp
 HI="/home/claude/mbc/img/hi/"; os.makedirs(HI,exist_ok=True)
-D={"nisha":("nisha.jpg","Dt. Nisha Das","@nishaa.das2026","Dietician &#183; MSc, BNYS","center 22%"),
+D={"nisha":("nisha.jpg","Dt. Nisha Das","@nisha_das1207","Dietician &#183; MSc, BNYS","center 22%"),
    "priyanka":("priyanka-crop.jpg","Dt. Priyanka Sharma","@dt.priyanka_sharma","Kids Nutrition Dietician","center 18%"),
    "prerna":("prerna-saree.jpg","Dt. Prerna Sharma","@nutrieezen","Dietician &#183; MSc Food &amp; Nutrition","center 14%"),
    "prerna_b":("prerna-blazer.jpg","Dt. Prerna Sharma","@nutrieezen","Dietician &#183; MSc Food &amp; Nutrition","center 4%"),

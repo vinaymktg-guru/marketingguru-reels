@@ -6,7 +6,7 @@ IMG="file:///home/claude/mbc/img/"
 OUT="/home/claude/mbc/wk/out"; os.makedirs(OUT,exist_ok=True)
 EXP={"priyanka":("priyanka-crop.jpg","Dt. Priyanka Sharma","Kids Nutrition &#183; MSc Food &amp; Nutrition","@dt.priyanka_sharma","center 20%"),
      "prerna":("prerna-saree.jpg","Dt. Prerna Sharma","MSc Food &amp; Nutrition","@nutrieezen","center 15%"),
-     "nisha":("nisha.jpg","Dt. Nisha Das","MSc Food &amp; Nutrition &#183; BNYS","@nishaa.das2026","center 25%")}
+     "nisha":("nisha.jpg","Dt. Nisha Das","MSc Food &amp; Nutrition &#183; BNYS","@nisha_das1207","center 25%")}
 DR="Apne doctor se salah zaroor lein."
 
 def wrap(body,bg):
