@@ -1,4 +1,5 @@
 import subprocess, sys, numpy as np, cv2, math
+from endcard import logo_layer, endcard_frame, END_DUR
 SRC = sys.argv[1]; OUTV = sys.argv[2]
 W0, H0 = 478, 850          # decoded (auto-rotated) size
 W, H = 1080, 1920
@@ -54,6 +55,9 @@ while True:
     s = sx * z
     M = np.array([[s, 0, W/2 - s*W0/2 + dx], [0, s, H/2 - s*H0/2 + dy]], np.float32)
     out = cv2.warpAffine(fr, M, (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
-    enc.stdin.write(out.tobytes()); n += 1
+    out = logo_layer(out)
+    enc.stdin.write(out.tobytes()); n += 1; last = out
+for k in range(int(END_DUR*FPS)):
+    enc.stdin.write(endcard_frame(last, k / FPS).tobytes()); n += 1
 enc.stdin.close(); enc.wait(); dec.wait()
 print("frames", n)

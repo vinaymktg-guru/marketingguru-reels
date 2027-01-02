@@ -2,7 +2,8 @@ import numpy as np, sys
 from scipy.signal import butter, sosfilt
 from scipy.io import wavfile
 SR = 48000; END = 82.55
-out = np.zeros((int(SR*END)+SR, 2))
+TOTAL = END + 4.5
+out = np.zeros((int(SR*TOTAL)+SR, 2))
 rng = np.random.default_rng(7)
 db = lambda d: 10 ** (d / 20)
 
@@ -51,6 +52,16 @@ for c in cuts:                         # whoosh that peaks on the cut, not on ev
 for h in hits:
     place(impact(), h, -15 if h in (0.0, 80.9) else -18)
 place(riser(), 80.9 - 2.5, -24)
+# end card: warm major pad + a soft 'pop' on the subscribe tap
+n = int(SR*4.5); tt = np.arange(n)/SR
+pad = sum(np.sin(2*np.pi*f*tt)*w for f, w in ((130.81,1),(164.81,.8),(196.0,.8),(261.63,.5),(329.63,.3)))
+pad *= np.minimum(1, tt/0.6) * np.minimum(1, (4.5-tt)/1.2)
+pad /= np.abs(pad).max()
+place(np.stack([pad, pad], 1), END, -17)
+m = int(SR*0.12); tp = np.arange(m)/SR
+pop = np.sin(2*np.pi*(900-3000*tp)*tp) * np.exp(-tp*45); pop /= np.abs(pop).max()
+place(np.stack([pop, pop], 1), END + 2.55, -12)
+out = out[:int(SR*TOTAL)]
 out = np.clip(out, -1, 1)
 wavfile.write(sys.argv[1], SR, (out*32767).astype(np.int16))
 print("ok")
